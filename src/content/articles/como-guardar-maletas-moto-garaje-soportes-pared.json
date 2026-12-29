@@ -1,0 +1,244 @@
+{
+  "id": 322,
+  "slug": "como-guardar-maletas-moto-garaje-soportes-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Cómo Almacenar Maletas Rígidas en Casa o Garaje sin Rayarlas",
+  "metaDescription": "Guía práctica sobre como guardar maletas moto en garaje: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "como guardar maletas moto en garaje",
+  "secondaryKeywords": [
+    "como guardar maletas moto en garaje",
+    "givi trekker outback evo",
+    "shad sh36",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como guardar maletas moto en garaje",
+  "amazonBrandsModels": [
+    "Givi Trekker Outback EVO",
+    "Shad SH36"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Maletas laterales 33 L - 48 L y baúles",
+    "material": "Aluminio anodizado / Polipropileno pintado",
+    "mountSystem": "Soportes pared tipo Monokey / 3P / Estanterías",
+    "waterproofRating": "Cuidado de juntas EPDM en almacenamiento",
+    "maxLoadKg": "Soporte de pared recomendado > 25 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Guardar maletas rígidas de moto en el suelo del garaje provoca arañazos en la pintura, golpes con las puertas del coche y humedad en las juntas. La forma más segura y ordenada de almacenarlas es colgarlas en la pared mediante soportes específicos (tipo Monokey, Cam-Side o ganchos acolchados) o colocarlas sobre baldas protegidas con espuma EVA, siempre limpias, secas y con las cerraduras sin tensión.",
+  "comparisonTable": {
+    "caption": "Métodos para guardar maletas laterales y baúl en casa o garaje",
+    "headers": [
+      "Sistema de almacenaje",
+      "Espacio ocupado",
+      "Protección ante golpes",
+      "Coste aproximado",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Soporte de pared con anclaje real",
+        "Mínimo (en altura)",
+        "Muy alta (quedan bloqueadas)",
+        "35€ - 70€ por pareja",
+        "Garajes estrechos y maletas de aluminio"
+      ],
+      [
+        "Ganchos dobles acolchados en pared",
+        "Mínimo",
+        "Media (cuidado al descolgar)",
+        "15€ - 25€",
+        "Baúles y maletas con asa superior"
+      ],
+      [
+        "Estantería metálica con alfombrilla EVA",
+        "Medio (ocupa planta)",
+        "Alta si no se apilan",
+        "40€ - 80€",
+        "Trasteros con varias bolsas y cascos"
+      ],
+      [
+        "Fundas textiles + suelo / armario",
+        "Alto",
+        "Media (riesgo de vuelco)",
+        "15€ - 30€",
+        "Maletas pintadas (ej. Shad SH36)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Fácil de colgar en pared",
+      "bestFor": "Maletas cuadradas de aluminio con anclajes Monokey Cam-Side que pueden colgarse en soportes de pared",
+      "category": "Maletas rígidas de aluminio",
+      "capacitySpec": "37 L + 37 L o 48 L + 37 L",
+      "materialSpec": "Aluminio natural o anodizado negro de 1,5 mm",
+      "mountSpec": "Monokey Cam-Side (4 puntos de anclaje)",
+      "waterproofSpec": "Junta perimetral de goma que requiere ventilación tras lluvia",
+      "priceRange": "850€ - 1.050€",
+      "keySpecs": [
+        "Puentes pasacorreas metálicos en la tapa útiles para colgar o atar",
+        "Esquineras reemplazables en tecnopolímero que evitan rayar suelos",
+        "Posibilidad de anclar en soportes de pared compatibles Cam-Side"
+      ],
+      "pros": [
+        "Forma cúbica muy estable si se apoyan sobre estantería",
+        "El acabado anodizado negro disimula mejor la suciedad de garaje si se limpia en seco"
+      ],
+      "cons": [
+        "Pesan más de 5 kg cada una en vacío: exigen tacos resistentes en la pared",
+        "El aluminio natural sin pintar se marca con rozaduras de hormigón si toca el suelo"
+      ],
+      "analysis": "Las maletas de aluminio como las Givi Trekker Outback EVO ocupan bastante espacio en el maletero de casa o en una plaza de garaje compartida. Colgarlas en una pared libre mediante placas adaptadoras con los tetones Cam-Side permite tenerlas listas para viajar y despejar el suelo por completo.",
+      "queryES": "Givi Trekker Outback EVO maletas",
+      "queryUS": "Givi Trekker Outback EVO panniers"
+    },
+    {
+      "name": "Shad SH36",
+      "badge": "Sensibles a rayones en tapa",
+      "bestFor": "Maletas aerodinámicas de polipropileno con tapas intercambiables pintadas o carbono",
+      "category": "Maletas laterales touring",
+      "capacitySpec": "36 litros por lado (cabe un casco modular XL)",
+      "materialSpec": "Polipropileno de alto impacto con tapa superior pintada",
+      "mountSpec": "Sistema 3P System de Shad",
+      "waterproofSpec": "Sellado de goma perimetral",
+      "priceRange": "290€ - 360€",
+      "keySpecs": [
+        "Asa retráctil integrada ideal para colgarlas de ganchos anchos recubiertos",
+        "Peso ligero de unos 3,5 kg por maleta",
+        "Forma curva que impide apoyarlas de lado sin que rueden"
+      ],
+      "pros": [
+        "Muy ligeras para subirlas a estanterías altas en el trastero",
+        "Bandeja interna y gomas de sujeción fáciles de airear"
+      ],
+      "cons": [
+        "La tapa exterior pintada o efecto carbono se raya con mucha facilidad contra paredes de ladrillo",
+        "Por su forma ovalada no se sostienen de pie en equilibrio sin apoyo"
+      ],
+      "analysis": "A diferencia de las cajas de aluminio, unas Shad SH36 tienen formas curvas y acabados brillantes que sufren muchísimo si se dejan apoyadas en el suelo de hormigón. Guardarlas dentro de fundas de tela transpirable y colgarlas por su asa superior o apoyarlas sobre espuma EVA protege la pintura intacta entre temporadas.",
+      "queryES": "Shad SH36 maletas laterales",
+      "queryUS": "Shad SH36 side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "errores-comunes-al-guardar-maletas",
+      "heading": "Los errores más caros al guardar las maletas en el garaje",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente tras volver de un viaje bajo la lluvia es bajar las maletas de la moto, cerrarlas con llave y olvidarlas en un rincón del garaje durante tres meses. La humedad atrapada dentro de una maleta hermética genera moho en los forros textiles, oxida las bisagras metálicas y deja un olor difícil de eliminar.",
+        "El segundo fallo habitual es apoyar maletas pintadas o anodizadas directamente sobre cemento rugoso o apilar el baúl encima de las laterales. Con cualquier roce al sacar la bici o abrir la puerta del coche, el peso desliza la maleta sobre el suelo y deja arañazos profundos."
+      ],
+      "bullets": [
+        "Nunca guardes las maletas húmedas o con barro seco en las cerraduras.",
+        "No las apoyes contra radiadores o calderas que resequen las juntas de goma.",
+        "Evita apilar maletas curvas una encima de otra sin separadores blandos."
+      ]
+    },
+    {
+      "id": "soportes-pared-para-maletas-moto",
+      "heading": "Soportes de pared: anclajes específicos frente a ganchos universales",
+      "level": 2,
+      "paragraphs": [
+        "En garajes pequeños, aprovechar la pared por encima del capó del coche o junto a la moto es la solución más limpia. Existen soportes metálicos de pared que replican los cuatro puntos de anclaje Monokey, Cam-Side o los enganches BMW Vario, permitiendo colgar la maleta con un clic y hasta cerrar la llave si es un garaje comunitario.",
+        "Si prefieres una alternativa económica de ferretería, los ganchos dobles en forma de J recubiertos de espuma PVC soportan perfectamente maletas con asa superior (como las Shad SH36 o baúles urbanos). Eso sí, asegúrate de usar tacos químicos o tacos de expansión de 8 mm si la pared es de ladrillo hueco."
+      ],
+      "table": {
+        "caption": "Requisitos de fijación según el tipo de pared del garaje",
+        "headers": [
+          "Tipo de pared",
+          "Taco recomendado",
+          "Carga segura por soporte"
+        ],
+        "rows": [
+          [
+            "Hormigón armado",
+            "Taco metálico de expansión M6 / M8",
+            "Más de 40 kg"
+          ],
+          [
+            "Ladrillo macizo",
+            "Taco nylon Fischer DuoPower 8x40",
+            "25 - 35 kg"
+          ],
+          [
+            "Ladrillo hueco / pladur",
+            "Taco químico con tamiz o anclaje a montante",
+            "15 - 20 kg (repartir en 4 puntos)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Seguridad en garajes comunitarios",
+        "text": "Si dejas las maletas colgadas en una plaza comunitaria abierta, pasa un cable de acero plastificado con candado por las asas o usa un soporte de pared con bloqueo por llave para evitar hurtos rápidos."
+      }
+    },
+    {
+      "id": "mantenimiento-juntas-y-cerraduras",
+      "heading": "Cómo cuidar las juntas de goma, bombines y aluminio antes de guardar",
+      "level": 3,
+      "paragraphs": [
+        "Antes de almacenar las maletas por larga temporada, pasa un paño húmedo con jabón neutro por las juntas perimetrales de goma EPDM y aplica una fina película de spray de silicona o talco técnico. Esto impide que la goma se agriete o se quede pegada al aluminio tras meses de compresión.",
+        "En los bombines de las cerraduras, evita echar aceite multiusos convencional (como WD-40 clásico) dentro del ojo de la llave, porque atrae polvo y acaba atascando los pines. Usa polvo de grafito o lubricante seco PTFE y deja las tapas ligeramente abiertas o sin presionar al máximo si están en un trastero seco."
+      ]
+    },
+    {
+      "id": "almacenaje-en-casa-o-trastero",
+      "heading": "Guardarlas en estanterías o dentro de casa sin ocupar medio pasillo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no puedes taladrar la pared del garaje porque es alquilado, la mejor opción es una estantería metálica de carga en el trastero o encima de un armario alto. Coloca una lámina de espuma EVA (como las colchonetas de gimnasio o protectores de suelo) sobre la balda para que las esquinas de aluminio o plástico no vibren ni se marquen.",
+        "Un truco de aprovechamiento de espacio: utiliza el interior de las maletas guardadas para almacenar los guantes de invierno, las fundas de lluvia, las correas ROK Straps y la bolsa sobredepósito vacía. Así concentras todo el equipo de viaje en un único volumen limpio."
+      ]
+    },
+    {
+      "id": "fundas-protectoras-y-etiquetado",
+      "heading": "Fundas transpirables frente a bolsas de plástico cerradas",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar el polvo fino del garaje sin generar condensación, cubre cada maleta con una funda de tela no tejida, una sábana vieja de algodón o fundas específicas con cremallera. Nunca las envuelvas en film plástico hermético si el garaje sufre cambios bruscos de temperatura entre el día y la noche, ya que la humedad condensada en el interior manchará el aluminio natural.",
+        "Además, si guardas el juego completo junto con la llave de repuesto, guarda una copia de la llave etiquetada dentro de casa y deja una bolsita de gel de sílice en el interior de cada maleta."
+      ],
+      "bullets": [
+        "Usa fundas transpirables de tela o algodón, nunca plástico cerrado al vacío.",
+        "Introduce una bolsita de sílice en cada maleta para absorber humedad ambiental.",
+        "Aprovecha el interior vacío para guardar correas, redes y bolsas interiores dobladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se deforman las juntas de goma si dejo las maletas cerradas meses?",
+      "answer": "Si las juntas están limpias e hidratadas con spray de silicona no sufren daños graves, pero dejar la tapa simplemente apoyada sin forzar los cierres ayuda a que la goma conserve su elasticidad original durante más años."
+    },
+    {
+      "question": "¿Puedo colgar las maletas de aluminio usando solo las anillas superiores de la tapa?",
+      "answer": "Para colgarlas vacías (unos 5 kg cada una) sí suelen aguantar sin problema, pero siempre es más seguro apoyar la base en una escuadra o colgarlas desde los puntos de anclaje traseros diseñados para soportar el peso en marcha."
+    },
+    {
+      "question": "¿Cómo quito las manchas de óxido superficial o sal en maletas de aluminio natural?",
+      "answer": "Usa un limpiador suave para aluminio o un paño de microfibra con un poco de aceite mineral ligero; evita estropajos metálicos agresivos que rayarían el acabado cepillado de fábrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

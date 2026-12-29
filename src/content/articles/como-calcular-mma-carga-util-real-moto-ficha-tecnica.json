@@ -1,0 +1,227 @@
+{
+  "id": 72,
+  "slug": "como-calcular-mma-carga-util-real-moto-ficha-tecnica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Cómo Calcular la Carga Útil Real (MMA) de tu Moto con Pasajero y Maletas",
+  "metaDescription": "Guía práctica sobre como calcular carga maxima moto mma: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "como calcular carga maxima moto mma",
+  "secondaryKeywords": [
+    "como calcular carga maxima moto mma",
+    "givi trekker outback evo",
+    "rhinowalk mt1448 48l",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como calcular carga maxima moto mma",
+  "amazonBrandsModels": [
+    "Givi Trekker Outback EVO",
+    "Rhinowalk MT1448 48L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "74–96 L / 48 L",
+    "material": "Aluminio / TPU 500D",
+    "mountSystem": "Monokey Cam-Side / Cinchas",
+    "waterproofRating": "Impermeable",
+    "maxLoadKg": "10 kg / 6 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la carga útil real de tu moto resta la Masa en Orden de Marcha (MOM, campo G de la ficha técnica) a la Masa Máxima Autorizada (MMA, campo F.2). Después debes descontar el peso del piloto y pasajero completamente equipados, los herrajes metálicos y el peso en vacío de las maletas. El resultado suele dejar entre 25 y 45 kg reales para equipaje.",
+  "products": [
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Carga Declarada Alta",
+      "bestFor": "Motos con buena carga útil que necesitan rigidez y cerradura",
+      "category": "Maletas laterales de aluminio",
+      "capacitySpec": "37 L / 48 L por unidad",
+      "materialSpec": "Aluminio de 1,5 mm con refuerzos en tecnopolímero",
+      "mountSpec": "Herraje tubular Monokey Cam-Side",
+      "waterproofSpec": "Sellado perimetral estanco",
+      "priceRange": "650–820 EUR (pareja)",
+      "keySpecs": [
+        "Carga máxima certificada de 10 kg por maleta",
+        "Peso aproximado en vacío de ~10–11 kg la pareja más herrajes",
+        "Sistema de fijación de acero de 18 mm",
+        "Apertura y desenganche con una sola llave"
+      ],
+      "pros": [
+        "Resiste cargas densas sin deformarse",
+        "Protege el contenido ante golpes y robos",
+        "Límites de peso claramente especificados por el fabricante"
+      ],
+      "cons": [
+        "Entre maletas y herrajes restan unos 15–17 kg a la carga útil",
+        "No conviene en motos con MMA muy ajustada viajando a dúo"
+      ],
+      "analysis": "Las Givi Trekker Outback EVO son ideales si tu moto tiene carga útil holgada (más de 190 kg). Ten en cuenta que herrajes y dos maletas consumen unos 16 kg antes de guardar el primer bulto.",
+      "queryES": "Givi Trekker Outback EVO maletas laterales",
+      "queryUS": "Givi Trekker Outback EVO side cases"
+    },
+    {
+      "name": "Rhinowalk MT1448 48L",
+      "badge": "Ahorro Máximo de Peso",
+      "bestFor": "Motos con poca carga útil o viajes con pasajero al límite de MMA",
+      "category": "Alforjas blandas impermeables",
+      "capacitySpec": "48 litros totales (24 L por lado)",
+      "materialSpec": "TPU impermeable ligero sin placa metálica pesada",
+      "mountSpec": "Cinchas directas sin herrajes tubulares",
+      "waterproofSpec": "Estanqueidad IPX6",
+      "priceRange": "110–150 USD",
+      "keySpecs": [
+        "Peso en vacío cercano a 2,3 kg el par completo",
+        "Cero peso adicional de soportes de acero",
+        "Capacidad útil real de hasta 12 kg repartidos",
+        "Plegado compacto cuando viajan vacías"
+      ],
+      "pros": [
+        "Ahorra entre 12 y 14 kg de tara frente a un kit rígido",
+        "Permite llevar más ropa o agua sin superar la MMA legal",
+        "Reduce la fatiga del subchasis trasero"
+      ],
+      "cons": [
+        "Menor protección frente a robos en ciudad",
+        "Requiere revisar la tensión de correas tras las primeras horas"
+      ],
+      "analysis": "Cuando haces las cuentas de la MMA y descubres que entre dos personas y defensas apenas te quedan 30 kilos libres, elegir unas alforjas blandas como las Rhinowalk MT1448 supone ganar más de 12 kg de equipaje real frente a un sistema rígido con herrajes.",
+      "queryES": "Rhinowalk MT1448 48L alforjas moto",
+      "queryUS": "Rhinowalk MT1448 48L motorcycle saddlebags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leer-ficha-tecnica-mom-mma",
+      "heading": "Cómo leer la MOM y la MMA en tu ficha técnica o tarjeta ITV",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un juego de maletas, conviene abrir el permiso de circulación o la tarjeta de inspección técnica. En la normativa europea unificada (y en fichas equivalentes de homologación en Latinoamérica bajo denominación Peso en Orden de Marcha y Peso Bruto Vehicular) aparecen dos cifras clave.",
+        "El campo G recoge la Masa en Orden de Marcha (MOM), que representa el peso de la moto lista para rodar con aceite, refrigerante y el depósito de combustible al 90 %. El campo F.2 indica la Masa Máxima Autorizada (MMA), el límite absoluto que pueden soportar el chasis, los neumáticos y los frenos en vía pública."
+      ],
+      "bullets": [
+        "Fórmula base: Carga Útil Bruta = MMA (F.2) − MOM (G).",
+        "Ojo con las homologaciones antiguas vs. actuales: en algunas fichas antiguas la MOM incluía un conductor estándar de 75 kg; verifica en el manual del fabricante si el peso declarado es en seco o con líquidos.",
+        "Límite por eje: las fichas técnicas también fijan masas máximas por eje delantero y trasero; en moto de viaje el eje trasero es siempre el primero en saturarse."
+      ]
+    },
+    {
+      "id": "errores-ocultos-peso-real",
+      "heading": "Los cuatro pesos invisibles que casi nadie resta antes de viajar",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es restar solo el peso corporal en bañador de piloto y pasajero, asumiendo que el resto queda para equipaje. En realidad, la equipación y los accesorios fijos consumen buena parte de la carga útil.",
+        "Casco, chaqueta con protecciones y botas suman entre 7 y 9 kg por persona: entre dos ocupantes añades de 14 a 18 kg sobre el peso corporal."
+      ],
+      "callout": {
+        "label": "Accesorios que también restan carga útil",
+        "text": "Si instalaste defensas de motor, cubrecarter de aluminio, caballete central y herrajes para maletas, ya has añadido entre 12 y 20 kg permanentes sobre la MOM de fábrica antes de subirte a la moto."
+      }
+    },
+    {
+      "id": "ejemplo-practico-calculo-mma",
+      "heading": "Ejemplo numérico real: cuánta ropa cabe en una moto trail media a dúo",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar cuánto margen queda realmente, veamos el desglose completo de una motocicleta trail de cilindrada media con una MOM de 215 kg y una MMA de 415 kg (200 kg de carga útil teórica)."
+      ],
+      "table": {
+        "caption": "Cálculo paso a paso de carga útil disponible para equipaje en viaje a dúo",
+        "headers": [
+          "Concepto",
+          "Peso (kg)",
+          "Saldo disponible (kg)",
+          "Observación técnica"
+        ],
+        "rows": [
+          [
+            "Carga útil teórica (MMA − MOM)",
+            "415 − 215",
+            "200 kg",
+            "Cifra máxima según ficha técnica"
+          ],
+          [
+            "Piloto equipado (78 kg + 8 kg equipo)",
+            "−86 kg",
+            "114 kg",
+            "Casco, chaqueta, pantalón, guantes y botas"
+          ],
+          [
+            "Pasajero equipado (62 kg + 7 kg equipo)",
+            "−69 kg",
+            "45 kg",
+            "Incluye protecciones e intercomunicador"
+          ],
+          [
+            "Defensas + herrajes + 2 maletas aluminio",
+            "−18 kg",
+            "27 kg",
+            "Peso en vacío antes de meter equipaje"
+          ],
+          [
+            "Baúl trasero vacío + parrilla",
+            "−6 kg",
+            "21 kg",
+            "Carga útil real neta para equipaje"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consecuencias-superar-mma",
+      "heading": "Qué pasa mecánicamente y legalmente si superas la MMA",
+      "level": 2,
+      "paragraphs": [
+        "Exceder la MMA en 20 o 30 kg multiplica el estrés dinámico al pasar baches a 120 km/h. El subchasis trasero trabaja por encima de su límite elástico y puede fisurarse en las soldaduras.",
+        "Además, el amortiguador trasero se sobrecalienta, la distancia de frenado aumenta y, ante un accidente grave o control en báscula, superar la MMA conlleva sanción y posibles problemas con el seguro."
+      ],
+      "bullets": [
+        "Fatiga del subchasis: revisa periódicamente las orejetas de anclaje bajo el colín si viajas por carreteras rotas.",
+        "Índice de carga de neumáticos: comprueba que el código numérico del neumático trasero (ej. 69V = 325 kg) soporte la carga real del eje.",
+        "Límite de la parrilla: muchos fabricantes fijan un máximo de 5 a 10 kg en la parrilla trasera aunque la moto tenga margen global."
+      ]
+    },
+    {
+      "id": "como-ganar-carga-util-legal",
+      "heading": "Estrategias reales para ganar entre 10 y 15 kg de equipaje útil",
+      "level": 2,
+      "paragraphs": [
+        "Si tras hacer el cálculo ves que te quedas justo, la forma más rápida de recuperar margen sin renunciar a viajar acompañado es aligerar la tara del propio sistema de equipaje. Sustituir herrajes de acero y maletas rígidas por alforjas blandas impermeables libera de golpe entre 10 y 14 kg.",
+        "También ayuda revisar qué herramientas llevas duplicadas, usar ropa técnica por capas en lugar de prendas gruesas de algodón, y limitar los líquidos a lo imprescindible sabiendo que podrás reponer agua y consumibles en ruta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde aparece exactamente la MMA en el permiso de circulación o tarjeta ITV española?",
+      "answer": "La Masa Máxima Autorizada figura en el apartado F.2 de la tarjeta ITV y del permiso de circulación. La Masa en Orden de Marcha aparece en el apartado G."
+    },
+    {
+      "question": "¿El peso máximo de 10 kg que indica el fabricante de la maleta se suma a la MMA?",
+      "answer": "No se suma: forma parte de la MMA total. Además, el límite de 10 kg por maleta o parrilla es un tope estructural del propio soporte que nunca debes superar aunque a tu moto aún le sobre carga útil global."
+    },
+    {
+      "question": "¿Cómo sé si mi moto soporta más peso con maletas de aluminio o con alforjas blandas?",
+      "answer": "La moto tiene exactamente la misma MMA en ambos casos, pero como las alforjas blandas no llevan herrajes pesados y pesan mucho menos en vacío, te dejan más kilos netos disponibles para ropa y equipo."
+    },
+    {
+      "question": "¿Las defensas de motor y el caballete central cuentan dentro de la carga útil?",
+      "answer": "Sí. Todo accesorio instalado después de la homologación de fábrica se suma al peso real de la moto en báscula y reduce directamente la carga útil disponible para ocupantes y equipaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

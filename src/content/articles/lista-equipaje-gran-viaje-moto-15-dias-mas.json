@@ -1,0 +1,240 @@
+{
+  "id": 136,
+  "slug": "lista-equipaje-gran-viaje-moto-15-dias-mas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Cómo Preparar el Equipaje para un Gran Viaje en Moto de 15 Días o Más",
+  "metaDescription": "Guía práctica sobre equipaje gran viaje en moto 15 dias: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "equipaje gran viaje en moto 15 dias",
+  "secondaryKeywords": [
+    "equipaje gran viaje en moto 15 dias",
+    "sw-motech trax adv",
+    "givi grt720 canyon",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre equipaje gran viaje en moto 15 dias",
+  "amazonBrandsModels": [
+    "SW-Motech TRAX ADV",
+    "Givi GRT720 Canyon"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "80L - 110L totales recomendados",
+    "material": "Aluminio 1,5 mm o Cordura/Hypalon",
+    "mountSystem": "Maletas + Rulo estanco + Sobredepósito",
+    "waterproofRating": "IPX5 / IPX6 integral",
+    "maxLoadKg": "20 - 25 kg totales distribuidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min",
+  "wordCount": 1268,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar el equipaje de un gran viaje en moto de 15 días o más, no empaques ropa para dos semanas: prepara mudas técnicas de secado rápido para 5 o 6 días y lava en ruta. Con un volumen total de 80 a 105 litros (dos maletas laterales o alforjas de 50-85L más un rulo trasero o bolsa sobredepósito) y un reparto equilibrado de menos de 25 kg totales mantendrás la moto ágil y segura.",
+  "comparisonTable": {
+    "caption": "Sistemas de carga recomendados para expediciones de 15+ días",
+    "headers": [
+      "Sistema principal",
+      "Capacidad conjunta",
+      "Ideal para",
+      "Ventaja en viaje largo"
+    ],
+    "rows": [
+      [
+        "Maletas aluminio (ej. SW-Motech TRAX ADV)",
+        "82L (37L+45L) + rulo 30L",
+        "Asfalto, pistas fáciles y viaje en pareja",
+        "Antirrobo con llave y orden modular"
+      ],
+      [
+        "Alforjas blandas con herraje (ej. Givi GRT720)",
+        "50L (25L+25L) + rulo 40L",
+        "Trail intenso y rutas off-road remotas",
+        "Ahorra 6 kg en vacío y resiste caídas"
+      ],
+      [
+        "Kit textil sin herrajes + bolsa sillín",
+        "48L + rulo 35L + sobredepósito 16L",
+        "Viajes en solitario en motos ligeras",
+        "Bajo coste y mínima anchura trasera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech TRAX ADV",
+      "badge": "Estándar aluminio gran ruta",
+      "bestFor": "Viajes internacionales largos por carretera y pista con paradas urbanas",
+      "category": "Sistema de maletas rígidas de aluminio",
+      "capacitySpec": "82 litros (37L + 45L) ampliables con bolsas de tapa",
+      "materialSpec": "Aluminio de 1,5 mm soldado con esquineras de poliamida",
+      "mountSpec": "Herraje lateral PRO desmontable en segundos",
+      "waterproofSpec": "Sellado hermético en tapa + bolsas interiores opcionales",
+      "priceRange": "890€ - 1.050€",
+      "keySpecs": [
+        "Soporta carga pesada continua con bastidor PRO de acero",
+        "Tapa desmontable útil como mesa de cocina o trabajo en acampada",
+        "Cerraduras con bombines unificados de alta seguridad",
+        "Anillas superiores para atar bolsas extra o botellas de combustible"
+      ],
+      "pros": [
+        "Protege electrónica y documentación frente a robos oportunistas",
+        "Organización milimétrica con bolsas interiores a medida"
+      ],
+      "cons": [
+        "Peso elevado en vacío sumando maletas y bastidores",
+        "Exige precaución con las piernas en zonas técnicas lentas"
+      ],
+      "analysis": "El conjunto SW-Motech TRAX ADV es una garantía para viajes de varias semanas por Europa, Marruecos o Sudamérica. Su rigidez permite cargar tienda, hornillo o cámara sin miedo a golpes, y poder sacar la maleta con llave al llegar al alojamiento simplifica mucho la logística diaria.",
+      "queryES": "SW-Motech TRAX ADV juego maletas",
+      "queryUS": "SW-Motech TRAX ADV panniers"
+    },
+    {
+      "name": "Givi GRT720 Canyon",
+      "badge": "Alforjas trail de expedición",
+      "bestFor": "Grandes viajes en solitario con alta proporción de pistas, grava o barro",
+      "category": "Alforjas blandas con anclaje rápido",
+      "capacitySpec": "50 litros (25L + 25L) combinables con rulo GRT722",
+      "materialSpec": "Cordura 1200D + Hypalon + inserciones rígidas PE",
+      "mountSpec": "Sistema Monokey Cam-Side con llave",
+      "waterproofSpec": "Bolsa interior IPX5 amarilla de alta visibilidad",
+      "priceRange": "450€ - 520€",
+      "keySpecs": [
+        "Anclaje rápido con llave directamente sobre herrajes metálicos",
+        "Ranuras laterales MOLLE para añadir bolsas auxiliares o botiquín",
+        "Absorbe impactos contra piedras sin doblar el subchasis",
+        "Ahorra unos 5 kg respecto a un par de maletas de aluminio"
+      ],
+      "pros": [
+        "Máxima seguridad para tobillos y piernas en conducción off-road",
+        "Perfil estrecho que mejora la maniobrabilidad en pistas rotas"
+      ],
+      "cons": [
+        "Menor capacidad bruta que unas maletas de 45L si viajas en pareja",
+        "Requiere cinchas de compresión bien tensadas cada mañana"
+      ],
+      "analysis": "Las Givi GRT720 Canyon permiten afrontar un gran viaje de 15 o 30 días sin la penalización de peso del aluminio. Al engancharse con llave al bastidor Cam-Side ofrecen comodidad diaria de montaje, mientras su cuerpo flexible protege tanto tus piernas como el subchasis cuando el terreno se complica.",
+      "queryES": "Givi GRT720 Canyon",
+      "queryUS": "Givi GRT720 Canyon saddlebags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-cinco-dias-ropa-tecnica",
+      "heading": "La regla de los 5 días: por qué no necesitas ropa para dos semanas",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno en un primer gran viaje de 15 o 20 días es empaquetar quince camisetas y diez pares de calcetines. Ocuparás la mitad del volumen útil de la moto cargando ropa sucia durante días y acabarás llevando maletas enormes que penalizan el consumo y la estabilidad.",
+        "Empaca ropa técnica para 5 o 6 días máximo. Las camisetas de lana merina o fibra sintética deportiva se lavan en dos minutos en el lavabo del hotel o con jabón biodegradable en un camping y se secan en una noche colgadas en una percha de viaje."
+      ],
+      "bullets": [
+        "3 camisetas térmicas o técnicas + 1 polo o camisa ligera para cenar.",
+        "4 o 5 juegos de ropa interior y calcetines de moto transpirables.",
+        "1 pantalón desmontable ligero de trekking y 1 forro polar fino comprimible."
+      ]
+    },
+    {
+      "id": "distribucion-pesos-moto",
+      "heading": "Cómo repartir los 20-25 kilos de carga entre depósito, laterales y zaga",
+      "level": 2,
+      "paragraphs": [
+        "En un viaje largo, la moto debe seguir comportándose de forma predecible en puertos de montaña y frenadas de emergencia. No amontones todo el peso detrás del eje trasero en un baúl gigante o un rulo alto.",
+        "Sitúa los objetos densos (herramientas, compresor, agua, electrónica) en la parte baja de las maletas laterales y en la bolsa sobredepósito. Reserva el rulo trasero o el baúl superior para la ropa, el saco de dormir o los cascos cuando aparques."
+      ],
+      "table": {
+        "caption": "Lista maestra de equipaje para 15+ días (objetivo < 23 kg)",
+        "headers": [
+          "Categoría",
+          "Imprescindibles exactos",
+          "Ubicación óptima"
+        ],
+        "rows": [
+          [
+            "Documentación y peajes",
+            "Pasaporte, carnet, Carta Verde, tarjetas, llaves repuesto",
+            "Pernera + copia digital en nube"
+          ],
+          [
+            "Herramientas y pinchazos",
+            "Kit mechas, minicompresor, multiherramienta, bridas, cinta",
+            "Fondo maleta derecha/izquierda o bajo asiento"
+          ],
+          [
+            "Clima y lluvia",
+            "Traje de agua 2 piezas, sotoguantes, braga térmica",
+            "Parte superior accesible de maleta o rulo"
+          ],
+          [
+            "Ropa (ciclo 5 días)",
+            "5 mudas técnicas, calzado ligero, toalla microfibra",
+            "Bolsas de compresión dentro de maletas"
+          ],
+          [
+            "Electrónica y botiquín",
+            "Cargador doble USB-C, powerbank, medicación básica",
+            "Bolsa sobredepósito acolchada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "organizacion-bolsas-compresion",
+      "heading": "Bolsas interiores y cubos de compresión para no desmontar la moto cada tarde",
+      "level": 2,
+      "paragraphs": [
+        "Cuando encadenas quince jornadas de ruta seguidas, desmontar las maletas llenas de barro o subir bultos pesados por escaleras estrechas agota. Usa bolsas interiores textiles o cubos organizadores con cremallera de compresión diferenciados por colores.",
+        "Un cubo para ropa limpia, otro para ropa pendiente de lavar y una bolsa estanca pequeña para aseo te permiten dejar las maletas ancladas a la moto y subir a la habitación en un solo viaje ligero."
+      ],
+      "callout": {
+        "label": "Prueba de fin de semana previa",
+        "text": "Haz una ruta de dos días con la moto cargada exactamente como saldrás al gran viaje. Descubrirás qué correas se aflojan, si la precarga del amortiguador trasero necesita más dureza y qué objetos te sobran antes de estar a mil kilómetros de casa."
+      }
+    },
+    {
+      "id": "herramientas-repuestos-imprescindibles",
+      "heading": "Herramientas y recambios reales sin convertir la moto en un taller",
+      "level": 2,
+      "paragraphs": [
+        "Llevar media caja de herramientas que no sabes usar solo añade peso muerto. Limítate a las llaves específicas de tu moto (eje de ruedas, manetas, tornillería de carenado y batería), un kit de reparación de pinchazos con bombonas o minicompresor USB, fusibles de repuesto y un metro de cable eléctrico.",
+        "Si tu moto usa transmisión por cadena y el viaje supera los 3.000 km, incluye un bote pequeño de grasa de cadena de viaje (75 ml) y comprueba la tensión cada dos o tres días de ruta."
+      ]
+    },
+    {
+      "id": "preparacion-mecanica-precarga",
+      "heading": "Ajuste de suspensiones y presión de neumáticos antes de salir",
+      "level": 2,
+      "paragraphs": [
+        "Sumar 22 kilos de equipaje más el piloto exige adaptar la moto antes del primer kilómetro. Aumenta la precarga del muelle trasero según el manual del fabricante para recuperar el hundimiento (sag) correcto y evitar que el faro deslumbre al tráfico en sentido contrario.",
+        "Ajusta también la presión de los neumáticos a la cifra recomendada para plena carga (habitualmente 2,5 bar delante y 2,9 bar detrás en motos de turismo y maxitrail asfáltico) y revísala en frío cada semana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros de equipaje necesito si viajo solo durante 15 días sin acampar?",
+      "answer": "Si duermes en hoteles o alojamientos, entre 65 y 80 litros totales son más que suficientes (por ejemplo, dos maletas de 37L o unas alforjas de 48L combinadas con una bolsa sobredepósito de 15L). Dejar un 15% de espacio libre facilita guardar el forro de la chaqueta cuando sube la temperatura."
+    },
+    {
+      "question": "¿Y si llevo equipo de camping (tienda, saco y esterilla) para dos semanas?",
+      "answer": "En ese caso necesitarás entre 95 y 115 litros totales. Lo más práctico es colocar la tienda, el saco y la esterilla dentro de un rulo estanco de 40L atado transversalmente sobre el asiento trasero, dejando las dos maletas laterales para ropa, comida y herramientas."
+    },
+    {
+      "question": "¿Qué hago con el equipamiento si tengo que dejar la moto aparcada para visitar una ciudad?",
+      "answer": "Si llevas maletas rígidas con llave, guarda dentro la chaqueta y los guantes. Si viajas con alforjas blandas, utiliza un cable de acero plastificado con candado (tipo Pacsafe o cable largo de bicicleta) pasado por las mangas de la chaqueta y el chasis de la moto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

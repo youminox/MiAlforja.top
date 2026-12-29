@@ -1,0 +1,238 @@
+{
+  "id": 292,
+  "slug": "diferencia-tanklock-vs-tanklocked-cerradura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Givi Tanklock vs TanklockED: Qué Aporta la Cerradura con Llave al Anillo",
+  "metaDescription": "Guía práctica sobre diferencia givi tanklock y tanklocked: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "diferencia givi tanklock y tanklocked",
+  "secondaryKeywords": [
+    "diferencia givi tanklock y tanklocked",
+    "givi st611 tanklock",
+    "givi xs308 tanklock",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre diferencia givi tanklock y tanklocked",
+  "amazonBrandsModels": [
+    "Givi ST611 Tanklock",
+    "Givi XS308 Tanklock"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "De 4 L a 25 L según modelo",
+    "material": "Poliéster 1200D / EVA termoformado + base de nailon",
+    "mountSystem": "Anillo BF específico en el tapón del depósito",
+    "waterproofRating": "Funda de lluvia incluida en la mayoría de modelos",
+    "maxLoadKg": "2 kg a 5 kg recomendados según bolsa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "5 min",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre Givi Tanklock y TanklockED radica en la seguridad frente al robo rápido: ambos sistemas utilizan exactamente los mismos anillos metálicos BF fijados al tapón del depósito, pero TanklockED añade un bombín Security Lock en la base que bloquea la palanca de liberación. Con Tanklock estándar cualquier persona puede soltar la bolsa tirando de la pestaña roja; con TanklockED necesitas la llave para desanclarla de la moto.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre Givi Tanklock estándar y Givi TanklockED",
+    "headers": [
+      "Criterio",
+      "Givi Tanklock",
+      "Givi TanklockED"
+    ],
+    "rows": [
+      [
+        "Anillo sobre depósito (BFxx)",
+        "Idéntico (totalmente compatible)",
+        "Idéntico (no requiere cambiar de anillo)"
+      ],
+      [
+        "Bloqueo de extracción con llave",
+        "No (se suelta tirando de la palanca roja)",
+        "Sí (bombín Security Lock integrado en la base)"
+      ],
+      [
+        "Unificación de llave con maletas",
+        "No aplica",
+        "Sí (compatible con bombines Givi SL102/SL103)"
+      ],
+      [
+        "Rapidez al repostar gasolina",
+        "Instantánea (1 segundo con guantes)",
+        "Rápida si la dejas sin echar la llave; 5 s si está bloqueada"
+      ],
+      [
+        "Seguridad del contenido (cremalleras)",
+        "Admite candado externo en cursores",
+        "Admite candado externo en cursores (la llave solo bloquea el anillo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi ST611 Tanklock",
+      "badge": "Compacta y rígida para uso diario",
+      "bestFor": "Motoristas urbanos y sport-turismo que buscan una bolsa de 6 litros rígida para móvil, cartera, llaves y gafas sin estorbar al manillar",
+      "category": "Bolsa sobredepósito termoformada",
+      "capacitySpec": "6 litros",
+      "materialSpec": "EVA termoformado recubierto de poliéster 900D y PU",
+      "mountSpec": "Sistema Tanklock estándar (requiere anillo BF específico)",
+      "waterproofSpec": "Cremalleras estancas + funda de lluvia incluida",
+      "priceRange": "95€ - 120€",
+      "keySpecs": [
+        "Estructura semirrígida que no se deforma vacía ni a alta velocidad",
+        "Ventana superior transparente para smartphone y puerto de paso para cable USB",
+        "Tiradores de cremallera preparados para colocar un candado pequeño"
+      ],
+      "pros": [
+        "Tamaño muy contenido que no limita el ángulo de giro en casi ninguna moto",
+        "Se monta y desmonta en un segundo al llegar al trabajo o al repostar"
+      ],
+      "cons": [
+        "Al ser Tanklock sin ED, conviene llevársela contigo al aparcar en la calle",
+        "Capacidad justa si quieres meter una botella grande o cámara réflex"
+      ],
+      "analysis": "La Givi ST611 representa la esencia del Tanklock original: ligereza y agilidad. Al tener solo 6 litros, está pensada para llevarla encima al bajarte de la moto gracias a su asa y correa de hombro, por lo que la ausencia de cerradura en el anillo rara vez supone un inconveniente real en uso diario.",
+      "queryES": "Givi ST611 Tanklock bolsa deposito",
+      "queryUS": "Givi ST611 Tanklock tank bag"
+    },
+    {
+      "name": "Givi XS308 Tanklock",
+      "badge": "Capacidad rutera para maxitrail",
+      "bestFor": "Viajeros de trail y touring con depósitos curvados que necesitan 20 litros de capacidad y bolsillos laterales desmontables",
+      "category": "Bolsa sobredepósito extensible",
+      "capacitySpec": "20 litros expandibles",
+      "materialSpec": "Poliéster Guzy600D con inserciones en PU y base antideslizante",
+      "mountSpec": "Sistema Tanklock (ajustable longitudinalmente en la base)",
+      "waterproofSpec": "Funda impermeable de alta visibilidad incluida",
+      "priceRange": "135€ - 170€",
+      "keySpecs": [
+        "Base curva adaptada específicamente a depósitos inclinados de maxitrail",
+        "Tres bolsillos exteriores desmontables que pueden usarse como riñonera",
+        "Portamapas transparente superior y salida de cables protegida"
+      ],
+      "pros": [
+        "Gran volumen útil para cámara, chubasquero, documentación y herramientas",
+        "La base regulable permite alejarla del manillar o del pecho del piloto"
+      ],
+      "cons": [
+        "Por su tamaño de 20 litros resulta incómoda de cargar en mano si haces turismo a pie",
+        "No incluye bloqueo TanklockED en el anillo de serie"
+      ],
+      "analysis": "La Givi XS308 es un clásico entre viajeros de BMW GS, Africa Twin o V-Strom. Precisamente por su gran tamaño de 20 litros es un buen ejemplo de cuándo valorar una versión TanklockED (como la gama UT o WL con cerradura): en paradas rápidas para pagar el peaje o tomar un café junto a la moto, bloquear la base evita que alguien se la lleve de un tirón.",
+      "queryES": "Givi XS308 Tanklock 20L",
+      "queryUS": "Givi XS308 Tanklock tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-interno-tanklock-y-tanklocked",
+      "heading": "Cómo funciona el bloqueo con llave en el sistema TanklockED",
+      "level": 2,
+      "paragraphs": [
+        "Ambos sistemas parten de la misma idea brillante: atornillar una brida metálica específica (serie BF de Givi o Kappa) sobre los tornillos de la boca del depósito, manteniendo la bolsa flotando unos milímetros por encima de la pintura para evitar arañazos.",
+        "En una bolsa Tanklock convencional, bajo la base hay un aro plástico con una palanca roja accionada por un muelle. Basta tirar de ella para liberar los pestillos y levantar la bolsa. En una bolsa TanklockED, esa misma base incorpora un bombín Security Lock que bloquea mecánicamente el recorrido de la palanca roja: aunque alguien tire de ella, la bolsa permanece anclada al depósito."
+      ],
+      "bullets": [
+        "No necesitas cambiar el anillo BF de tu moto si pasas de Tanklock a TanklockED.",
+        "Puedes circular con la cerradura abierta para repostar rápido y echar la llave solo al aparcar.",
+        "El bombín de la bolsa puede sustituirse por uno del kit SL102/SL103 para usar la llave de tus maletas."
+      ]
+    },
+    {
+      "id": "lo-que-si-protege-y-lo-que-no",
+      "heading": "Qué protege realmente la cerradura TanklockED (y sus límites)",
+      "level": 2,
+      "paragraphs": [
+        "Es importante no confundir el bloqueo del anillo con una caja fuerte textil. La llave de una bolsa TanklockED impide que un oportunista desenganche la bolsa completa de la moto en dos segundos aprovechando un descuido en una gasolinera o terraza.",
+        "Sin embargo, la cerradura de la base no bloquea las cremalleras del compartimento principal. Si dejas objetos dentro con la bolsa puesta en la moto, deberás pasar un pequeño candado de combinación por los ojales metálicos de los cursores de la cremallera; aun así, recuerda que sigue siendo una bolsa blanda o semirrígida que podría cortarse si dejas la moto desatendida durante horas."
+      ],
+      "callout": {
+        "label": "Uso inteligente en paradas cortas",
+        "text": "TanklockED brilla en paradas de 5 a 20 minutos (repostar, entrar a pagar, tomar un café con la moto a la vista o hacer una foto en un mirador), donde evita el clásico hurto al descuido sin obligarte a cargar con la bolsa."
+      }
+    },
+    {
+      "id": "inconvenientes-practicos-de-tanklocked",
+      "heading": "Desventajas prácticas frente al Tanklock tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Añadir un bombín de seguridad tiene dos pequeños peajes en el uso diario. El primero es el gesto adicional al repostar: si acostumbras a echar la llave cada vez que bajas de la moto, al llegar a la gasolinera tendrás que sacar la llave de la bolsa (o usar la de las maletas si está unificada) antes de poder levantarla para abrir el tapón del depósito.",
+        "El segundo es el precio y el peso ligeramente superior de la base reforzada, además de que la oferta de modelos TanklockED es más reducida que la amplia gama Tanklock estándar (que abarca desde bolsas mini de 4 litros hasta modelos trail de 20 o 25 litros)."
+      ],
+      "table": {
+        "caption": "Guía de decisión rápida: Tanklock vs TanklockED",
+        "headers": [
+          "Perfil de motorista",
+          "Sistema recomendado",
+          "Motivo principal"
+        ],
+        "rows": [
+          [
+            "Uso urbano con bolsa pequeña (4-6 L)",
+            "Tanklock estándar",
+            "Te llevas la bolsa contigo en la mano sin esfuerzo"
+          ],
+          [
+            "Viajes largos con paradas frecuentes",
+            "TanklockED",
+            "Evita robos rápidos en gasolineras y áreas de servicio"
+          ],
+          [
+            "Moto ya equipada con baúl Security Lock",
+            "TanklockED (unificado)",
+            "Abres maletas y desbloqueas depósito con una sola llave"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-anillos-bf-y-kappa",
+      "heading": "Compatibilidad con anillos Givi BF y bolsas Kappa",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente antes de comprar en Amazon es si el anillo metálico cambia entre versiones. La respuesta es no: cualquier anillo BF específico para tu modelo de motocicleta sirve indistintamente para bolsas Tanklock, TanklockED y el sistema equivalente de Kappa (Tanklock / Klic).",
+        "Al instalar la base de la bolsa por primera vez, puedes regular la posición longitudinal deslizando la placa inferior antes de apretar los cuatro tornillos. Dedica dos minutos a girar el manillar a tope hacia ambos lados para comprobar que ni los mandos ni la llave de contacto golpean la bolsa."
+      ],
+      "bullets": [
+        "Verifica siempre la referencia exacta de anillo BF para el año de tu moto.",
+        "En motos con arranque Keyless (sin llave), la cerradura de la bolsa no interfiere con la antena del depósito.",
+        "Mantén limpia de arena la corona plástica del anillo para que el clic de cierre sea suave."
+      ]
+    },
+    {
+      "id": "mantenimiento-base-y-llave",
+      "heading": "Cuidado de la palanca y del bombín en la base",
+      "level": 3,
+      "paragraphs": [
+        "Tanto si eliges Tanklock como TanklockED, la base está expuesta a lluvia y salpicaduras del paso de rueda delantero o del propio lavado de la moto. Si notas que la palanca roja pierde retorno o que el bombín TanklockED gira áspero, evita el aceite húmedo y aplica una pulverización mínima de lubricante seco de PTFE en las guías móviles y dentro de la cerradura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo convertir una bolsa Tanklock normal en TanklockED comprando solo el bombín?",
+      "answer": "No. La base inferior de una bolsa Tanklock estándar no tiene el alojamiento ni el mecanismo interno para alojar el cilindro Security Lock. Tendrías que comprar una bolsa que ya venga equipada de fábrica con el sistema TanklockED."
+    },
+    {
+      "question": "¿El anillo BF del depósito es el mismo para Tanklock y TanklockED?",
+      "answer": "Sí, ambos sistemas utilizan exactamente el mismo anillo metálico BF específico para cada moto. Si cambias de bolsa en el futuro, no tendrás que volver a desmontar los tornillos del tapón de combustible."
+    },
+    {
+      "question": "¿Se puede usar la misma llave de las maletas Givi en una bolsa TanklockED?",
+      "answer": "Sí. Siempre que tus maletas usen cerradura Security Lock, puedes instalar un bombín del mismo código (mediante los kits SL102, SL103 o SL105) en la bolsa TanklockED para manejar todo con una sola llave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

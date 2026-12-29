@@ -1,0 +1,217 @@
+{
+  "id": 71,
+  "slug": "como-repartir-pesos-moto-viaje-centro-gravedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Cómo Repartir los Pesos en la Moto (Regla 40-40-20) para Mantener el Equilibrio",
+  "metaDescription": "Guía práctica sobre como repartir peso equipaje en moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "como repartir peso equipaje en moto",
+  "secondaryKeywords": [
+    "como repartir peso equipaje en moto",
+    "givi grt720 canyon",
+    "givi xs308 tanklock",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como repartir peso equipaje en moto",
+  "amazonBrandsModels": [
+    "Givi GRT720 Canyon",
+    "Givi XS308 Tanklock"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "50 L + 20 L",
+    "material": "Cordura / Poliéster 1200D",
+    "mountSystem": "Monokey / Tanklock",
+    "waterproofRating": "Impermeable IPX5 / Funda",
+    "maxLoadKg": "5 kg por lado / 2 kg depósito"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para repartir el peso en moto con seguridad aplica la regla 40-40-20: coloca el 40 % de la carga en el fondo de la maleta o alforja izquierda, otro 40 % en la derecha (equilibrados en báscula) y como máximo un 20 % en la zona alta o trasera para objetos ligeros. Complementa con una bolsa sobredepósito para compensar el tren delantero y aumenta la precarga del amortiguador trasero.",
+  "products": [
+    {
+      "name": "Givi GRT720 Canyon",
+      "badge": "Centro de Gravedad Bajo",
+      "bestFor": "Trail y aventura que buscan equilibrio lateral sin peso excesivo",
+      "category": "Alforjas laterales semirrígidas",
+      "capacitySpec": "25 L + 25 L (50 litros totales)",
+      "materialSpec": "Poliéster 1200D y Hypalon resistente a abrasión",
+      "mountSpec": "Sistema Monokey sobre herrajes laterales",
+      "waterproofSpec": "Bolsa interna amarilla impermeable IPX5 extraíble",
+      "priceRange": "360–440 EUR",
+      "keySpecs": [
+        "Formato compacto que acerca la carga al chasis",
+        "Correas de compresión para evitar desplazamientos internos",
+        "Base inferior reforzada para soportar objetos pesados abajo",
+        "Anclaje rápido con cerradura Security Lock"
+      ],
+      "pros": [
+        "Mantiene el centro de gravedad mucho más bajo que un baúl grande",
+        "Reduce la inercia en cambios rápidos de dirección",
+        "Resiste caídas en tierra sin doblar el subchasis"
+      ],
+      "cons": [
+        "Requiere herrajes laterales específicos para la moto",
+        "Capacidad limitada si viajas con mucho equipo de invierno"
+      ],
+      "analysis": "Las Givi GRT720 Canyon están pensadas para cumplir la regla 40-40-20 de forma natural. Al situar dos bloques de 25 litros pegados al basculante y lejos del voladizo trasero, permiten cargar herramientas y agua en la parte baja sin provocar oscilaciones en el manillar a velocidad de autopista.",
+      "queryES": "Givi GRT720 Canyon alforjas moto",
+      "queryUS": "Givi GRT720 Canyon saddlebags"
+    },
+    {
+      "name": "Givi XS308 Tanklock",
+      "badge": "Equilibrio Delantero",
+      "bestFor": "Compensar el peso trasero cargando el depósito",
+      "category": "Bolsa sobredepósito",
+      "capacitySpec": "20 litros extensibles",
+      "materialSpec": "Guzy600D con insertos en PU",
+      "mountSpec": "Anillo Tanklock sobre el tapón de combustible",
+      "waterproofSpec": "Funda impermeable de alta visibilidad incluida",
+      "priceRange": "115–145 EUR",
+      "keySpecs": [
+        "Anclaje sin imanes ni correas que rayen la pintura",
+        "Ubicación centrada sobre el punto de equilibrio de la moto",
+        "Bolsillos laterales de acceso rápido para documentación",
+        "Paso de cable para alimentación USB"
+      ],
+      "pros": [
+        "Devuelve aplomo al tren delantero cuando llevas maletas atrás",
+        "Se quita en dos segundos para repostar o parar a comer",
+        "Ideal para objetos densos pero compactos (baterías, cámara, candado)"
+      ],
+      "cons": [
+        "Necesita brida BF específica para el modelo de moto",
+        "En motos muy deportivas puede limitar algo el giro o la postura"
+      ],
+      "analysis": "La Givi XS308 Tanklock es la pieza clave para evitar que la moto se vuelva ligera de dirección. Al trasladar entre 2 y 3 kilos de objetos densos sobre el depósito, contrarrestas parte del momento de palanca que generan las maletas y el pasajero sobre la rueda trasera.",
+      "queryES": "Givi XS308 Tanklock bolsa sobredeposito",
+      "queryUS": "Givi XS308 Tanklock tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-centro-gravedad-moto",
+      "heading": "Por qué el reparto de pesos cambia por completo el comportamiento de tu moto",
+      "level": 2,
+      "paragraphs": [
+        "Una motocicleta mantiene la trayectoria gracias al equilibrio entre las masas suspendidas y el avance de la horquilla. Cuando añades 25 o 30 kilos de equipaje detrás del eje trasero, se produce un efecto palanca que hunde el amortiguador posterior, abre el ángulo de lanzamiento y descarga peso del neumático delantero.",
+        "El síntoma inmediato es una dirección imprecisa al acelerar fuerte, mayor sensibilidad al viento lateral y la aparición de shimmies (oscilaciones del manillar entre 60 y 90 km/h al soltar ligeramente la presión de las manos). Colocar la masa lo más baja y centrada posible entre ambos ejes elimina casi por completo este efecto."
+      ],
+      "bullets": [
+        "Centro de gravedad bajo: reduce el esfuerzo necesario para inclinar la moto y levantarla en curvas enlazadas.",
+        "Masa centrada entre ejes: disminuye el momento polar de inercia, evitando que la trasera quiera seguir recta en frenadas.",
+        "Simetría izquierda-derecha: evita que la moto tire hacia un lado al rodar en línea recta o frenar sobre firme irregular."
+      ]
+    },
+    {
+      "id": "regla-40-40-20-explicada",
+      "heading": "La regla 40-40-20 paso a paso: qué meter en cada compartimento",
+      "level": 2,
+      "paragraphs": [
+        "La regla 40-40-20 divide el peso total del equipaje —no el volumen— en tres zonas claras. El 80 % de los kilos debe viajar repartido a partes iguales entre el lateral izquierdo y el derecho, siempre en la mitad inferior de cada maleta o alforja.",
+        "El 20 % restante corresponde al baúl trasero o bolsa sobre el asiento del pasajero. Este espacio está pensado para objetos voluminosos pero muy ligeros, como un saco de dormir, el traje de agua o una chaqueta térmica, nunca para botellas de agua o herramientas de acero."
+      ],
+      "callout": {
+        "label": "Truco de báscula antes de salir",
+        "text": "Pesa cada maleta cerrada con una báscula de mano antes de anclarla a la moto. Si hay más de 1,5 kg de diferencia entre la izquierda y la derecha, pasa un neceser o el juego de herramientas al lado más ligero."
+      }
+    },
+    {
+      "id": "tabla-distribucion-carga",
+      "heading": "Tabla técnica de distribución ideal de equipaje por zonas",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta referencia para organizar tu equipaje antes de cada ruta larga y mantener la geometría de la moto dentro de márgenes seguros."
+      ],
+      "table": {
+        "caption": "Distribución recomendada según peso, altura y ubicación en la moto",
+        "headers": [
+          "Zona de carga",
+          "% de peso ideal",
+          "Qué guardar aquí",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Fondo maleta / alforja izquierda",
+            "40 % (zona baja)",
+            "Herramientas, compresor, botiquín, calzado",
+            "Objetos pesados pegados a la tapa exterior"
+          ],
+          [
+            "Fondo maleta / alforja derecha",
+            "40 % (zona baja)",
+            "Agua, hornillo, cadenas o candado de disco",
+            "Descompensar más de 1,5 kg respecto al otro lado"
+          ],
+          [
+            "Baúl trasero / rulo superior",
+            "Máx. 20 %",
+            "Saco de dormir, impermeable, ropa ligera",
+            "Botellas de líquido, herramientas o portátiles pesados"
+          ],
+          [
+            "Bolsa sobredepósito",
+            "2–3 kg densos",
+            "Powerbank, cámara, llaves, documentación",
+            "Altura excesiva que bloquee cuadro o manillar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-bolsa-sobredeposito",
+      "heading": "El papel estratégico de la bolsa sobredepósito y el asiento del pasajero",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas en solitario sin acompañante, el mejor sitio para llevar una bolsa impermeable tipo rulo o los objetos más pesados es precisamente el asiento del pasajero, justo por delante del eje trasero. Esa posición concentra el peso dentro de la batalla de la moto en lugar de colgarlo por detrás del piloto trasero.",
+        "Cuando viajas con pasajero y ese asiento queda ocupado, la bolsa sobredepósito cobra aún más valor: esos 2 o 3 kilos situados sobre el depósito compensan parcialmente el peso atrasado del acompañante y ayudan a que la rueda delantera mantenga contacto firme en aceleraciones y en puerto de montaña."
+      ]
+    },
+    {
+      "id": "ajuste-suspensiones-presiones",
+      "heading": "Ajustes obligatorios tras cargar la moto: precarga trasera y presión en frío",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un reparto 40-40-20 perfecto, añadir 25 kilos de equipaje modifica el recorrido estático de la suspensión trasera. Si no ajustas la moto, viajarás haciendo topes en los baches y con el haz del faro apuntando hacia arriba, deslumbrando al tráfico contrario.",
+        "Antes de arrancar la ruta, gira el pomo de precarga del amortiguador trasero hacia la posición de carga máxima (o añade los clics indicados en el manual de propietario) y comprueba en frío la presión de ambos neumáticos. La mayoría de fabricantes recomiendan subir entre 0,2 y 0,4 bar en la rueda trasera cuando se circula con maletas y pasajero."
+      ],
+      "bullets": [
+        "Mide el sag con la moto cargada: el hundimiento trasero no debe superar un tercio del recorrido total de la suspensión.",
+        "Cierra ligeramente el hidráulico de extensión (rebote) si notas que la zaga rebota dos veces tras pasar un badén.",
+        "Regula la altura del faro delantero si tu moto dispone de palanca o tornillo de ajuste rápido para carga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso llevar el baúl trasero muy cargado si no llevo maletas laterales?",
+      "answer": "Sí, superar los 5–8 kg en un baúl trasero sin contrapeso lateral ni delantero suele provocar inestabilidad en la dirección a partir de 100 km/h y somete a mucha fatiga a los tornillos de la parrilla."
+    },
+    {
+      "question": "¿Qué hago si mis dos maletas tienen distinta capacidad por el escape?",
+      "answer": "En configuraciones asimétricas (por ejemplo, 37 L en el lado del escape y 48 L en el opuesto), mete los objetos más pesados y compactos en la maleta pequeña y deja la más grande para ropa o volumen ligero. Así igualas el peso aunque el volumen sea distinto."
+    },
+    {
+      "question": "¿Debo ajustar la presión de los neumáticos solo cuando llevo pasajero?",
+      "answer": "Conviene revisarla también cuando viajas solo con juego completo de maletas y bolsa sobredepósito, especialmente en la rueda trasera. Consulta la tabla de carga plena en el manual o en la pegatina del basculante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

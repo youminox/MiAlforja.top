@@ -1,0 +1,248 @@
+{
+  "id": 309,
+  "slug": "impermeabilidad-ipx5-vs-ipx6-vs-ipx7-equipaje-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "IPX5 vs IPX6 vs IPX7 en Equipaje de Moto: Qué Significa Bajo Lluvia Real",
+  "metaDescription": "Guía práctica sobre diferencia ipx5 ipx6 ipx7 bolsas moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "diferencia ipx5 ipx6 ipx7 bolsas moto",
+  "secondaryKeywords": [
+    "diferencia ipx5 ipx6 ipx7 bolsas moto",
+    "kriega us-20 drypack",
+    "rhinowalk rulo 40l",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre diferencia ipx5 ipx6 ipx7 bolsas moto",
+  "amazonBrandsModels": [
+    "Kriega US-20 Drypack",
+    "Rhinowalk Rulo 40L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "20L - 60L (bolsas estancas)",
+    "material": "Cordura / TPU / PVC Tarpaulin con costuras termosoldadas",
+    "mountSystem": "Correas al subchasis o parrilla trasera",
+    "waterproofRating": "IPX5 / IPX6 / IPX7 según ensayo IEC 60529",
+    "maxLoadKg": "5 kg - 12 kg según anclaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Bajo la norma IEC 60529, IPX5 resiste chorros de agua a baja presión (suficiente para lluvia moderada), IPX6 soporta chorros potentes a alta presión como los que sufre una bolsa a 120 km/h bajo tormenta o el agua proyectada por la rueda trasera, e IPX7 garantiza inmersión temporal hasta 1 metro durante 30 minutos. Para viajar en moto sin fundas externas, busca siempre un mínimo de IPX6 real o cierre enrollable con costuras termosoldadas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de grados IPX aplicados a equipaje de moto",
+    "headers": [
+      "Grado IP",
+      "Ensayo oficial IEC 60529",
+      "Equivalencia real en moto",
+      "Tipo de cierre habitual",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "IPX4",
+        "Salpicaduras desde cualquier ángulo",
+        "Llovizna corta o asfalto húmedo",
+        "Cremallera estándar con solapa",
+        "Necesita funda impermeable en lluvia"
+      ],
+      [
+        "IPX5",
+        "Chorro de agua (boquilla 6,3 mm, 12,5 l/min)",
+        "Lluvia constante en ciudad o carretera secundaria",
+        "Cremallera sellada o roll-top básico",
+        "Adecuada para trayectos medios"
+      ],
+      [
+        "IPX6",
+        "Chorro potente (boquilla 12,5 mm, 100 l/min)",
+        "Diluvio en autopista a 120 km/h y spray de rueda",
+        "Cierre enrollable (3 vueltas) + termosoldado",
+        "Estándar ideal para mototurismo"
+      ],
+      [
+        "IPX7",
+        "Inmersión a 1 metro durante 30 minutos",
+        "Vadeo de ríos off-road y caída en charco profundo",
+        "Roll-top estanco o cremallera TIZIP hermética",
+        "Imprescindible en trail/enduro extremo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kriega US-20 Drypack",
+      "badge": "Estanqueidad garantizada sin fundas",
+      "bestFor": "Motoristas que viajan con cualquier clima y quieren un sistema modular 100% impermeable sin depender de fundas de lluvia",
+      "category": "Bolsa de sillín modular estanca",
+      "capacitySpec": "20 litros",
+      "materialSpec": "Cordura 420D Lite con forro interior blanco impermeable extraíble",
+      "mountSpec": "4 correas con ganchos de aleación al subchasis",
+      "waterproofSpec": "Compartimento principal 100% estanco (roll-top)",
+      "priceRange": "135€ - 165€",
+      "keySpecs": [
+        "Forro interior blanco con costuras selladas lavable y reemplazable",
+        "Sistema modular ampliable acoplando bolsas US-5, US-10 o US-30",
+        "Bolsillo lateral con cremallera YKK resistente al agua"
+      ],
+      "pros": [
+        "Aguanta horas de autopista bajo tormenta sin calar una gota",
+        "El forro blanco facilita encontrar objetos pequeños en el fondo"
+      ],
+      "cons": [
+        "El bolsillo exterior con cremallera es resistente al agua, pero no sumergible como el cuerpo principal",
+        "Precio superior al de bolsas genéricas de PVC"
+      ],
+      "analysis": "La Kriega US-20 Drypack es la referencia en bolsas traseras estancas porque separa la resistencia a la abrasión exterior (Cordura) de la barrera impermeable interior (forro blanco termosellado). Aunque la lona exterior se moje o roce con el polvo, el compartimento principal enrollable mantiene la ropa y la electrónica completamente secas.",
+      "queryES": "Kriega US-20 Drypack bolsa moto",
+      "queryUS": "Kriega US-20 Drypack"
+    },
+    {
+      "name": "Rhinowalk Rulo 40L",
+      "badge": "Mejor relación precio-estanqueidad",
+      "bestFor": "Viajeros que buscan un petate trasero amplio de PVC termosoldado con certificación estanca para grandes rutas",
+      "category": "Rulo estanco de sillín o parrilla",
+      "capacitySpec": "40 litros",
+      "materialSpec": "PVC Tarpaulin 500D termosoldado de alta frecuencia",
+      "mountSpec": "4 correas con hebillas de aluminio/nylon y válvula de aire",
+      "waterproofSpec": "Estanqueidad equivalente IPX6 / IPX7 con 3 vueltas de cierre",
+      "priceRange": "45€ - 65€",
+      "keySpecs": [
+        "Costuras selladas por radiofrecuencia sin perforaciones de aguja",
+        "Válvula lateral de purga para sacar el aire y comprimir el volumen",
+        "Base reforzada antideslizante y detalles reflectantes"
+      ],
+      "pros": [
+        "Muy económica frente a marcas europeas manteniendo lona gruesa y estanca",
+        "Fácil de limpiar con manguera tras rutas con barro"
+      ],
+      "cons": [
+        "El PVC se vuelve algo más rígido con temperaturas bajo cero",
+        "Al ser un único compartimento grande conviene usar bolsas organizadoras dentro"
+      ],
+      "analysis": "El Rhinowalk Rulo 40L demuestra que no hace falta gastar cientos de euros para conseguir protección real frente a lluvia intensa. Su construcción en tarpaulin termosoldado con cierre enrollable de tres pliegues impide que el agua a presión lanzada por la rueda trasera o el rebufo de un camión penetre en el interior.",
+      "queryES": "Rhinowalk rulo 40L impermeable moto",
+      "queryUS": "Rhinowalk 40L waterproof motorcycle tail bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-la-norma-ipx",
+      "heading": "Qué mide exactamente la norma IPX en el equipaje de moto",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas IP provienen de Ingress Protection (norma internacional IEC 60529). El primer dígito indica protección contra sólidos y polvo; cuando aparece una X (IPX5, IPX6, IPX7), significa que el fabricante no ha certificado oficialmente la resistencia al polvo y solo declara el nivel frente a líquidos.",
+        "En el mundo de la moto este detalle importa mucho porque el agua nunca cae en vertical a 0 km/h. A 120 km/h bajo un aguacero, la presión dinámica del viento empuja las gotas contra las cremalleras y costuras con una fuerza equivalente a un chorro a presión, mientras la rueda trasera proyecta agua mezclada con arenilla desde abajo."
+      ],
+      "bullets": [
+        "IPX4: solo tolera salpicaduras; en autopista cala en menos de 20 minutos.",
+        "IPX5: resiste chorros suaves (12,5 litros por minuto); válida para lluvia urbana o uso con pantalla alta.",
+        "IPX6: soporta chorros de gran caudal (100 litros por minuto); es el umbral seguro para lluvia fuerte en carretera.",
+        "IPX7: resiste inmersión temporal a 1 metro durante 30 minutos; pensada para vadeos off-road."
+      ]
+    },
+    {
+      "id": "por-que-una-cremallera-no-basta",
+      "heading": "Cremalleras selladas frente a cierre enrollable (roll-top)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas bolsas de depósito o alforjas textiles anuncian cremalleras impermeables o revestidas de goma, pero una cremallera convencional —por muy buena solapa que lleve— suele tener un límite en torno a IPX4 o IPX5. Con el paso de los meses, el polvo de la carretera desgasta el recubrimiento de poliuretano de los dientes.",
+        "Por eso las bolsas realmente estancas (IPX6 e IPX7), como la Kriega US-20 Drypack o el Rhinowalk Rulo 40L, recurren al cierre enrollable tipo roll-top o a cremalleras herméticas TIZIP. Al doblar la boca tres veces sobre sí misma y cerrar la hebilla, no hay ningún hueco físico por donde pueda entrar el agua."
+      ],
+      "callout": {
+        "label": "El error típico al cerrar un rulo estanco",
+        "text": "Si solo das una o dos vueltas al cierre enrollable porque la bolsa va demasiado llena, el agua puede entrar por capilaridad a través de los laterales. Asegúrate de dejar margen suficiente para dar al menos tres vueltas completas y tensar bien la cinta."
+      }
+    },
+    {
+      "id": "fundas-lluvia-vs-bolsa-termosoldada",
+      "heading": "Fundas de lluvia incluidas frente a bolsas termosoldadas",
+      "level": 2,
+      "paragraphs": [
+        "Las alforjas y bolsas textiles de poliéster 600D suelen incluir una funda impermeable de nylon con goma elástica. Aunque funcionan bien en ciudad, en autopista presentan tres inconvenientes: se hinchan como un globo con el viento, acumulan agua en la parte inferior por donde entra el spray de la rueda y pueden salir volando si no se atan con una cinta extra.",
+        "Cuando viajas varios días seguidos por zonas lluviosas, una bolsa termosoldada IPX6 elimina la necesidad de parar en el arcén a poner fundas cuando empieza a caer el chaparrón."
+      ],
+      "table": {
+        "caption": "Comportamiento real según el tipo de construcción de la bolsa",
+        "headers": [
+          "Construcción",
+          "Costuras",
+          "Comportamiento a 120 km/h",
+          "Mantenimiento"
+        ],
+        "rows": [
+          [
+            "Poliéster 600D + funda externa",
+            "Cosidas con hilo",
+            "La funda flanea y puede embolsar aire",
+            "Secar la funda y lavar el barro acumulado"
+          ],
+          [
+            "Cordura + forro interno sellado",
+            "Selladas en el forro",
+            "Muy estable; el exterior se moja pero no pesa",
+            "Lavar forro extraíble si se ensucia"
+          ],
+          [
+            "PVC / TPU termosoldado",
+            "Soldadura alta frecuencia",
+            "Totalmente estanca y fácil de limpiar",
+            "Pasar un paño húmedo; vigilar roces con el escape"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-el-vapor-y-condensacion",
+      "heading": "Condensación interna: cuando la bolsa es IPX7 pero la ropa sale húmeda",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que sorprende a muchos motoristas es abrir una bolsa IPX7 totalmente estanca tras un día de ruta y notar humedad en el interior. Eso no siempre significa que haya entrado agua de fuera: si metes un traje de agua mojado, unos guantes sudados o ropa tibia dentro de una bolsa hermética y luego baja la temperatura exterior, se genera condensación interna.",
+        "La solución es sencilla: guarda la ropa húmeda en una bolsa aparte o dentro de la red elástica exterior de la mochila/rulo, y mete una pequeña bolsita de gel de sílice si transportas cámaras fotográficas o drones en el interior."
+      ],
+      "bullets": [
+        "No mezcles prendas húmedas con ropa seca dentro del mismo compartimento estanco.",
+        "Abre el cierre enrollable al llegar al hotel para ventilar el interior.",
+        "Comprueba que las válvulas de purga queden bien roscadas antes de salir bajo lluvia."
+      ]
+    },
+    {
+      "id": "guia-rapida-eleccion-ipx",
+      "heading": "Qué nivel IPX elegir según tu tipo de ruta",
+      "level": 3,
+      "paragraphs": [
+        "Si solo haces salidas de fin de semana con buen tiempo y llevas la funda de lluvia por si acaso, un equipaje IPX4/IPX5 es suficiente. Para viajes largos por carretera o clima cambiante, apuesta directamente por IPX6 con cierre enrollable de tres vueltas. Reserva el nivel IPX7 para rutas trail con vadeos profundos o travesías off-road donde la moto pueda caer en un río."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una bolsa IPX6 aguanta varias horas seguidas lloviendo en autopista?",
+      "answer": "Sí. El grado IPX6 está diseñado precisamente para soportar chorros de agua a alta presión, equivalentes al viento y al agua proyectada por la rueda trasera a velocidad de autopista, siempre que el cierre enrollable esté bien doblado."
+    },
+    {
+      "question": "¿La diferencia entre IPX6 e IPX7 se nota en carretera?",
+      "answer": "En asfalto apenas hay diferencia si la bolsa tiene cierre roll-top y costuras termosoldadas. El IPX7 solo marca una diferencia real si la bolsa queda sumergida bajo el agua en un vadeo o charco profundo."
+    },
+    {
+      "question": "¿Las maletas rígidas de aluminio tienen certificación IPX?",
+      "answer": "La mayoría de maletas de aluminio de calidad (Givi, Shad, SW-Motech) utilizan juntas de goma en la tapa que equivalen a una protección IPX5/IPX6 frente a lluvia, aunque si se deforman tras una caída pueden perder estanqueidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

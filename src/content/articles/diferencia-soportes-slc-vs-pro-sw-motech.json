@@ -1,0 +1,259 @@
+{
+  "id": 350,
+  "slug": "diferencia-soportes-slc-vs-pro-sw-motech",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Soportes SLC vs PRO Side Carrier de SW-Motech: Diferencias de Carga y Uso",
+  "metaDescription": "Guía práctica sobre diferencia soportes sw motech slc y pro: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "diferencia soportes sw motech slc y pro",
+  "secondaryKeywords": [
+    "diferencia soportes sw motech slc y pro",
+    "sw-motech legend gear lc2",
+    "sw-motech trax adv",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre diferencia soportes sw motech slc y pro",
+  "amazonBrandsModels": [
+    "SW-Motech Legend Gear LC2",
+    "SW-Motech TRAX ADV"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "9,8L-13,5L (SLC) vs 37L-45L (PRO)",
+    "material": "Tubo de acero 16 mm vs Acero de 2,5 mm",
+    "mountSystem": "Fijo discreto (SLC) vs Quick-Lock extraíble (PRO)",
+    "waterproofRating": "Compatible con alforjas y aluminio",
+    "maxLoadKg": "5 kg/lado (SLC) vs 12,5+ kg/lado (PRO)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre los soportes SW-Motech SLC y PRO Side Carrier está en la carga y el equipaje admitido. El SLC es un herraje tubular ligero y fijo para alforjas blandas o maletas compactas (Legend Gear, Urban ABS, SysBag S/M hasta 5 kg/lado), mientras que el PRO es un bastidor de acero de 2,5 mm desmontable con cierres Quick-Lock diseñado para maletas rígidas de aluminio TRAX ADV y rutas exigentes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Soporte lateral SW-Motech SLC vs PRO Side Carrier",
+    "headers": [
+      "Especificación",
+      "SW-Motech SLC Side Carrier",
+      "SW-Motech PRO Side Carrier"
+    ],
+    "rows": [
+      [
+        "Construcción",
+        "Acero tubular compacto específico por moto",
+        "Acero de 2,5 mm reforzado de perfil ancho"
+      ],
+      [
+        "Desmontaje del herraje",
+        "Fijo con tornillos (estética discreta)",
+        "Quick-Lock rápido en segundos con moneda/llave"
+      ],
+      [
+        "Equipaje compatible",
+        "Legend Gear LC1/LC2, Urban ABS, SysBag S/M",
+        "TRAX ADV/ION, SysBag WP L, Givi/Kappa (con kit)"
+      ],
+      [
+        "Capacidad de carga típica",
+        "Hasta 5 kg por lado (según bolsa)",
+        "Pensado para maletas de 37L-45L y carga pesada"
+      ],
+      [
+        "Motos habituales",
+        "Naked, retro, scrambler, sport-touring",
+        "Maxitrail, trail medias y grandes ruters"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech Legend Gear LC2",
+      "badge": "Referencia para soporte SLC",
+      "bestFor": "Motos naked, neo-retro y scrambler que buscan alforjas clásicas con anclaje rápido sin herrajes aparatosos",
+      "category": "Alforja lateral para soporte SLC",
+      "capacitySpec": "13,5 litros por unidad",
+      "materialSpec": "Lona encerada resistente al agua + cuero sintético Napalon",
+      "mountSpec": "Sistema de cierre rápido de fibra de vidrio sobre soporte SLC",
+      "waterproofSpec": "Bolsa interior impermeable de poliamida incluida",
+      "priceRange": "180€ - 210€ (por unidad)",
+      "keySpecs": [
+        "Se engancha y desengancha del soporte SLC con un clic en dos segundos",
+        "Placa trasera rígida compatible con los tres puntos de fijación del SLC",
+        "Estética vintage que no rompe las líneas de motos clásicas o naked"
+      ],
+      "pros": [
+        "Cuando quitas la alforja, el soporte SLC pasa casi desapercibido junto al colín",
+        "Peso muy contenido que no altera la agilidad en ciudad ni curvas"
+      ],
+      "cons": [
+        "Capacidad justa de 13,5L por lado, pensada para escapadas de fin de semana",
+        "No incluye cerradura con llave metálica en la bolsa"
+      ],
+      "analysis": "La SW-Motech Legend Gear LC2 muestra exactamente para qué nació el soporte SLC: ofrecer un anclaje sólido que evite rozar la carrocería sin convertir una moto estilizada en un andamio metálico. Su enganche de tres puntos sobre el tubular del SLC elimina cualquier flaneo a ritmo de autopista y permite dejar la moto limpia en segundos.",
+      "queryES": "SW-Motech Legend Gear LC2 alforja",
+      "queryUS": "SW-Motech Legend Gear LC2 side bag"
+    },
+    {
+      "name": "SW-Motech TRAX ADV",
+      "badge": "Referencia para soporte PRO",
+      "bestFor": "Viajeros trail y adventure que necesitan maletas de aluminio con llave y bastidor desmontable",
+      "category": "Maleta lateral de aluminio",
+      "capacitySpec": "37 litros o 45 litros por maleta",
+      "materialSpec": "Aluminio de 1,5 mm soldado por robot con esquineras reforzadas",
+      "mountSpec": "Soporte lateral PRO Side Carrier (requiere kit adaptador TRAX)",
+      "waterproofSpec": "100% estanca al agua y polvo con junta perimetral",
+      "priceRange": "390€ - 450€ (por maleta)",
+      "keySpecs": [
+        "Tapa completamente desmontable con bisagras de acero inoxidable",
+        "Cuatro puntos de anclaje firmes al bastidor PRO mediante cierres con llave",
+        "Soporta uso intenso en pistas de tierra y cargas pesadas de larga distancia"
+      ],
+      "pros": [
+        "Robustez sobresaliente y seguridad con bombín metálico",
+        "El soporte PRO sobre el que monta puede desmontarse por completo de la moto en 1 minuto"
+      ],
+      "cons": [
+        "Conjunto mucho más ancho y pesado que un sistema SLC con alforjas",
+        "Exige comprar por separado el bastidor PRO y el kit adaptador específico"
+      ],
+      "analysis": "Las maletas TRAX ADV aprovechan la rigidez estructural del soporte PRO Side Carrier para aguantar kilómetros de pistas rotas sin ceder ni vibrar. Gracias a los cierres rápidos Quick-Lock del bastidor PRO, puedes desmontar los herrajes laterales en casa cuando solo uses la moto los domingos y volver a instalarlos antes del gran viaje anual.",
+      "queryES": "SW-Motech TRAX ADV maletas aluminio",
+      "queryUS": "SW-Motech TRAX ADV aluminum side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-slc-pro",
+      "heading": "Diferencia estructural y de resistencia entre SLC y PRO Side Carrier",
+      "level": 2,
+      "paragraphs": [
+        "El soporte SLC es un marco tubular compacto pegado al colín y atornillado a dos o tres puntos del subchasis sin barra trasera. El PRO Side Carrier emplea chapa de acero de 2,5 mm con travesaño posterior para absorber torsiones de maletas de 45L cargadas en pistas rotas."
+      ],
+      "bullets": [
+        "El soporte SLC queda muy cerca del plástico del colín para mantener la estética cuando ruedas sin bolsas.",
+        "El soporte PRO separa más el bastidor de la moto y ofrece una parrilla plana con múltiples taladros para kits adaptadores.",
+        "Ambos son específicos para cada modelo de motocicleta: nunca son intercambiables entre motos distintas."
+      ],
+      "callout": {
+        "label": "Compatibilidad clave",
+        "text": "No puedes montar maletas rígidas de aluminio TRAX ADV en un soporte SLC, ni tampoco encajar una alforja Legend Gear LC2 directamente en un soporte PRO sin adaptadores no oficiales. Elige primero el tipo de equipaje que vas a usar y después el herraje."
+      }
+    },
+    {
+      "id": "sistema-quick-lock-pro",
+      "heading": "Cómo funciona el desmontaje rápido Quick-Lock del soporte PRO",
+      "level": 2,
+      "paragraphs": [
+        "El bastidor PRO se separa de la moto mediante cuatro pernos Quick-Lock de cuarto de vuelta con destornillador o moneda, dejando solo pletinas discretas en el chasis. Además admite un perno antirrobo con llave opcional."
+      ],
+      "bullets": [
+        "Desmontar o montar ambos lados del soporte PRO lleva menos de dos minutos.",
+        "El soporte SLC es fijo: para quitarlo hay que desenroscar los tornillos Allen de fijación al subchasis.",
+        "Si nunca desmontas los herrajes en todo el año, el sistema Quick-Lock del PRO también puede fijarse de forma permanente."
+      ]
+    },
+    {
+      "id": "que-equipaje-admite-cada-uno",
+      "heading": "Catálogo compatible: qué bolsas y maletas encajan en SLC vs PRO",
+      "level": 2,
+      "paragraphs": [
+        "El sistema SLC admite Legend Gear LC1/LC2, Urban ABS y SysBag WP S/M. El PRO Side Carrier acepta mediante kits adaptadores TRAX ADV/ION, Aero ABS, SysBag WP L y maletas Givi Monokey, Kappa o Shad."
+      ],
+      "table": {
+        "caption": "Mapa de compatibilidad oficial de equipaje SW-Motech",
+        "headers": [
+          "Familia de equipaje",
+          "Capacidad por lado",
+          "Soporte SLC",
+          "Soporte PRO Side Carrier"
+        ],
+        "rows": [
+          [
+            "Legend Gear LC1 / LC2",
+            "9,8L / 13,5L",
+            "Sí (directo)",
+            "No"
+          ],
+          [
+            "Urban ABS Side Cases",
+            "16,5L",
+            "Sí (directo)",
+            "No"
+          ],
+          [
+            "SysBag WP S / M",
+            "12L - 23L",
+            "Sí (con placa SLC)",
+            "Sí (talla M/L con placa PRO)"
+          ],
+          [
+            "TRAX ADV / TRAX ION",
+            "37L / 45L",
+            "No",
+            "Sí (con kit adaptador TRAX)"
+          ],
+          [
+            "Givi / Kappa Monokey",
+            "35L - 48L",
+            "No",
+            "Sí (con kit adaptador Givi/Kappa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anchura-pasajero-dinamica",
+      "heading": "Impacto en la anchura de la moto, espacio para pasajero y escape",
+      "level": 2,
+      "paragraphs": [
+        "En naked y scrambler con escape alto, el SLC ofrece versiones asimétricas o de un solo lado para mantener la moto estrecha. El PRO separa más las maletas para dar espacio al pasajero y admite combinaciones de 45L + 37L."
+      ],
+      "bullets": [
+        "En ciudad, una moto con SLC y Urban ABS filtra entre coches casi igual que desnuda.",
+        "Con el soporte PRO, verifica el ancho total si eliges maletas de 45L+45L en motos con escape lateral ancho.",
+        "Muchos modelos trail usan una combinación asimétrica de 45L (lado sin escape) + 37L (lado del escape) sobre el PRO."
+      ]
+    },
+    {
+      "id": "cuando-elegir-uno-u-otro",
+      "heading": "Cómo decidir entre SLC y PRO según tu moto y tipo de viaje",
+      "level": 2,
+      "paragraphs": [
+        "Si ruedas a diario y haces escapadas cortas en solitario cuidando la estética, elige SLC. Si viajas dos semanas, llevas pasajero, pisas tierra o necesitas llave metálica, el PRO Side Carrier es la inversión correcta."
+      ],
+      "bullets": [
+        "Presupuesto total: un conjunto SLC + bolsas cuesta roughly la mitad que un conjunto PRO + maletas TRAX ADV.",
+        "Algunos modelos de motos solo tienen catálogo SLC (deportivas/retro) y otros solo PRO (maxitrail puras)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar el soporte PRO Side Carrier si ya llevo el baúl trasero Adventure-Rack de SW-Motech?",
+      "answer": "Sí, SW-Motech diseña los puntos de anclaje traseros del soporte PRO y del Adventure-Rack o Street-Rack para que compartan tornillería sin interferir entre sí, usando espaciadores incluidos en los kits."
+    },
+    {
+      "question": "¿Cuánto peso real aguanta el soporte SLC sin doblarse?",
+      "answer": "El fabricante limita la carga útil de las bolsas compatibles con SLC a unos 5 kg por lado (aproximadamente 10 kg en total). El tubular aguanta picos puntuales en baches, pero no está diseñado para cargas pesadas de expedición."
+    },
+    {
+      "question": "¿Es difícil montar el kit adaptador en el soporte PRO Side Carrier?",
+      "answer": "No, consiste en atornillar cuatro topes o levas metálicas en los taladros marcados del bastidor PRO según la marca de tu maleta (TRAX, Givi, Shad o SysBag). Lleva unos 15 minutos con llaves Allen estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

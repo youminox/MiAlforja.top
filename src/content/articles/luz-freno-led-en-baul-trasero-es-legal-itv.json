@@ -1,0 +1,234 @@
+{
+  "id": 115,
+  "slug": "luz-freno-led-en-baul-trasero-es-legal-itv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baules-top-case-traseros",
+  "title": "Luz de Freno Auxiliar en el Baúl de Moto: ¿Pasa la ITV en España?",
+  "metaDescription": "Guía práctica sobre luz freno en baul moto legal itv: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "luz freno en baul moto legal itv",
+  "secondaryKeywords": [
+    "luz freno en baul moto legal itv",
+    "shad sh58x expandable",
+    "givi v47nnt",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre luz freno en baul moto legal itv",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Givi V47NNT"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "47L - 58L (compatibles con kit de luz)",
+    "material": "Polipropileno + catadióptrico / tira LED homologada",
+    "mountSystem": "Conexión por contactos en parrilla o cableado directo",
+    "waterproofRating": "IP65-IP67 en módulos originales",
+    "maxLoadKg": "5 a 10 kg en baúl"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, instalar una tercera luz de freno LED en el baúl trasero es legal y pasa la ITV siempre que el dispositivo cuente con homologación europea ECE R7 / R50 (marcaje E grabado en la tulipa), emita luz roja fija al frenar (nunca intermitente ni estroboscópica) y respete la simetría y altura reglamentarias. Las tiras LED genéricas sin contraseña de homologación suelen motivar defecto grave en la inspección.",
+  "comparisonTable": {
+    "caption": "Diferencias legales y técnicas en kits de luz de freno para baúl de moto",
+    "headers": [
+      "Tipo de instalación",
+      "Homologación ECE",
+      "Resultado habitual en ITV",
+      "Comodidad al quitar baúl"
+    ],
+    "rows": [
+      [
+        "Kit original bajo parrilla (ej. Shad D0B29KL)",
+        "Sí, grabada en tulipa",
+        "Apta sin problemas (luz auxiliar)",
+        "Máxima; no hay cables que soltar del baúl"
+      ],
+      [
+        "Kit original integrado en tapa (ej. Givi E135S)",
+        "Sí, marcado E11 / E3",
+        "Apta si funciona sincronizada y fija",
+        "Media-alta (contactos automáticos en base)"
+      ],
+      [
+        "Tira LED universal adhesiva de Amazon",
+        "No suele tener marcado E",
+        "Defecto grave (luz no homologada)",
+        "Baja si lleva cable directo con conector"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Compatible con luz bajo parrilla sin cables",
+      "bestFor": "Motoristas que quieren añadir tercera luz de freno homologada sin taladrar el baúl ni lidiar con contactos",
+      "category": "Baúl trasero extensible",
+      "capacitySpec": "46L / 52L / 58L regulables",
+      "materialSpec": "Polipropileno de alta resistencia",
+      "mountSpec": "Parrilla Shad D1B48PA / D1B591PA compatible con luz D0B29KL",
+      "waterproofSpec": "Sellado perimetral en baúl y módulo LED estanco",
+      "priceRange": "240€ - 290€",
+      "keySpecs": [
+        "La luz de freno Shad se fija debajo de la parrilla, quedando siempre en la moto",
+        "Mantiene la visibilidad elevada incluso cuando desmontas el baúl para circular sin él",
+        "Kit de freno LED oficial con homologación europea"
+      ],
+      "pros": [
+        "Cero falsos contactos al quitar y poner el baúl cientos de veces",
+        "Totalmente discreta y limpia cuando pasas la ITV"
+      ],
+      "cons": [
+        "Al ir bajo la parrilla queda ligeramente más baja que una luz integrada en la tapa superior"
+      ],
+      "analysis": "El sistema del Shad SH58X demuestra una solución muy inteligente frente a los fallos eléctricos clásicos: en lugar de llevar la luz en la tapa del baúl y depender de pines de contacto en la base, la luz auxiliar se atornilla bajo la parrilla. Así nunca sufre humedad en los contactos ni te obliga a desconectar cables al subir el baúl a casa.",
+      "queryES": "Shad SH58X Expandable baul luz freno",
+      "queryUS": "Shad SH58X Expandable top case"
+    },
+    {
+      "name": "Givi V47NNT",
+      "badge": "Referencia con kit LED integrado en catadióptrico",
+      "bestFor": "Viajeros que buscan máxima altura de visibilidad en la tapa superior con estética de serie",
+      "category": "Baúl trasero Monokey",
+      "capacitySpec": "47 litros (dos cascos integrales)",
+      "materialSpec": "Tecnopolímero reforzado con catadióptricos ahumados",
+      "mountSpec": "Sistema Monokey compatible con kit de luz E135S",
+      "waterproofSpec": "Estanqueidad en baúl y contactos sellados en parrilla",
+      "priceRange": "230€ - 275€",
+      "keySpecs": [
+        "Admite el kit de luz de freno LED Givi E135S integrado tras los catadióptricos",
+        "Conexión automática mediante contactos dorados al encajar el baúl en la parrilla",
+        "Visibilidad a la altura de los ojos de conductores de coches y furgonetas"
+      ],
+      "pros": [
+        "Posición muy alta que mejora drásticamente la visibilidad entre el tráfico",
+        "Integración estética perfecta y homologación europea"
+      ],
+      "cons": [
+        "Requiere mantener limpios los contactos de muelle entre la parrilla y el baúl"
+      ],
+      "analysis": "El Givi V47NNT con su kit opcional E135S es uno de los montajes más visibles en carretera abierta. Al situarse en la zona superior de la tapa trasera, queda justo en la línea visual del conductor que circula detrás, reduciendo el riesgo de alcance en retenciones de autovía o niebla.",
+      "queryES": "Givi V47NNT baul Monokey",
+      "queryUS": "Givi V47NNT top case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dice-el-reglamento-y-manual-itv",
+      "heading": "Qué dice exactamente la normativa española y el Manual de Procedimiento de ITV",
+      "level": 2,
+      "paragraphs": [
+        "El Reglamento General de Vehículos y el Manual de ITV (ECE nº 53) permiten una tercera luz de freno suplementaria si cumple homologación y color.",
+        "El inspector revisará el código E grabado en la tulipa y que se encienda de forma continua al mismo tiempo que el piloto trasero."
+      ],
+      "bullets": [
+        "Color obligatorio: rojo intenso uniforme, nunca blanco, ámbar ni multicolor.",
+        "Encendido: debe activarse únicamente al accionar la maneta o el pedal de freno, de forma continua.",
+        "Prohibido el parpadeo: las luces estroboscópicas o que destellan tres veces al frenar están prohibidas en vías públicas españolas."
+      ],
+      "callout": {
+        "label": "Ojo con el desmontaje en la ITV",
+        "text": "Si llevas una luz integrada en el baúl sin homologación ECE, desmontar el baúl antes de entrar a la línea de inspección evita el rechazo en ese momento, pero si te paran en carretera con ella encendida pueden sancionarte por alumbrado no homologado."
+      }
+    },
+    {
+      "id": "requisitos-para-pasar-itv-sin-problemas",
+      "heading": "Los 4 requisitos para pasar la ITV sin reforma de importancia",
+      "level": 2,
+      "paragraphs": [
+        "La luz debe ir centrada en el eje longitudinal de la moto y a una altura coherente con el piloto trasero, nunca por debajo ni ladeada.",
+        "Toma la señal de freno con conectores estancos sin dañar el mazo ni provocar errores de consumo en motos con centralita CAN-Bus."
+      ],
+      "table": {
+        "caption": "Comprobación rápida antes de acudir a la ITV con luz en el baúl",
+        "headers": [
+          "Elemento a revisar",
+          "Correcto (Pasa ITV)",
+          "Incorrecto (Riesgo de rechazo)"
+        ],
+        "rows": [
+          [
+            "Marcado en tulipa",
+            "Contiene símbolo E + contraseña ECE",
+            "Plástico liso sin inscripción alguna"
+          ],
+          [
+            "Comportamiento al frenar",
+            "Luz roja fija sincronizada",
+            "Efecto flash, barrido dinámico o retardo"
+          ],
+          [
+            "Función de posición",
+            "Apagada si solo es luz de freno",
+            "Llevarla fija como posición sin homologación S3/R7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sistema-en-parrilla-vs-en-tapa",
+      "heading": "Luz en la parrilla (Shad) frente a luz en la tapa del baúl (Givi)",
+      "level": 3,
+      "paragraphs": [
+        "Shad coloca el módulo LED bajo la parrilla: el cable no se mueve jamás y sigue funcionando aunque dejes el baúl en casa.",
+        "Givi integra la tira tras los catadióptricos altos del baúl con contactos de muelle en la base, logrando mayor altura visual."
+      ],
+      "bullets": [
+        "Si quitas y pones el baúl cada día: el sistema bajo parrilla da cero problemas de contacto.",
+        "Si haces mucha autovía de noche o con lluvia: la luz en la parte alta de la tapa se ve desde mucho más lejos."
+      ]
+    },
+    {
+      "id": "cuidado-con-motos-can-bus",
+      "heading": "Precaución eléctrica en motos modernas con centralita CAN-Bus",
+      "level": 2,
+      "paragraphs": [
+        "Las motos fabricadas en los últimos años suelen controlar el consumo del piloto trasero mediante centralita electrónica (CAN-Bus). Aunque una tira LED original apenas consume entre 1 y 3 vatios, en algunos modelos muy sensibles conectar en paralelo el kit de freno directamente al cable del piloto puede hacer saltar un testigo de fallo en el cuadro.",
+        "Para evitarlo, revisa si el fabricante del kit especifica compatibilidad CAN-Bus o utiliza un pequeño relé auxiliar alimentado desde la toma de accesorios bajo el asiento y excitado por la señal de freno."
+      ]
+    },
+    {
+      "id": "vale-la-pena-instalarla",
+      "heading": "Conclusión práctica: cuándo merece la pena montar luz auxiliar en el baúl",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista de la seguridad pasiva, añadir una segunda luz de freno elevada es una de las mejoras más baratas y efectivas que existen en una moto de turismo. Un baúl grande a veces tapa parcialmente el ángulo de visión del piloto trasero original para conductores de furgonetas o SUV que circulan muy pegados.",
+        "Apostando siempre por un kit homologado de marca reconocida (Givi, Shad o Kappa), ganas visibilidad real bajo lluvia o niebla nocturna y te aseguras pasar la ITV sin discusiones ni sorpresas."
+      ],
+      "callout": {
+        "label": "Conserva la caja o factura",
+        "text": "Aunque el marcado E va grabado en el propio plástico de la luz, guardar una foto de la ficha técnica o instrucciones del kit homologado en el móvil facilita cualquier aclaración rápida en una inspección."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta homologar en ficha técnica la tercera luz de freno del baúl?",
+      "answer": "Por norma general, si la luz cuenta con homologación europea ECE R7/R50, emite luz roja fija al frenar y cumple la ubicación simétrica reglamentaria, se admite como alumbrado auxiliar sin necesidad de proyecto técnico."
+    },
+    {
+      "question": "¿Puedo poner una tira LED adhesiva comprada por internet que parpadea al frenar?",
+      "answer": "No es legal en España. Las luces sin contraseña de homologación E y especialmente las que emiten destellos o parpadeos al frenar provocan defecto grave en la ITV y son sancionables por tráfico."
+    },
+    {
+      "question": "¿Qué pasa si la luz del baúl lleva también función de intermitentes integrados?",
+      "answer": "Cuidado con los kits chinos con intermitentes integrados en la misma tira: suelen incumplir las distancias mínimas de separación entre intermitentes exigidas por el reglamento europeo y fallan en la ITV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baules-moto-dos-cascos-integrales",
+    "mejores-baules-traseros-moto-calidad-precio",
+    "shad-sh58x-expandable-analisis-opiniones",
+    "givi-trekker-outback-evo-58-analisis-opiniones",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

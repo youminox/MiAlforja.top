@@ -1,0 +1,241 @@
+{
+  "id": 83,
+  "slug": "velocidad-maxima-recomendada-baul-trasero-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baules-top-case-traseros",
+  "title": "Velocidad Máxima Recomendada con Baúl Trasero y Turbulencias en Autovía",
+  "metaDescription": "Guía práctica sobre velocidad maxima legal baul moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "velocidad maxima legal baul moto",
+  "secondaryKeywords": [
+    "velocidad maxima legal baul moto",
+    "shad sh58x expandable",
+    "givi v58 maxia 5",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre velocidad maxima legal baul moto",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Givi V58 Maxia 5"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "46 a 58 litros",
+    "material": "Polipropileno reforzado / Aluminio",
+    "mountSystem": "Parrilla Monokey / Shad D1B591PA",
+    "waterproofRating": "Sellado hermético IPX5",
+    "maxLoadKg": "5 a 10 kg según fabricante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min",
+  "wordCount": 1406,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe una velocidad máxima legal específica para circular con baúl trasero en moto, más allá del límite genérico de cada vía (120 km/h en autovía en España). Sin embargo, fabricantes como Givi, Shad y SW-Motech fijan un límite técnico recomendado de 120 a 130 km/h. Superar ese umbral multiplica las turbulencias detrás del piloto, descarga el tren delantero y puede provocar oscilaciones peligrosas en el manillar.",
+  "comparisonTable": {
+    "caption": "Límites técnicos de velocidad y carga en baúles traseros de gran capacidad",
+    "headers": [
+      "Modelo / Referencia",
+      "Velocidad máx. fabricante",
+      "Carga máx. homologada",
+      "Perfil aerodinámico",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Shad SH58X Expandable",
+        "120 km/h recomendados",
+        "10 kg en parrilla",
+        "Altura variable (3 posiciones)",
+        "240€ - 285€"
+      ],
+      [
+        "Givi V58 Maxia 5",
+        "120 - 130 km/h",
+        "10 kg (sistema Monokey)",
+        "Carcasa redondeada con difusor",
+        "295€ - 340€"
+      ],
+      [
+        "Baúl aluminio cuadrado 55L",
+        "120 - 130 km/h",
+        "10 kg",
+        "Frontal plano (mayor arrastre)",
+        "320€ - 450€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Aerodinámica regulable",
+      "bestFor": "Motoristas de sport-touring y trail asfáltica que quieren reducir resistencia al viento cuando viajan ligeros",
+      "category": "Baúl trasero extensible",
+      "capacitySpec": "46L (L), 52L (XL) y 58L (XXL)",
+      "materialSpec": "Polipropileno de alta resistencia con tapa en acabado carbono",
+      "mountSpec": "Parrilla estándar Shad incluida (D1B591PA)",
+      "waterproofSpec": "Junta de goma perimetral estanca",
+      "priceRange": "240€ - 285€",
+      "keySpecs": [
+        "Sistema mecánico de 3 alturas que rebaja el perfil frontal en posición L",
+        "Capacidad para 2 cascos modulares XL en posición máxima de 58 litros",
+        "Carga máxima homologada de 10 kg",
+        "Cierre hermético Smart Lock con asa retráctil integrada"
+      ],
+      "pros": [
+        "Permite rodar con perfil bajo a diario para minimizar turbulencias en autovía",
+        "Incluye la parrilla de montaje en la caja"
+      ],
+      "cons": [
+        "Las guías internas de expansión requieren limpieza si ruedas por pistas con polvo",
+        "En posición XXL de 58L resulta sensible al viento lateral fuerte"
+      ],
+      "analysis": "La gran ventaja del Shad SH58X frente a un baúl fijo de gran volumen es su capacidad para encogerse hasta los 46 litros cuando no necesitas meter dos cascos. Al reducir la altura de la carcasa, el rebufo detrás de la espalda del piloto disminuye notablemente en tramos rápidos de autovía, mejorando el aplomo de la rueda delantera.",
+      "queryES": "Shad SH58X Expandable",
+      "queryUS": "Shad SH58X Expandable top case"
+    },
+    {
+      "name": "Givi V58 Maxia 5",
+      "badge": "Estabilidad Monokey",
+      "bestFor": "Rutas largas a ritmo sostenido de autopista con pasajero y carga completa",
+      "category": "Baúl trasero turismo Monokey",
+      "capacitySpec": "58 litros",
+      "materialSpec": "Tecnopolímero reforzado con bisagras de peine y tapas intercambiables",
+      "mountSpec": "Parrilla Givi Monokey (M5, M7, M8 o M9 según soporte)",
+      "waterproofSpec": "Sellado perimetral doble anti-agua",
+      "priceRange": "295€ - 340€",
+      "keySpecs": [
+        "Peso contenido de 5,4 kg pese a sus 58 litros de volumen interior",
+        "Diseño redondeado que canaliza mejor el flujo de aire en comparación con cajas cuadradas",
+        "Carga máxima de 10 kg sobre parrilla Monokey",
+        "Bisagras sin tirantes textiles internos que facilitan el cierre"
+      ],
+      "pros": [
+        "Menor peso suspendido en el colín que otros baúles de 58 litros",
+        "Acabado aerodinámico limpio que genera menos vibraciones a 120 km/h"
+      ],
+      "cons": [
+        "La parrilla Monokey se compra aparte según el herraje de tu moto",
+        "Su anchura de 59,8 cm exige atención al filtrar entre coches"
+      ],
+      "analysis": "El Givi V58 Maxia 5 demuestra cómo la geometría importa tanto como la capacidad. Con solo 5,4 kg en vacío y un contorno suavizado, transmite menos inercia al subchasis que un cofre metálico equivalente. Si viajas solo por autovía, su perfil reduce el típico meneo de dirección al adelantar camiones.",
+      "queryES": "Givi V58 Maxia 5",
+      "queryUS": "Givi V58 Maxia 5 Monokey top case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-legal-vs-limite-fabricante",
+      "heading": "Normativa legal frente al límite técnico del fabricante",
+      "level": 2,
+      "paragraphs": [
+        "El Reglamento General de Circulación no impone una velocidad inferior por llevar un baúl trasero homologado. Mientras el equipaje no supere las dimensiones máximas autorizadas ni tape la matrícula o los pilotos traseros, puedes circular al límite genérico de la vía.",
+        "Lo que sí existe es una limitación técnica impresa en la pegatina interior de casi todos los cofres. Givi, Shad, Kappa y SW-Motech fijan el umbral seguro en 120 o 130 km/h con carga máxima de 5 a 10 kg, porque por encima de ese ritmo las fuerzas aerodinámicas crecen de forma exponencial."
+      ],
+      "bullets": [
+        "Si sufres una rotura de parrilla o pérdida del baúl a 160 km/h, la garantía del fabricante queda anulada.",
+        "En Alemania, la recomendación técnica de 130 km/h actúa como referencia de diligencia en tramos de Autobahn sin límite."
+      ]
+    },
+    {
+      "id": "aerodinamica-efecto-vela-shimmy",
+      "heading": "Por qué aparecen turbulencias y efecto shimmy en el manillar",
+      "level": 2,
+      "paragraphs": [
+        "Un baúl trasero va anclado por detrás del eje de la rueda posterior. Esa posición crea un brazo de palanca que descarga peso de la horquilla delantera, especialmente cuando metes objetos pesados como cadenas antirrobo o herramientas dentro del cofre.",
+        "Cuando ruedas solo sin acompañante, el aire que rodea tu torso cae hacia el hueco del asiento del pasajero y choca contra la pared frontal del baúl. Ese remolino genera succiones alternas a izquierda y derecha que se traducen en un ligero bamboleo del manillar (shimmy) entre 110 y 140 km/h."
+      ],
+      "callout": {
+        "label": "Dato físico clave",
+        "text": "Llevar pasajero suele eliminar gran parte de las turbulencias del baúl porque su espalda cierra el hueco aerodinámico entre el piloto y el cofre, evitando que el aire golpee de lleno la cara frontal de la maleta."
+      }
+    },
+    {
+      "id": "tabla-factores-estabilidad",
+      "heading": "Factores que disparan la inestabilidad a alta velocidad",
+      "level": 3,
+      "paragraphs": [
+        "No todas las motos reaccionan igual. Una gran turismo con carenado ancho y distancia entre ejes larga apenas se inmuta a 130 km/h, mientras que una naked ligera con manillar ancho amplifica cualquier perturbación en el colín."
+      ],
+      "table": {
+        "caption": "Impacto en la estabilidad según configuración de equipaje y ritmo",
+        "headers": [
+          "Factor",
+          "Efecto en la moto",
+          "Solución práctica"
+        ],
+        "rows": [
+          [
+            "Carga > 10 kg en el baúl",
+            "Aligera la rueda delantera y provoca flaneo en curvas rápidas",
+            "Mover peso pesado a bolsa sobredepósito o maletas bajas"
+          ],
+          [
+            "Baúl cuadrado sin pasajero",
+            "Aumenta el rebufo y las sacudidas laterales al cruzar aire sucio",
+            "Ajustar precarga trasera o usar rulo bajo en el asiento"
+          ],
+          [
+            "Topes de goma gastados en parrilla",
+            "Golpeteo seco y vibración continua en baches",
+            "Sustituir los tacos amortiguadores de la base"
+          ],
+          [
+            "Viento lateral racheado",
+            "Desvío brusco de trayectoria al salir de túneles o adelantar",
+            "Bajar 15-20 km/h el ritmo y relajar brazos sobre el manillar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-cargar-baul-sin-turbulencias",
+      "heading": "Cómo cargar el baúl y preparar la moto para autovía",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es usar el top case como cajón de sastre para el peso muerto. Un candado en U de 3 kilos o un compresor portátil deben ir en la bolsa sobredepósito o en el fondo de las maletas laterales, pegados al centro de gravedad de la moto.",
+        "Reserva el baúl trasero para prendas voluminosas pero ligeras: chubasquero, forro térmico, guantes de repuesto o un casco cuando dejas la moto aparcada. De paso, sube dos o tres clics la precarga del amortiguador trasero para compensar el hundimiento del colín."
+      ],
+      "bullets": [
+        "Comprueba la presión del neumático trasero en frío antes de salir a autopista; suele situarse en 2,9 bar en motos de media y alta cilindrada.",
+        "Verifica que los cuatro tetones de goma de la parrilla presionan firmemente la base del baúl sin holgura vertical."
+      ]
+    },
+    {
+      "id": "cuando-quitar-baul-sustituir",
+      "heading": "Cuándo conviene desmontar el baúl en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a encadenar tramos de autovía con fuerte viento racheado lateral o buscas una jornada de puertos de montaña a ritmo alegre, desmontar el baúl en 5 segundos transforma el comportamiento de la moto.",
+        "En viajes largos en solitario donde solo necesitas 30 o 40 litros, una bolsa de sillín estanca atada sobre la plaza del pasajero actúa como respaldo aerodinámico natural y mantiene el peso por delante del eje trasero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden multar por superar los 120 km/h con baúl trasero?",
+      "answer": "La multa será por exceso de velocidad respecto al límite de la carretera, no por llevar el baúl. La DGT no establece una reducción específica de velocidad para motos equipadas con top case homologado, siempre que esté bien fijado y no oculte luces ni matrícula."
+    },
+    {
+      "question": "¿Por qué vibra el manillar al soltar una mano si llevo el baúl puesto?",
+      "answer": "El baúl altera el reparto de pesos hacia atrás y genera turbulencias en la parte trasera. Si la moto además tiene el neumático delantero escalonado o la precarga trasera blanda, esa oscilación natural entre 60 y 80 km/h se amplifica. Suele desaparecer ajustando presiones, subiendo precarga trasera y descargando peso del cofre."
+    },
+    {
+      "question": "¿Es más estable un baúl de plástico redondeado o uno de aluminio cuadrado?",
+      "answer": "A velocidades de autovía, un baúl redondeado de polipropileno como el Givi Maxia corta mejor el aire y genera menos rebufo que una caja de aluminio de paredes rectas. El aluminio destaca por resistencia en pistas y golpes, pero penaliza algo más el consumo y la estabilidad con viento lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baules-moto-dos-cascos-integrales",
+    "mejores-baules-traseros-moto-calidad-precio",
+    "shad-sh58x-expandable-analisis-opiniones",
+    "givi-trekker-outback-evo-58-analisis-opiniones",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

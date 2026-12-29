@@ -1,0 +1,237 @@
+{
+  "id": 114,
+  "slug": "apertura-superior-top-loading-vs-apertura-lateral-maletas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Apertura Superior vs Apertura Lateral en Maletas de Moto: Qué Es Más Cómodo",
+  "metaDescription": "Guía práctica sobre apertura superior vs lateral maletas moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "apertura superior vs lateral maletas moto",
+  "secondaryKeywords": [
+    "apertura superior vs lateral maletas moto",
+    "givi trekker outback evo",
+    "shad sh36",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre apertura superior vs lateral maletas moto",
+  "amazonBrandsModels": [
+    "Givi Trekker Outback EVO",
+    "Shad SH36"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "36L - 48L por maleta lateral",
+    "material": "Aluminio 1,5 mm vs Polipropileno / ABS",
+    "mountSystem": "Monokey Cam-Side vs Shad 3P System",
+    "waterproofRating": "Junta perimetral hermética",
+    "maxLoadKg": "10 kg por maleta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min",
+  "wordCount": 1237,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La apertura superior (top-loading), típica de las maletas de aluminio, es mucho más cómoda en ruta porque impide que el equipaje se caiga al suelo al abrir y permite aprovechar cada esquina llenando hasta arriba. La apertura lateral de las maletas de plástico aerodinámicas permite guardar un casco integral con facilidad y resulta más estrecha en ciudad, pero exige usar bolsas interiores o correas de retención para no desparramar la carga.",
+  "comparisonTable": {
+    "caption": "Apertura superior frente a apertura lateral en maletas laterales rígidas",
+    "headers": [
+      "Aspecto práctico",
+      "Apertura superior (Top-Loading)",
+      "Apertura lateral (Clamshell)"
+    ],
+    "rows": [
+      [
+        "Riesgo de caída de objetos al abrir",
+        "Nulo; las paredes contienen todo",
+        "Alto si no llevas red o bolsa interior"
+      ],
+      [
+        "Aprovechamiento del volumen",
+        "Máximo; puedes comprimir hacia abajo",
+        "Menor; requiere cerrar la tapa sin pillar ropa"
+      ],
+      [
+        "Capacidad para guardar casco integral",
+        "Solo en modelos muy anchos (45L-48L)",
+        "Excelente desde 35-36L gracias a su forma curva"
+      ],
+      [
+        "Interferencia con rulo o baúl trasero",
+        "Puede chocar la tapa si llevas bolsa ancha en el sillín",
+        "No choca con nada situado encima del asiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Referencia en apertura superior de aluminio",
+      "bestFor": "Mototurismo de larga distancia y trail donde abres las maletas varias veces al día con la moto cargada",
+      "category": "Maletas laterales de aluminio",
+      "capacitySpec": "37L + 37L o 48L + 37L",
+      "materialSpec": "Aluminio de 1,5 mm con esquineras de tecnopolímero",
+      "mountSpec": "Monokey Cam-Side",
+      "waterproofSpec": "Sellado hermético superior con tapa desmontable",
+      "priceRange": "850€ - 1.050€",
+      "keySpecs": [
+        "Tapa superior con bisagra desmontable para abrir hacia delante, atrás o quitarla entera",
+        "Sistema Hold it Active para inclinar la maleta si un baúl grande bloquea la tapa",
+        "Anillas superiores en la tapa para sujetar equipaje ligero adicional"
+      ],
+      "pros": [
+        "Puedes abrir y rebuscar el chubasquero en 5 segundos sin que nada caiga al asfalto",
+        "La tapa plana sirve de apoyo o mesa improvisada en paradas"
+      ],
+      "cons": [
+        "En versiones de 37 litros no cabe un casco integral",
+        "Si atas un petate ancho en el asiento trasero, puede estorbar al levantar la tapa"
+      ],
+      "analysis": "Las Givi Trekker Outback EVO resuelven incluso el punto débil clásico de la apertura superior: si un baúl trasero ancho o un rulo en el asiento impiden levantar la tapa con comodidad, su sistema de bisagra permite soltarla por completo o inclinarla hacia fuera con el mecanismo Hold it Active.",
+      "queryES": "Givi Trekker Outback EVO maletas",
+      "queryUS": "Givi Trekker Outback EVO side cases"
+    },
+    {
+      "name": "Shad SH36",
+      "badge": "Referencia en apertura lateral ligera",
+      "bestFor": "Motos sport-turismo y trail asfálticas que priorizan guardar un casco integral y mantener líneas aerodinámicas",
+      "category": "Maletas laterales rígidas ABS",
+      "capacitySpec": "36 litros por maleta (72L el par)",
+      "materialSpec": "Polipropileno reforzado ligero con tapa intercambiable",
+      "mountSpec": "Shad 3P System discreto",
+      "waterproofSpec": "Junta de goma perimetral resistente a lluvia intensa",
+      "priceRange": "320€ - 390€",
+      "keySpecs": [
+        "Aloja un casco integral modular talla XL en cada maleta",
+        "Bandeja interior y correas elásticas de serie para sujetar la ropa al abrir",
+        "Peso muy contenido frente a cualquier maleta de aluminio"
+      ],
+      "pros": [
+        "Permite llevar un rulo o bolsa enorme sobre el asiento sin bloquear la apertura",
+        "Mucho más económicas y aerodinámicas en autovía"
+      ],
+      "cons": [
+        "Si llenas sin bolsa interior, al abrir en pendiente las cosas tienden a rodar fuera",
+        "La forma curva aprovecha peor cajas cuadradas o hornillos"
+      ],
+      "analysis": "Las Shad SH36 demuestran que la apertura lateral sigue siendo imbatible en motos sport-turismo y en uso diario. Gracias a su diseño redondeado y apertura tipo concha, cabe un casco integral sin ensanchar en exceso la trasera de la moto, algo que muy pocas maletas de apertura superior logran en 36 litros.",
+      "queryES": "Shad SH36 maletas laterales 3P",
+      "queryUS": "Shad SH36 side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-practica-al-abrir-en-ruta",
+      "heading": "La diferencia real al abrir la maleta en una gasolinera o bajo la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Con la moto inclinada sobre la pata de cabra, la apertura superior actúa como un cajón profundo: sacas el chubasquero y cierras sin que nada caiga.",
+        "En apertura lateral, si no llevas bolsas interiores o gomas bien tensadas, los objetos pequeños ruedan al suelo mojado al abrir."
+      ],
+      "bullets": [
+        "Apertura superior: ideal para sacar cosas rápidas sin desmontar la maleta ni usar bolsas interiores obligatorias.",
+        "Apertura lateral: exige disciplina al hacer el equipaje o invertir en bolsas interiores con cremallera.",
+        "En la maleta izquierda (donde apoya la moto sobre la pata de cabra), la apertura lateral queda inclinada hacia el suelo, agravando la caída de objetos."
+      ],
+      "callout": {
+        "label": "Truco para apertura lateral",
+        "text": "Si tienes maletas de apertura lateral como las Shad SH36 o BMW Vario, guarda siempre los objetos pequeños sueltos en la mitad interior (pegada a la moto) y usa la tapa exterior solo para prendas ligeras sujetas por la red."
+      }
+    },
+    {
+      "id": "el-problema-del-casco-integral",
+      "heading": "Guardar el casco integral: la gran baza de la apertura lateral",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas en pareja sin baúl grande, las maletas curvas de apertura lateral alojan un casco integral desde 36 litros gracias a su forma.",
+        "Una maleta cuadrada de aluminio de 37 litros suele medir 24-26 cm de ancho interior; para un casco necesitas irte a 45 o 48 litros."
+      ],
+      "table": {
+        "caption": "Capacidad práctica para casco integral y equipaje de viaje",
+        "headers": [
+          "Formato de maleta",
+          "¿Cabe casco integral?",
+          "Anchura aproximada en moto"
+        ],
+        "rows": [
+          [
+            "Lateral curva 36L (ej. Shad SH36)",
+            "Sí, incluso modulares grandes",
+            "Compacta (92 - 96 cm total)"
+          ],
+          [
+            "Superior aluminio 37L (ej. Outback 37L)",
+            "No (salvo cascos jet muy pequeños)",
+            "Media (96 - 102 cm total)"
+          ],
+          [
+            "Superior aluminio 48L",
+            "Sí, con holgura",
+            "Ancha (105 - 112 cm total)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inconveniente-tapa-superior-con-rulo",
+      "heading": "El talón de Aquiles de la apertura superior: baúles anchos y rulos en el sillín",
+      "level": 3,
+      "paragraphs": [
+        "Si atas un rulo ancho sobre el sillín trasero, bloqueará la tapa de unas maletas de apertura superior salvo que sueltes las cinchas.",
+        "Por eso Givi o SW-Motech usan tapas desmontables o basculantes, mientras la apertura lateral nunca choca con la carga superior."
+      ],
+      "bullets": [
+        "Comprueba si el baúl trasero de tu moto permite levantar la tapa de las maletas de aluminio sin rozar.",
+        "Las tapas con doble bisagra (que abren hacia delante o hacia atrás) evitan tener que desmontar el rulo en paradas cortas."
+      ]
+    },
+    {
+      "id": "orden-y-carga-maxima",
+      "heading": "Orden interno, estanqueidad y reparto de pesos",
+      "level": 2,
+      "paragraphs": [
+        "En viajes largos de diez días, las maletas de apertura superior permiten aprovechar hasta el último centímetro cúbico porque puedes empujar la ropa hacia abajo con la mano y cerrar la tapa encima. Además, la junta de goma queda en horizontal en la parte más alta, lejos de las salpicaduras directas del asfalto.",
+        "Las maletas de apertura lateral aprovechan peor las esquinas superiores y requieren que la junta perimetral vertical esté siempre limpia de polvo o cintas atrapadas para que no filtre agua por la base."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-moto",
+      "heading": "Qué sistema elegir según tu moto y estilo de viaje",
+      "level": 2,
+      "paragraphs": [
+        "Si conduces una trail media o maxitrail, haces rutas largas de varios días y te gusta parar a menudo a sacar cosas rápidas de la moto, la apertura superior es mucho más práctica y sufrida. La comodidad de convertir las maletas en dos baúles profundos donde nada cae al suelo compensa de sobra el no poder meter el casco en las de 37 litros.",
+        "Si por el contrario tienes una sport-turismo, viajas mayoritariamente por asfalto y valoras guardar el casco dentro de la maleta para no montar baúl trasero, la apertura lateral con bolsas interiores es la solución más limpia, ligera y aerodinámica."
+      ],
+      "callout": {
+        "label": "Combinación ganadora",
+        "text": "Muchos viajeros combinan maletas laterales de apertura superior de 37L para la ropa y herramientas con un baúl trasero de 48-58L exclusivamente para guardar los dos cascos al aparcar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede abrir una maleta de aluminio de apertura superior si llevo un baúl trasero grande?",
+      "answer": "Depende del diseño del herraje y del baúl. En muchas motos el borde del baúl toca la tapa al abrir; por eso modelos como las Givi Trekker Outback EVO permiten soltar la tapa por completo o inclinar la maleta."
+    },
+    {
+      "question": "¿Son obligatorias las bolsas interiores en maletas de apertura lateral?",
+      "answer": "No son obligatorias porque casi todas incluyen una red o cintas elásticas interiores, pero en la práctica las bolsas interiores evitan que el equipaje se caiga al abrir y aceleran muchísimo la descarga en el hotel."
+    },
+    {
+      "question": "¿Cuál resiste mejor el agua: apertura superior o lateral?",
+      "answer": "Ambos sistemas son estancos si sus juntas de goma están en buen estado, aunque la apertura superior tiene ventaja porque la junta está arriba y no soporta el peso del agua acumulada en la base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

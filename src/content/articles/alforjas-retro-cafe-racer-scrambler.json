@@ -1,0 +1,306 @@
+{
+  "id": 329,
+  "slug": "alforjas-retro-cafe-racer-scrambler",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "alforjas-blandas-impermeables",
+  "title": "Mejores Alforjas Retro y de Lona Encerada para Café Racer y Scrambler",
+  "metaDescription": "Guía de alforjas moto cafe racer scrambler: comparamos SW-Motech Legend Gear LC2, Shad SR38 y las mejores opciones en Amazon España y USA.",
+  "primaryKeyword": "alforjas moto cafe racer scrambler",
+  "secondaryKeywords": [
+    "sw-motech legend gear lc2",
+    "shad sr38",
+    "givi corium crm102",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en alforjas moto cafe racer scrambler con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "SW-Motech Legend Gear LC2",
+    "Shad SR38",
+    "Givi Corium CRM102",
+    "Kappa Rambler RB100"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "10L - 16L por alforja (20L - 32L el par)",
+    "material": "Lona encerada (waxed canvas), piel sintética Napalon o poliéster 550D",
+    "mountSystem": "Soporte lateral específico (SLC / SR) o correas bajo asiento",
+    "waterproofRating": "Repelente al agua + bolsa interior impermeable roll-top",
+    "maxLoadKg": "5 kg por lado (según soporte lateral)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "8 min",
+  "wordCount": 1692,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores alforjas retro para café racer y scrambler combinan estética clásica en lona encerada o cuero sintético con anclaje rápido sobre herrajes discretos (como las SW-Motech Legend Gear LC2 o las Shad SR38) para no colgar de la pintura ni acercarse al escape elevado. Si tu moto no tiene soporte específico compatible, opciones universales de puente bajo asiento como la Givi Corium CRM102 o la Kappa Rambler RB100 ofrecen buen volumen con bolsa interior estanca.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores alforjas retro para Café Racer y Scrambler",
+    "headers": [
+      "Modelo",
+      "Capacidad por lado",
+      "Material exterior",
+      "Sistema de fijación",
+      "Protección lluvia",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "SW-Motech Legend Gear LC2",
+        "13,5 litros",
+        "Lona encerada + cuero sintético Napalon",
+        "Cierre rápido a soporte lateral SLC",
+        "Bolsa interior impermeable incluida",
+        "170€ - 210€ (unidad)"
+      ],
+      [
+        "Shad SR38",
+        "10 litros",
+        "Cuero sintético + poliéster UV1000",
+        "Soporte lateral Shad SR con cerradura",
+        "Funda interior impermeable extraíble",
+        "115€ - 145€ (unidad)"
+      ],
+      [
+        "Givi Corium CRM102",
+        "16 litros",
+        "Poliéster 1200D negro + piel vegana",
+        "Correas bajo sillín o aro CRM105",
+        "Bolsa interna estanca IPX5",
+        "110€ - 135€ (unidad)"
+      ],
+      [
+        "Kappa Rambler RB100",
+        "14 litros (28L par)",
+        "Poliéster 550D verde/negro + cuero PU",
+        "Correas dobles bajo el asiento",
+        "Bolsa interior estanca roll-top",
+        "140€ - 175€ (par)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech Legend Gear LC2",
+      "badge": "Referencia premium en acabado retro",
+      "bestFor": "Propietarios de Triumph Bonneville, BMW R nineT, Ducati Scrambler o Yamaha XSR que buscan anclaje rápido sin correas visibles",
+      "category": "Alforja lateral retro con cierre rápido",
+      "capacitySpec": "13,5 litros por unidad (versión LC1 de 9,8L para escapes altos)",
+      "materialSpec": "Lona encerada hidrofugada + cuero sintético Napalon y hebillas de aluminio",
+      "mountSpec": "Bloqueo rápido de fibra de vidrio reforzada sobre soporte tubular SLC",
+      "waterproofSpec": "Bolsa interior de poliamida 210D con doble revestimiento PU impermeable",
+      "priceRange": "170€ - 210€ por unidad",
+      "keySpecs": [
+        "Sistema de clic rápido que permite montar y desmontar la alforja en tres segundos",
+        "Disponible en versión negra o marrón/negro para combinar con asientos tapizados",
+        "Herraje SLC específico por modelo de moto que queda limpio cuando viajas sin bolsa"
+      ],
+      "pros": [
+        "Acabado de altísima calidad que envejece con pátina auténtica sin deformarse",
+        "No toca la pintura del colín ni los amortiguadores traseros",
+        "La versión LC1 (9,8L) salva escapes elevados en motos scrambler"
+      ],
+      "cons": [
+        "Obliga a comprar aparte el soporte metálico SLC para tu modelo exacto de moto",
+        "No incluye cerradura con llave de serie (se depende de candado en cremallera)"
+      ],
+      "analysis": "La SW-Motech Legend Gear LC2 es el estándar de oro en el segmento neoclásico. Su gran virtud frente a las alforjas de correas tradicionales es la placa trasera rígida que encaja directamente en el herraje SLC: cuando llegas al trabajo o al hotel, liberas la pestaña con una mano y te la llevas sin desatar hebillas. Además, la lona encerada mantiene su forma incluso medio vacía.",
+      "queryES": "SW-Motech Legend Gear LC2 alforja",
+      "queryUS": "SW-Motech Legend Gear LC2 side bag"
+    },
+    {
+      "name": "Shad SR38",
+      "badge": "Mejor relación calidad-seguridad con llave",
+      "bestFor": "Motoristas urbanos con motos neoretro (Honda Rebel, Triumph Street Twin, Kawasaki Z650RS) que quieren bloqueo con llave al soporte",
+      "category": "Alforja café racer con soporte con llave",
+      "capacitySpec": "10 litros por unidad",
+      "materialSpec": "Poliéster resistente UV 1000 horas + cuero sintético marrón o negro",
+      "mountSpec": "Fijación al soporte lateral Shad SR con cerradura integrada",
+      "waterproofSpec": "Incluye bolsa interior impermeable IPX5 con cierre roll-top",
+      "priceRange": "115€ - 145€ por unidad",
+      "keySpecs": [
+        "Cerradura con llave que bloquea la alforja al soporte metálico SR contra robos rápidos",
+        "Cierre superior enrollable tipo roll-top asegurado con correa y hebilla metálica",
+        "Mantiene muy buena rigidez estructural gracias a su refuerzo interno"
+      ],
+      "pros": [
+        "Más económica que la gama Legend Gear manteniendo soporte fijo con llave",
+        "El tejido aguanta muy bien el sol sin decolorarse rápidamente"
+      ],
+      "cons": [
+        "Sus 10 litros son justos para viajes largos (orientada a uso diario o fin de semana)",
+        "El catálogo de soportes SR cubre menos modelos antiguos que SW-Motech"
+      ],
+      "analysis": "La Shad SR38 resuelve uno de los puntos flojos de la mayoría de alforjas blandas retro: poder dejarla puesta en la moto mientras tomas un café gracias a su cerradura al soporte SR. Sus 10 litros dan justo para un portátil compacto, chubasquero, candado y herramientas, integrándose en el lateral sin ensanchar la línea estrecha de una café racer.",
+      "queryES": "Shad SR38 alforja cafe racer",
+      "queryUS": "Shad SR38 cafe racer saddlebag"
+    },
+    {
+      "name": "Givi Corium CRM102",
+      "badge": "Más polivalente por montaje con o sin herraje",
+      "bestFor": "Motos custom, scrambler o café racer modificadas sin soporte metálico comercial disponible",
+      "category": "Alforja lateral modular estilo clásico",
+      "capacitySpec": "16 litros por unidad",
+      "materialSpec": "Poliéster 1200D negro de alta tenacidad + piel vegana marrón y negra",
+      "mountSpec": "Banda de sillín CRM105 con correas autoadherentes o fijación a estriberas",
+      "waterproofSpec": "Bolsa interna impermeable extraíble con costuras selladas",
+      "priceRange": "110€ - 135€ por unidad",
+      "keySpecs": [
+        "16 litros reales de capacidad, superior a la media del segmento café racer",
+        "Sistema modular que permite llevar una sola alforja o el par unido por banda central",
+        "Cierre superior enrollable con mosquetones de aluminio"
+      ],
+      "pros": [
+        "Se adapta a motos transformadas artesanalmente donde no existen herrajes comerciales",
+        "Capacidad generosa para escapadas de 3 o 4 días"
+      ],
+      "cons": [
+        "Si montas dos sin separadores laterales, vigila el roce con el amortiguador o la rueda",
+        "La banda central CRM105 suele venderse por separado"
+      ],
+      "analysis": "La Givi Corium CRM102 destaca por ofrecer 16 litros sin perder la estética oscura y sobria de una moto clásica. Al poder montarse sobre la banda de sillín CRM105, es la salvación para preparaciones artesanales o motos con subchasis recortado donde ningún fabricante vende soportes metálicos atornillados.",
+      "queryES": "Givi Corium CRM102 alforja",
+      "queryUS": "Givi Corium CRM102 saddlebag"
+    },
+    {
+      "name": "Kappa Rambler RB100",
+      "badge": "Mejor compra completa en pareja",
+      "bestFor": "Quienes buscan el juego completo de dos alforjas retro (28L totales) al precio de una sola de gama alta",
+      "category": "Juego de alforjas blandas estilo vintage",
+      "capacitySpec": "28 litros totales (14L + 14L)",
+      "materialSpec": "Poliéster 550D revestido de PVC verde oliva o negro + detalles en PU",
+      "mountSpec": "Correas de velcro bajo asiento + cinchas de seguridad al chasis",
+      "waterproofSpec": "Bolsas interiores estancas extraíbles de nylon 190T con costuras selladas",
+      "priceRange": "140€ - 175€ el par",
+      "keySpecs": [
+        "Incluye las dos alforjas y sus dos bolsas impermeables en el mismo paquete",
+        "Asa acolchada y correa para llevarla colgada del hombro al bajar de la moto",
+        "Bolsillo frontal con cremallera para pequeños objetos"
+      ],
+      "pros": [
+        "Excelente precio por el juego completo de 28 litros",
+        "Instalación universal rápida sin necesidad de comprar herrajes caros"
+      ],
+      "cons": [
+        "Carece de placa rígida trasera; conviene usar separadores simples si el escape va alto",
+        "Las hebillas y correas quedan más a la vista que en un sistema de clic"
+      ],
+      "analysis": "Las Kappa Rambler RB100 democratizan la estética scrambler sin disparar el presupuesto. Por lo que cuesta una única bolsa con herraje de marcas premium, aquí obtienes 28 litros repartidos en dos alforjas con look militar/vintage y bolsas interiores estancas. Son ideales para escapadas ocasionales en motos naked o clásicas con escape bajo.",
+      "queryES": "Kappa Rambler RB100 alforjas",
+      "queryUS": "Kappa Rambler RB100 saddlebags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reto-escape-scrambler",
+      "heading": "El reto técnico de las Scrambler: el escape elevado y los amortiguadores",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una touring moderna, una café racer o una scrambler expone el silencioso alto en el lado derecho, los muelles de los amortiguadores traseros por fuera del basculante y un colín corto sin asideros. Colgar unas alforjas universales largas sin medir antes suele terminar con la base de la bolsa derretida sobre el colector o rozando los neumáticos al comprimirse la suspensión.",
+        "En motos con escape alto lateral (como una Ducati Scrambler Desert Sled o una Triumph Scrambler 1200), la solución pasa por montar una alforja más pequeña en el lado del escape (de 9 a 10 litros) o instalar directamente un soporte lateral asimétrico que separe la bolsa al menos 5 centímetros del protector térmico."
+      ],
+      "callout": {
+        "label": "Distancia mínima de seguridad",
+        "text": "Deja siempre un mínimo de 4 a 5 cm libres entre la base de la alforja cargada y el tubo de escape. Si el silencioso alcanza más de 150 °C en retenciones urbanas, añade una lámina reflectante térmica en la base de la bolsa."
+      }
+    },
+    {
+      "id": "lona-encerada-vs-cuero-sintetico",
+      "heading": "Lona encerada, cuero sintético o poliéster: qué material envejece mejor",
+      "level": 2,
+      "paragraphs": [
+        "Las alforjas retro no se compran solo por capacidad: el material define cómo lucirá la moto tras dos años de sol, lluvia y lavados."
+      ],
+      "bullets": [
+        "Lona encerada (Waxed Canvas): ofrece el tacto más auténtico y adquiere pátina con los kilómetros, pero exige re-encerar una vez al año si duerme al sol y no es impermeable por sí sola sin bolsa interior.",
+        "Cuero sintético (Napalon / PU): resiste mejor la lluvia puntual y no se agrieta tanto como la piel natural sin hidratar, manteniendo el color negro o marrón uniforme.",
+        "Poliéster 550D/1200D acabado mate: el más práctico para uso diario intensivo porque no absorbe agua, pesa menos y se limpia con un paño húmedo."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-estilo",
+      "heading": "Qué configuración elegir según tu moto neoclásica",
+      "level": 2,
+      "paragraphs": [
+        "No todas las motos retro aceptan el mismo tamaño ni la misma simetría de equipaje sin romper sus proporciones."
+      ],
+      "table": {
+        "caption": "Recomendación de capacidad y montaje según arquitectura de moto",
+        "headers": [
+          "Tipo de moto",
+          "Configuración recomendada",
+          "Cuidado principal"
+        ],
+        "rows": [
+          [
+            "Café Racer con colín corto",
+            "1 alforja lateral de 10L - 13,5L en el lado izquierdo",
+            "Evitar tapar intermitentes retrasados"
+          ],
+          [
+            "Scrambler con escape alto derecho",
+            "Alforja izquierda de 13,5L + bolsa pequeña 9,8L derecha (o solo izq.)",
+            "Altura libre sobre el protector del escape"
+          ],
+          [
+            "Clásica bicilíndrica (escape bajo doble)",
+            "Par simétrico de 14L - 16L por lado (28L - 32L totales)",
+            "Usar separador para no rozar amortiguadores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soportes-rapidos-vs-correas",
+      "heading": "Herrajes discretos (SLC/SR) frente a correas bajo el asiento",
+      "level": 2,
+      "paragraphs": [
+        "Muchos motoristas dudan en instalar soportes metálicos por miedo a estropear la estética minimalista de una café racer. Sin embargo, los marcos modernos como los SLC de SW-Motech o los SR de Shad son tubos negros satinados muy pegados al subchasis que pasan casi desapercibidos cuando desmontas las alforjas.",
+        "Frente a las correas bajo asiento, el herraje aporta rigidez lateral absoluta en curvas rápidas, impide que el viento empuje la alforja hacia los radios de la rueda y protege la pintura del depósito y las tapas laterales."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-antirrobo",
+      "heading": "Mantenimiento de la lona y protección antirrobo básica",
+      "level": 2,
+      "paragraphs": [
+        "Evita lavar las alforjas de lona encerada con lanza a presión o detergentes agresivos: retirarías el tratamiento hidrófugo de fábrica en la primera pasada. Límpialas con agua fría, cepillo suave y aplica cera textil específica al inicio de cada temporada.",
+        "En modelos sin cerradura de llave al soporte, pasa un cable de acero fino con candado de combinación por el asa trasera y el tubo del subchasis para evitar que alguien se la lleve de un tirón en una parada rápida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar con tus alforjas retro",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, verifica si existen herrajes compatibles para el año exacto de tu moto. Si viajas a diario a la oficina con portátil o ropa de cambio, prioriza un sistema de liberación rápida con bolsa interior estanca (SW-Motech LC2 o Shad SR38) para no perder cinco minutos atando cinchas cada mañana.",
+      "Si en cambio tu moto tiene modificaciones en el subchasis trasero o solo haces tres escapadas de fin de semana al año, un juego universal con correas bajo asiento y refuerzo semirrígido como las Kappa Rambler RB100 o una Givi Corium CRM102 resolverá la carga manteniendo intacto el estilo clásico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las alforjas de lona encerada calan si llueve fuerte en carretera?",
+      "answer": "La lona encerada repele lloviznas y salpicaduras durante un rato, pero acaba saturándose bajo lluvia intensa continuada. Por eso todos los modelos recomendados incluyen una bolsa interior impermeable independiente que mantiene el contenido 100 % seco."
+    },
+    {
+      "question": "¿Puedo montar una sola alforja retro en el lado izquierdo sin perder estabilidad?",
+      "answer": "Sí. Llevar una sola alforja de 10 a 15 litros con 3 o 4 kilos de carga apenas altera el equilibrio dinámico de la moto y es la configuración más habitual en café racer y scrambler con escape derecho elevado."
+    },
+    {
+      "question": "¿Cabe un casco integral dentro de una alforja café racer?",
+      "answer": "No. Las alforjas retro suelen tener entre 10 y 16 litros y un perfil estrecho pensado para ropa, ordenador portátil, herramientas o compras pequeñas. Para guardar un casco integral necesitarás un baúl o una bolsa de sillín expandible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alforjas-moto-calidad-precio",
+    "mejores-alforjas-impermeables-moto-trail",
+    "rhinowalk-alforjas-impermeables-48l-analisis",
+    "givi-grt720-canyon-alforjas-trail-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

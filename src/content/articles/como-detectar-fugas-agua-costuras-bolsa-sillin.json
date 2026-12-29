@@ -1,0 +1,238 @@
+{
+  "id": 357,
+  "slug": "como-detectar-fugas-agua-costuras-bolsa-sillin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "Prueba de la Ducha y Papel: Cómo Testar tu Equipaje Estanco Antes de Viajar",
+  "metaDescription": "Guía práctica sobre probar estanqueidad bolsa moto antes viajar: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje.",
+  "primaryKeyword": "probar estanqueidad bolsa moto antes viajar",
+  "secondaryKeywords": [
+    "probar estanqueidad bolsa moto antes viajar",
+    "givi ea115bk 40l",
+    "lomo dry bag 40l",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre probar estanqueidad bolsa moto antes viajar",
+  "amazonBrandsModels": [
+    "Givi EA115BK 40L",
+    "Lomo Dry Bag 40L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "30L - 40L (rulos y bolsas de sillín)",
+    "material": "Tarpaulin PVC / TPU con costuras termoselladas",
+    "mountSystem": "Cinchas de compresión al subchasis o parrilla",
+    "waterproofRating": "IPX5 / IPX6 (chorro de agua a presión y lluvia intensa)",
+    "maxLoadKg": "5 kg - 8 kg recomendados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "5 min",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si una bolsa de sillín o rulo es realmente estanca antes de viajar, rellénala con papel de cocina o periódico extendido por las esquinas, cierra el roll-top con al menos tres vueltas completas y sométela a un chorro directo en la ducha durante cinco minutos girando todas sus caras. Al abrirla, cualquier mancha húmeda en el papel delatará de inmediato una costura fatigada o un mal sellado.",
+  "comparisonTable": {
+    "caption": "Métodos de verificación de estanqueidad en casa según el tipo de defecto",
+    "headers": [
+      "Prueba de control",
+      "Qué defecto detecta",
+      "Tiempo necesario",
+      "Fiabilidad en ruta"
+    ],
+    "rows": [
+      [
+        "Prueba de la ducha + papel absorbente",
+        "Filtraciones en cierre roll-top, cremalleras y costuras",
+        "5 - 10 minutos",
+        "Muy alta (simula lluvia fuerte a 100 km/h)"
+      ],
+      [
+        "Prueba de presión de aire (bolsa inflada)",
+        "Micro-poros, pinchazos en la base y válvula de purga",
+        "2 minutos",
+        "Alta para bolsas de PVC/TPU soldado"
+      ],
+      [
+        "Inspección con linterna en cuarto oscuro",
+        "Delaminación interna del revestimiento PU o roturas",
+        "3 minutos",
+        "Media-Alta (útil en bolsas de Cordura o nylon)"
+      ],
+      [
+        "Rociado con agua jabonosa sobre soldaduras",
+        "Fugas puntuales en esquinas termoselladas",
+        "5 minutos",
+        "Muy alta para localizar el punto exacto a reparar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Estanqueidad robusta para uso rudo",
+      "bestFor": "Motoristas trail y ruteros que buscan un petate cilíndrico de 40 litros con costuras selladas de alta frecuencia",
+      "category": "Rulo impermeable de sillín",
+      "capacitySpec": "40 litros",
+      "materialSpec": "PVC Tarpaulin 500D soldado sin costuras cosidas",
+      "mountSpec": "2 correas elásticas con ganchos incluidas (recomendable sustituir por cinchas sin elástico)",
+      "waterproofSpec": "IPX5 resistente a lluvia intensa y salpicaduras de rueda",
+      "priceRange": "50€ - 68€",
+      "keySpecs": [
+        "Cierre enrollable roll-top superior con hebillas laterales de tensión",
+        "Asa de transporte y correa bandolera acolchada",
+        "Superficie lisa fácil de lavar con manguera tras etapas de barro"
+      ],
+      "pros": [
+        "Material grueso muy resistente a la abrasión contra el colín o parrilla",
+        "Excelente estanqueidad real cuando se realizan tres vueltas firmes en la boca"
+      ],
+      "cons": [
+        "Carece de válvula de purga de aire para comprimir el volumen sobrante",
+        "El acceso a objetos del fondo obliga a vaciar parte del petate"
+      ],
+      "analysis": "El Givi EA115BK es un clásico entre los petates cilíndricos de 40 litros. Su lona de PVC de alto gramaje aguanta bien las cinchas apretadas sin perforarse, aunque antes de tu primer gran viaje conviene comprobar en la ducha que las esquinas del plegado roll-top quedan perfectamente tensadas.",
+      "queryES": "Givi EA115BK 40L bolsa impermeable",
+      "queryUS": "Givi EA115BK 40L waterproof roll bag"
+    },
+    {
+      "name": "Lomo Dry Bag 40L",
+      "badge": "Mejor relación precio-estanqueidad",
+      "bestFor": "Viajeros con presupuesto ajustado que necesitan una bolsa estanca ligera con costuras soldadas por radiofrecuencia",
+      "category": "Bolsa estanca de moto",
+      "capacitySpec": "40 litros",
+      "materialSpec": "Tarpaulin PVC de alta visibilidad o negro mate con soldaduras RF",
+      "mountSpec": "4 anillas o pasadores laterales para sujetar con cinchas tipo ROK Straps",
+      "waterproofSpec": "Totalmente impermeable bajo lluvia torrencial",
+      "priceRange": "30€ - 45€",
+      "keySpecs": [
+        "Soldaduras por radiofrecuencia (RF) sin agujeros de aguja en toda la bolsa",
+        "Paneles reflectantes laterales para mejorar visibilidad nocturna bajo lluvia",
+        "Abertura ancha longitudinal que facilita localizar la ropa sin deshacer todo"
+      ],
+      "pros": [
+        "Precio muy competitivo para su nivel real de estanqueidad",
+        "Cierre superior fácil de enrollar gracias a su borde semirrígido"
+      ],
+      "cons": [
+        "No incluye correas de sujeción a la moto en todas las versiones",
+        "El PVC fino requiere proteger los puntos de roce con las estriberas o parrilla"
+      ],
+      "analysis": "La Lomo Dry Bag de 40 litros demuestra que no hace falta gastar cien euros para mantener el saco de dormir seco bajo un aguacero. Sus costuras soldadas por radiofrecuencia superan sin problemas la prueba de la ducha, siempre que evites perforar la base apoyándola sobre tornillos salientes de la parrilla.",
+      "queryES": "Lomo Dry Bag 40L moto",
+      "queryUS": "Lomo 40L motorcycle dry bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-bolsa-estanca",
+      "heading": "Dónde aparecen realmente las fugas en una bolsa de sillín",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una bolsa impermeable puede filtrar agua tras varias temporadas. A 110 km/h bajo lluvia intensa, el chorro que levanta la rueda trasera empuja las gotas con presión sobre las costuras inferiores.",
+        "Los fallos suelen concentrarse en cuatro puntos: las esquinas del cierre roll-top, los pliegues marcados al guardar la bolsa doblada, la válvula de purga y los micro-cortes por roce contra tornillos del portabultos."
+      ],
+      "bullets": [
+        "Cierre roll-top con menos de tres vueltas completas: el agua entra por capilaridad.",
+        "Cintas termoselladas despegadas por calor cercano al tubo de escape.",
+        "Base perforada por granos de arena atrapados entre la bolsa y la parrilla metálica."
+      ]
+    },
+    {
+      "id": "protocolo-prueba-ducha-y-papel",
+      "heading": "Paso a paso: cómo hacer la prueba de la ducha y el papel absorbente",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cargar la ropa, rellena la bolsa con papel de cocina seco cubriendo el fondo, las esquinas y la boca de cierre. Dale volumen con una almohada envuelta en plástico para que adopte su forma real.",
+        "Cierra el roll-top con mínimo tres pliegues firmes y somete la bolsa al chorro de la ducha durante cinco minutos, girándola cada minuto para mojar base, soldaduras y cierre."
+      ],
+      "callout": {
+        "label": "No olvides secar el exterior antes de abrir",
+        "text": "Antes de desenrollar la boca de la bolsa tras la ducha, sécala por fuera con una toalla. Muchas veces el papel interior parece mojado solo porque caen gotas acumuladas en los pliegues externos al abrirla, lo que da un falso positivo."
+      }
+    },
+    {
+      "id": "prueba-presion-aire-y-linterna",
+      "heading": "Test complementario de aire comprimido y luz en cuarto oscuro",
+      "level": 2,
+      "paragraphs": [
+        "En rulos de PVC como el Givi EA115BK o el Lomo Dry Bag, atrapa aire dentro antes de cerrar el roll-top y presiona treinta segundos: si pierde firmeza, aplica agua jabonosa para localizar burbujas.",
+        "En bolsas textiles con forro impermeable interno, mete una linterna encendida en un cuarto a oscuras: cualquier punto de luz en una costura delata cinta termosellada despegada."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según dónde aparece la mancha de humedad en el papel",
+        "headers": [
+          "Zona húmeda detectada",
+          "Causa probable",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Parte superior junto a la boca",
+            "Menos de 3 vueltas en el roll-top o pliegue arrugado",
+            "Alinear las dos tiras plásticas del borde y dar 3-4 vueltas tensas"
+          ],
+          [
+            "Esquina inferior o base de apoyo",
+            "Micro-poro por roce contra parrilla o tornillo",
+            "Parche de PVC/TPU (tipo Tear-Aid Tipo A o B) por el interior y exterior"
+          ],
+          [
+            "Alrededor de la válvula de purga",
+            "Junta tórica reseca o suciedad en el tapón",
+            "Limpiar la rosca y aplicar una gota de grasa de silicona"
+          ],
+          [
+            "A lo largo de una cremallera",
+            "Cremallera solo repelente (no estanca) o deslizador desgastado",
+            "Usar bolsa estanca interior o proteger con funda exterior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reparar-pequeno-poro-antes-de-salir",
+      "heading": "Cómo sellar un micro-poro o costura abierta de forma duradera",
+      "level": 2,
+      "paragraphs": [
+        "Si la prueba revela una fuga puntual en un rulo de PVC o TPU, no la deseches ni uses cinta americana (que se despega con la humedad y el frío). Limpia la zona alrededor del pinchazo con alcohol isopropílico, deja secar y aplica un parche autoadhesivo transparente de poliuretano flexible (como Tear-Aid o parches específicos para embarcaciones neumáticas) redondeando las esquinas con tijeras para que no se levanten.",
+        "Si el fallo está en una cinta termosellada interior de una bolsa textil, utiliza adhesivo sellador de poliuretano líquido (tipo Seam Grip) aplicado en capa fina a lo largo de la costura abierta y déjalo curar 24 horas con la bolsa abierta."
+      ]
+    },
+    {
+      "id": "doble-seguridad-en-viajes-largos",
+      "heading": "El truco definitivo para ropa seca al 100% en cualquier clima",
+      "level": 3,
+      "paragraphs": [
+        "Incluso tras superar la prueba de la ducha, organiza tu ropa dentro del rulo usando bolsas estancas finas por categorías. Así, aunque abras la bolsa principal bajo un aguacero, el resto del equipo seguirá seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas vueltas hay que dar al cierre roll-top para que no entre agua?",
+      "answer": "El mínimo técnico son tres vueltas completas y bien apretadas antes de abrochar las hebillas. Con una o dos vueltas el agua impulsada por el viento en autopista acaba filtrándose por los laterales."
+    },
+    {
+      "question": "¿Sirve la prueba de inmersión en bañera para una bolsa de moto?",
+      "answer": "No es necesaria la inmersión total a menos que vayas a vadear ríos profundos donde la moto pueda caer al agua. Para uso en carretera, la prueba de la ducha durante 5 minutos reproduce con mayor fidelidad el impacto del agua a presión."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene revisar la estanqueidad del equipaje?",
+      "answer": "Haz una revisión rápida al inicio de cada temporada de viajes o después de haber usado el rulo en rutas off-road con polvo, barro y vibraciones fuertes sobre parrillas metálicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

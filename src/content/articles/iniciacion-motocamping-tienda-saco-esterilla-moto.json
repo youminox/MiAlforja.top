@@ -1,0 +1,231 @@
+{
+  "id": 168,
+  "slug": "iniciacion-motocamping-tienda-saco-esterilla-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Guía de Motocamping: Cómo Elegir Tienda Corta, Saco y Esterilla para Maletas",
+  "metaDescription": "Guía práctica sobre motocamping equipo tienda campana moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "motocamping equipo tienda campana moto",
+  "secondaryKeywords": [
+    "motocamping equipo tienda campana moto",
+    "givi ea115bk 40l",
+    "rok straps 18-60\" heavy duty",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre motocamping equipo tienda campana moto",
+  "amazonBrandsModels": [
+    "Givi EA115BK 40L",
+    "ROK Straps 18-60\" Heavy Duty"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Rulo 40L para equipo de acampada",
+    "material": "Tarpaulin PVC + cinchas elásticas/poliéster",
+    "mountSystem": "Amarre sobre colín o parrilla trasera",
+    "waterproofRating": "100% impermeable (IPX6)",
+    "maxLoadKg": "5 a 7 kg (tienda + saco + esterilla)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iniciarte en el motocamping sin convertir la moto en una torre inestable, todo tu equipo de dormir (tienda de varillas cortas bajo 42 cm, saco comprimido y esterilla hinchable con valor R adecuado) debe caber dentro de un único rulo estanco de 40 litros o en una maleta lateral. Nunca lleves la tienda ni el saco atados por fuera sin funda impermeable.",
+  "comparisonTable": {
+    "caption": "Equipo básico recomendado para transportar y sujetar el set de motocamping",
+    "headers": [
+      "Producto",
+      "Función en motocamping",
+      "Capacidad / Longitud",
+      "Resistencia / Material",
+      "Ventaja en ruta"
+    ],
+    "rows": [
+      [
+        "Givi EA115BK 40L",
+        "Rulo estanco para tienda, saco y esterilla",
+        "40 L (54 cm de largo)",
+        "PVC Tarpaulin sellado a alta frecuencia",
+        "Mantiene seco el saco incluso bajo lluvia intensa"
+      ],
+      [
+        "ROK Straps 18-60\" Heavy Duty",
+        "Fijación segura del rulo al subchasis o parrilla",
+        "45 a 150 cm ajustables",
+        "Poliéster + núcleo de caucho natural",
+        "Tensión constante sin ganchos metálicos que rayen"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Petate clásico para acampada en moto",
+      "bestFor": "Guardar tienda de campaña, saco de dormir y esterilla en un solo bulto estanco sobre el sillín",
+      "category": "Bolsa rulo impermeable 40L",
+      "capacitySpec": "40 litros (diámetro 30 cm x 54 cm de ancho)",
+      "materialSpec": "PVC Tarpaulin 500D soldado sin costuras",
+      "mountSpec": "Dos elásticos incluidos (recomendable mejorar con ROK Straps)",
+      "waterproofSpec": "Impermeabilidad total IPX6 con cierre enrollable",
+      "priceRange": "45€ - 60€",
+      "keySpecs": [
+        "Longitud de 54 cm que no sobresale en exceso por los laterales del colín",
+        "Válvula de evacuación de aire para compactar el saco y la tienda",
+        "Asa lateral y bandolera para llevar todo el campamento al hombro",
+        "Inserciones reflectantes para aumentar la visibilidad trasera"
+      ],
+      "pros": [
+        "Cabida exacta para una tienda de 2 plazas compacta, saco y esterilla",
+        "Lona muy sufrida frente al barro y el polvo de los campings"
+      ],
+      "cons": [
+        "Las dos gomas elásticas de serie pierden tensión con carga pesada",
+        "Al ser de carga lateral exige sacar lo primero para llegar al fondo"
+      ],
+      "analysis": "El Givi EA115BK de 40 litros tiene las proporciones exactas para iniciarse en motocamping. Su anchura de 54 cm encaja sobre el asiento del pasajero de la mayoría de trail y naked sin superar el ancho del manillar, protegiendo tu saco de dormir frente a cualquier aguacero en carretera.",
+      "queryES": "Givi EA115BK 40L bolsa estanca",
+      "queryUS": "Givi EA115BK 40L waterproof roll bag"
+    },
+    {
+      "name": "ROK Straps 18-60\" Heavy Duty",
+      "badge": "Estándar de sujeción en mototurismo",
+      "bestFor": "Sujetar rulos de acampada y bolsas blandas con tensión constante en asfalto y pistas",
+      "category": "Correas de amarre para equipaje",
+      "capacitySpec": "Par de cinchas regulables de 45 cm a 150 cm (ancho 25 mm)",
+      "materialSpec": "Cinta plana de poliéster + tramo elástico de caucho resistente a UV",
+      "mountSpec": "Lazos textiles sin ganchos metálicos + hebilla de liberación rápida",
+      "waterproofSpec": "Inalterables bajo lluvia y barro",
+      "priceRange": "24€ - 32€",
+      "keySpecs": [
+        "Carga máxima de trabajo de 45 kg por correa",
+        "Lazos en ambos extremos para rodear subchasis o parrilla sin rayar",
+        "Tramo elástico que absorbe el asentamiento del rulo sin aflojarse",
+        "Hebilla central para soltar el rulo en diez segundos al llegar al camping"
+      ],
+      "pros": [
+        "Seguridad muy superior a los pulpos de goma con gancho metálico",
+        "No saltan ni golpean la cara al desenganchar bajo tensión"
+      ],
+      "cons": [
+        "Requieren recoger el sobrante de cinta para que no golpee con el viento",
+        "Precio más alto que unas cinchas genéricas, aunque duran años"
+      ],
+      "analysis": "Las ROK Straps Heavy Duty son obligatorias si llevas equipo de acampada sobre el colín. A diferencia de los pulpos tradicionales que ceden en los baches, combinan una sección rígida ajustable con un tramo elástico corto que mantiene el rulo clavado al asiento durante cientos de kilómetros.",
+      "queryES": "ROK Straps Heavy Duty 18-60",
+      "queryUS": "ROK Straps Motorcycle Heavy Duty 18-60"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-varillas-cortas-tienda",
+      "heading": "La medida crítica de la tienda: varillas cortas por debajo de 42 cm",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al empezar en motocamping es comprar una tienda de trekking cuya bolsa mide entre 52 y 60 cm por culpa de las varillas. Esa longitud impide meterla en casi cualquier maleta y te obliga a cruzarla detrás sobresaliendo del colín.",
+        "Busca tiendas con varillas segmentadas en tramos de 35 a 42 cm. Una tienda de 2 plazas (ideal para guardar dentro casco, botas y chaqueta de noche) ocupará plegada unos 40 x 15 cm."
+      ],
+      "bullets": [
+        "Elige varillas de aluminio (7001-T6): pesan menos y no se astillan con las vibraciones.",
+        "Valora un ábside amplio para dejar las botas o cocinar bajo techo.",
+        "Con dos puertas ventila mejor en verano y reduce la condensación."
+      ]
+    },
+    {
+      "id": "saco-dormir-pluma-vs-sintetico",
+      "heading": "Saco de dormir: pluma frente a fibra sintética en la moto",
+      "level": 2,
+      "paragraphs": [
+        "El saco ocupa tanto espacio como la tienda si eliges mal el relleno. Un saco sintético barato para 5°C de confort abulta más de 12 litros incluso dentro de su funda, mientras que un saco de pluma de 700-800 cuins para esa misma temperatura se comprime en apenas 4 o 5 litros.",
+        "Si el presupuesto es ajustado, la fibra sintética funciona bien siempre que uses un saco de compresión con cuatro cintas y lo protejas dentro de una bolsa estanca. Un saco mojado por lluvia en ruta o por condensación arruina el descanso de todo el viaje."
+      ],
+      "table": {
+        "caption": "Presupuesto de volumen y peso para el trío básico de acampada",
+        "headers": [
+          "Elemento",
+          "Dimensiones plegado objetivo",
+          "Peso objetivo",
+          "Volumen aproximado"
+        ],
+        "rows": [
+          [
+            "Tienda 2 plazas (varilla corta)",
+            "38 - 42 cm x 15 cm",
+            "1,8 - 2,4 kg",
+            "7 - 9 litros"
+          ],
+          [
+            "Saco de dormir (confort 5°C)",
+            "26 cm x 15 cm (comprimido)",
+            "0,8 - 1,2 kg",
+            "4 - 6 litros"
+          ],
+          [
+            "Esterilla hinchable aislante",
+            "22 cm x 10 cm",
+            "0,45 - 0,65 kg",
+            "2 - 3 litros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "esterilla-valor-r-descanso",
+      "heading": "Esterilla hinchable y valor R: el aislamiento que viene del suelo",
+      "level": 2,
+      "paragraphs": [
+        "Las esterillas enrollables de espuma EVA ocupan demasiado volumen exterior y hacen efecto vela sobre la moto. En motocamping la opción lógica es una esterilla hinchable técnica de cámara de aire, que plegada tiene el tamaño de una lata de refresco grande.",
+        "No mires solo el grosor en centímetros: fíjate en el valor R (resistencia térmica). Para verano vale un R de 1,5 a 2,0; pero si acampas en puertos de montaña o primavera/otoño, necesitas un valor R mínimo de 3,0 a 3,5 para que el suelo frío no te robe calor aunque lleves buen saco."
+      ],
+      "callout": {
+        "label": "Usa bolsa de inflado",
+        "text": "Inflar la esterilla con la boca introduce humedad dentro de las cámaras, generando moho y empeorando el aislamiento en noches frías. Muchas esterillas incluyen una bolsa estanca ligera que sirve como bomba de aire en tres pasadas."
+      }
+    },
+    {
+      "id": "reparto-peso-en-la-moto",
+      "heading": "Cómo colocar el equipo en la moto sin perjudicar la conducción",
+      "level": 2,
+      "paragraphs": [
+        "El conjunto de tienda, saco y esterilla pesa entre 3,5 y 4,5 kg. Si lo colocas muy alto sobre un baúl o detrás del eje trasero, aligerarás la rueda delantera.",
+        "La posición ideal es sobre el asiento del pasajero, pegado a tu espalda. Si viajas a dúo, guarda saco y esterilla en las maletas y centra la tienda en la parrilla."
+      ]
+    },
+    {
+      "id": "errores-principiante-motocamping",
+      "heading": "Tres errores típicos al montar tu primer equipo de acampada",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es llevar la tienda atada sin bolsa impermeable pensando que su funda de tela aguanta la lluvia en autovía: a 120 km/h el agua entra por la cremallera y empapa la lona.",
+        "El segundo fallo es olvidar un plástico protector bajo el suelo de la tienda, y el tercero es no probar el montaje en casa antes de viajar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor tienda de 1 plaza o de 2 plazas para viajar solo en moto?",
+      "answer": "Casi siempre compensa una tienda de 2 plazas compacta. La diferencia de peso y volumen plegado es de apenas 300 gramos y un par de litros, pero ganas espacio vital para meter dentro el casco, las botas, la chaqueta y las bolsas."
+    },
+    {
+      "question": "¿Puedo atar el rulo de acampada encima de las maletas laterales de aluminio?",
+      "answer": "Sí, muchas maletas rígidas llevan argollas en la tapa para sujetar carga ligera como la esterilla o el saco en bolsas estancas de 10-15L, siempre respetando el límite de peso de las tapas y las bisagras."
+    },
+    {
+      "question": "¿Qué tamaño de rulo necesito para tienda, saco y esterilla?",
+      "answer": "Un rulo de 35 a 40 litros es la medida ideal si tu tienda tiene varillas cortas. Si llevas equipo voluminoso de invierno o tienda convencional, necesitarás un petate de 50 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

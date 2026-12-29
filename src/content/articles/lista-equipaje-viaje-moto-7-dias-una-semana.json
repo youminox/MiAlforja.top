@@ -1,0 +1,248 @@
+{
+  "id": 120,
+  "slug": "lista-equipaje-viaje-moto-7-dias-una-semana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Checklist de Equipaje para una Ruta en Moto de 7 Días sin Llevar Nada de Más",
+  "metaDescription": "Guía práctica sobre que llevar viaje en moto 7 dias lista: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "que llevar viaje en moto 7 dias lista",
+  "secondaryKeywords": [
+    "que llevar viaje en moto 7 dias lista",
+    "shad sh58x expandable",
+    "givi ea115bk 40l",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre que llevar viaje en moto 7 dias lista",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Givi EA115BK 40L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "40 a 58 litros (1 persona)",
+    "material": "Polipropileno / Tarpaulin TPU 500D",
+    "mountSystem": "Top case Monokey / Rulo con cinchas",
+    "waterproofRating": "Impermeable IPX5 - IPX6",
+    "maxLoadKg": "8 a 10 kg equipaje total"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min",
+  "wordCount": 1219,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un viaje en moto de 7 días en solitario basta un volumen de entre 45 y 60 litros combinando baúl trasero o rulo impermeable de 40 litros con una bolsa sobredepósito pequeña. La clave está en aplicar la regla de ropa para 3 o 4 días lavando a mitad de ruta, priorizar prendas técnicas de secado rápido y limitar el peso total del equipaje a menos de 10 kilos.",
+  "comparisonTable": {
+    "caption": "Distribución orientativa de volumen y peso para 7 días en moto",
+    "headers": [
+      "Bloque de equipaje",
+      "Litros ocupados",
+      "Peso estimado",
+      "Ubicación recomendada"
+    ],
+    "rows": [
+      [
+        "Ropa de calle y muda (4 días)",
+        "18 - 22 L",
+        "3,0 kg",
+        "Bolsa compresora en baúl o rulo"
+      ],
+      [
+        "Traje de agua y capa térmica",
+        "8 - 10 L",
+        "1,6 kg",
+        "Parte superior del equipaje (acceso rápido)"
+      ],
+      [
+        "Necesery botiquín compacto",
+        "4 L",
+        "0,9 kg",
+        "Bolsa interior o maleta lateral"
+      ],
+      [
+        "Herramienta, antipinchazos y electrónica",
+        "6 - 8 L",
+        "2,5 kg",
+        "Fondo del baúl o bolsa de depósito"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Baúl modulable para 1 semana",
+      "bestFor": "Viajeros de asfalto que quieren adaptar el volumen entre 46L, 52L y 58L según la ruta",
+      "category": "Baúl trasero extensible",
+      "capacitySpec": "46L / 52L / 58L regulables en tres posiciones",
+      "materialSpec": "Polipropileno reforzado con tapa acabado carbono",
+      "mountSpec": "Parrilla Shad D1B48PA incluida",
+      "waterproofSpec": "Junta perimetral sellada contra lluvia intensa",
+      "priceRange": "230€ - 275€",
+      "keySpecs": [
+        "Permite viajar con el volumen mínimo (46L) y ampliar a 58L si compras recuerdos o guardas dos cascos",
+        "Incluye cinchas elásticas interiores para sujetar la ropa",
+        "Cerradura Smart Lock con asa retráctil integrada",
+        "Carga máxima recomendada de 10 kg"
+      ],
+      "pros": [
+        "Ahorra llevar maletas laterales en viajes en solitario de una semana",
+        "Caben dos cascos integrales o modulares en posición 58L al aparcar",
+        "Aerodinámica muy contenida en la posición intermedia"
+      ],
+      "cons": [
+        "Peso elevado en posición alta del subchasis si se carga en exceso",
+        "No incluye bolsa interior de serie (muy recomendable añadirla)"
+      ],
+      "analysis": "El Shad SH58X resuelve con un solo bulto el equipaje completo de siete días para un piloto. Viajas ligero con una bolsa interior de 40 litros dentro y, al llegar al hotel, expandes el baúl para dejar casco y guantes bajo llave.",
+      "queryES": "Shad SH58X Expandable baul moto",
+      "queryUS": "Shad SH58X Expandable top case"
+    },
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Rulo estanco ligero y económico",
+      "bestFor": "Motos naked, trail o deportivas sin herrajes rígidos que viajan con rulo sobre el asiento trasero",
+      "category": "Petate impermeable de sillín",
+      "capacitySpec": "40 litros reales",
+      "materialSpec": "PVC Tarpaulin 500D termosellado sin costuras",
+      "mountSpec": "2 elásticos con ganchos incluidos (recomendable sustituir por cinchas ROK)",
+      "waterproofSpec": "Estanqueidad total frente a lluvia continua",
+      "priceRange": "55€ - 75€",
+      "keySpecs": [
+        "Cierre enrollable roll-top que ajusta el volumen al contenido real",
+        "Válvula lateral de vaciado de aire para comprimir el bulto",
+        "Asa de mano y correa bandolera para subirlo al alojamiento",
+        "Inserciones reflectantes laterales"
+      ],
+      "pros": [
+        "Mantiene el centro de gravedad bajo y centrado sobre el eje trasero",
+        "Cuesta menos de una cuarta parte que un baúl con herrajes",
+        "100% impermeable sin necesidad de funda exterior"
+      ],
+      "cons": [
+        "No tiene cerradura rígida contra robos al dejar la moto sola",
+        "Los pulpos de serie conviene cambiarlos por cinchas de hebilla rápida"
+      ],
+      "analysis": "Si tu moto no lleva parrilla ni soportes, el Givi EA115BK de 40 litros es suficiente para una semana entera usando bolsas de compresión. Al ir apoyado en el asiento del pasajero, la moto apenas nota el peso en curvas rápidas.",
+      "queryES": "Givi EA115BK 40L bolsa sillin",
+      "queryUS": "Givi EA115BK 40L waterproof roll bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-cuatro-dias-ropa",
+      "heading": "La regla de los 4 días de ropa para viajar una semana entera",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente del primer viaje largo es meter siete camisetas, siete mudas, dos vaqueros gruesos y un abrigo pesado por si refresca. Ese exceso obliga a montar maletas laterales enormes que ensanchan la moto y disparan el consumo.",
+        "Lleva ropa interior y camisetas técnicas para cuatro jornadas. A mitad de viaje basta un lavado rápido en el lavabo del hotel con una hoja de jabón biodegradable o una parada de treinta minutos en una lavandería automática; en tejidos sintéticos o lana merino se seca durante la noche."
+      ],
+      "bullets": [
+        "3 camisetas técnicas transpirables + 1 camiseta de algodón ligera para cenar.",
+        "1 pantalón desmontable o chino elástico ligero (nunca dos tejanos gruesos).",
+        "4 mudas de ropa interior y 4 pares de calcetines técnicos altos para bota.",
+        "1 forro polar fino o plumas compresible que sirve tanto bajo la chaqueta como de calle."
+      ]
+    },
+    {
+      "id": "capas-moto-clima",
+      "heading": "Equipamiento del piloto y capas para lluvia o frío imprevisto",
+      "level": 2,
+      "paragraphs": [
+        "En rutas de siete días por montaña o cambios de vertiente es habitual pasar de 30 grados en el valle a 9 grados con lluvia en un puerto. La solución no es llevar dos chaquetas, sino trabajar por capas finas que ocupen poco.",
+        "Coloca el traje de agua de dos piezas en la parte más accesible del equipaje. Si tienes que sacar toda la ropa al arcén bajo un chaparrón para encontrar el chubasquero, acabarás empapado antes de ponértelo."
+      ],
+      "bullets": [
+        "Segundo par de guantes: unos de verano ventilados y otros impermeables de entretiempo.",
+        "Braga de cuello fina (sirve para viento, sol y polvo) y sotocasco fino.",
+        "Chaleco cortavientos o térmico fino plegado en su propia bolsa."
+      ]
+    },
+    {
+      "id": "herramienta-documentacion-seguridad",
+      "heading": "Herramienta esencial, antipinchazos y electrónica mínima",
+      "level": 2,
+      "paragraphs": [
+        "No cargues una caja de herramientas completa que no sabrás usar en la cuneta. Lleva exactamente las llaves que corresponden a los ejes de rueda, tensores de cadena, batería y tornillería de tus maletas.",
+        "Un kit de mechas con bombonas de CO2 o un minicompresor USB cabe en la palma de la mano y salva el viaje ante un clavo en sábado por la tarde."
+      ],
+      "table": {
+        "caption": "Checklist compacto de herramienta y electrónica para 7 días",
+        "headers": [
+          "Categoría",
+          "Imprescindible",
+          "Peso aprox.",
+          "Prescindible (dejar en casa)"
+        ],
+        "rows": [
+          [
+            "Mecánica",
+            "Kit mechas + 3 CO2, spray cadena mini, bridas, cinta americana",
+            "850 g",
+            "Juego completo de vasos grandes"
+          ],
+          [
+            "Electrónica",
+            "Cargador doble USB-C GaN, powerbank 10.000 mAh, cable corto",
+            "380 g",
+            "Portátil pesado (si no trabajas)"
+          ],
+          [
+            "Salud y papeles",
+            "Botiquín básico, tapones oídos, copia carnet/seguro/carta verde",
+            "300 g",
+            "Botes grandes de gel o champú"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-repartir-peso-moto",
+      "heading": "Cómo repartir los 8 a 10 kilos en la moto sin perder agilidad",
+      "level": 2,
+      "paragraphs": [
+        "Lo más pesado (herramientas, candado de disco, powerbank y agua) debe ir lo más bajo y adelantado posible: en la bolsa sobredepósito o en el fondo de las maletas pegado al subchasis.",
+        "Reserva el baúl trasero o la parte superior del rulo para el saco de compresión con la ropa y el chubasquero. Un top case cargado con 12 kilos de herramientas vuelve la dirección imprecisa a partir de 110 km/h."
+      ],
+      "callout": {
+        "label": "Prueba de las 24 horas antes de salir",
+        "text": "Prepara todo el equipaje el día previo, mételo en las bolsas y pesa el conjunto en una báscula doméstica. Si supera los 10 kilos para una semana en hotel, saca al menos un par de zapatillas de repuesto y dos prendas."
+      }
+    },
+    {
+      "id": "calzado-aseo-minimalista",
+      "heading": "Calzado de calle y neceser sin botes gigantes",
+      "level": 2,
+      "paragraphs": [
+        "Unas zapatillas de tela o trail running plegables ocupan la mitad que unas botas urbanas rígidas y permiten caminar cómodo por la tarde tras quitarte las botas de moto.",
+        "Para el neceser utiliza envases de silicona de 50 ml o pastilla sólida de champú y jabón; eliminas el riesgo de fugas por vibración y reduces el bulto a un estuche del tamaño de unas gafas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros de equipaje hacen falta para un viaje en moto de 7 días?",
+      "answer": "Para una persona alojándose en hoteles o apartamentos bastan entre 45 y 60 litros totales. Si viajas con pasajero o acampas con tienda y saco de dormir necesitarás entre 85 y 110 litros repartidos entre maletas laterales, baúl y rulo."
+    },
+    {
+      "question": "¿Es mejor llevar baúl rígido o rulo impermeable para una semana?",
+      "answer": "El baúl rígido ofrece cerradura con llave para dejar el casco al parar a comer o hacer turismo. El rulo impermeable pesa menos, cuesta mucho menos y mantiene mejor el comportamiento dinámico de la moto."
+    },
+    {
+      "question": "¿Qué hago con las cosas mojadas si llueve durante la ruta?",
+      "answer": "Lleva siempre dos bolsas estancas finas de 5 litros o bolsas zip resistentes para aislar los guantes húmedos y el traje de agua del resto de la ropa seca dentro de la maleta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 216,
+  "slug": "equipaje-viaje-alpes-paso-stelvio-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Equipaje Ideal para Cruzar los Alpes y el Paso Stelvio en Moto (Clima Cambiante)",
+  "metaDescription": "Guía práctica sobre equipaje viajar alpes en moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "equipaje viajar alpes en moto",
+  "secondaryKeywords": [
+    "equipaje viajar alpes en moto",
+    "shad sh58x expandable",
+    "shad sh36",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre equipaje viajar alpes en moto",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Shad SH36"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "100L - 130L (trío modular)",
+    "material": "Polipropileno reforzado ligero",
+    "mountSystem": "Shad 3P System + Top Master",
+    "waterproofRating": "Estanqueidad perimetral lluvia/nieve",
+    "maxLoadKg": "10 kg/maleta + 5 kg baúl"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min",
+  "wordCount": 1257,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El equipaje ideal para cruzar los Alpes y el Paso del Stelvio en moto debe combinar ligereza en los flancos para negociar los 48 tornantes cerrados con estanqueidad total y volumen modulable para cambios térmicos de 25 °C en el valle a 2 °C con nieve en la cima. Un conjunto de maletas laterales ligeras tipo Shad SH36 más un baúl expandible como el Shad SH58X permite guardar ropa térmica a mano sin penalizar el reparto de pesos.",
+  "comparisonTable": {
+    "caption": "Configuración recomendada para rutas alpinas de alta montaña",
+    "headers": [
+      "Componente",
+      "Capacidad",
+      "Peso en vacío",
+      "Qué guardar dentro en los Alpes",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Shad SH58X Expandable",
+        "46L / 52L / 58L",
+        "4,9 kg aprox.",
+        "Chubasquero, guantes invierno, forro y cascos al parar",
+        "240€ - 290€"
+      ],
+      [
+        "Shad SH36 (pareja lateral)",
+        "72L (36L + 36L)",
+        "7,2 kg el par",
+        "Bolsas interiores de ropa, calzado y herramientas",
+        "320€ - 375€"
+      ],
+      [
+        "Bolsa sobredepósito (8-12L)",
+        "10L promedio",
+        "0,9 kg",
+        "Peajes, viñetas, cámara, braga térmica y agua",
+        "85€ - 140€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Baúl adaptable 3 en 1",
+      "bestFor": "Viajes alpinos donde alternas etapas cargadas con jornadas de puertos sin equipaje desde un hotel base",
+      "category": "Top case expandible",
+      "capacitySpec": "Regulable en 46L, 52L y 58 litros",
+      "materialSpec": "Polipropileno de alta resistencia con tapas intercambiables (carbono/aluminio/negro)",
+      "mountSpec": "Parrilla Shad D1B591PA incluida para Top Master",
+      "waterproofSpec": "Sellado impermeable perimetral resistente a aguanieve alpina",
+      "priceRange": "240€ - 290€",
+      "keySpecs": [
+        "Posición L (46L) compacta para subir puertos con menos resistencia al viento",
+        "Posición XXL (58L) capaz de alojar dos cascos trail con visera al visitar pueblos",
+        "Correas interiores elásticas para sujetar capas térmicas sin que bailen"
+      ],
+      "pros": [
+        "Te permite bajar la altura del baúl cuando dejas las maletas en el hotel",
+        "Mucho más ligero que un top case de aluminio de 58L en curvas lentas"
+      ],
+      "cons": [
+        "El mecanismo de expansión requiere mantener limpias las guías de polvo",
+        "No tiene puntos de amarre externos metálicos en la tapa"
+      ],
+      "analysis": "En puertos como el Stelvio, Gavia o Grossglockner subes desde los 30 grados del valle italiano hasta rozar los cero grados a 2.757 metros de altitud. El Shad SH58X destaca porque en posición compacta (46L) mantiene un centro de gravedad contenido para enlazar horquillas de 180 grados, y al parar en el paso te deja expandir a 58L para guardar dentro los dos cascos y las chaquetas mientras comes.",
+      "queryES": "Shad SH58X Expandable",
+      "queryUS": "Shad SH58X Expandable top case"
+    },
+    {
+      "name": "Shad SH36",
+      "badge": "Maletas ligeras para tornantes",
+      "bestFor": "Sport-touring y trail asfálticas que priorizan agilidad en curvas cerradas y peso contenido",
+      "category": "Maletas laterales rígidas",
+      "capacitySpec": "72 litros totales (36L por lado)",
+      "materialSpec": "Polipropileno ligero reforzado con diseño aerodinámico",
+      "mountSpec": "Sistema lateral Shad 3P System de perfil discreto",
+      "waterproofSpec": "Junta de goma perimetral 100% impermeable",
+      "priceRange": "320€ - 375€",
+      "keySpecs": [
+        "Solo 3,6 kg por maleta en vacío frente a los 5,5-6 kg del aluminio",
+        "Bandeja interior y gomas elásticas que evitan desplazamientos de carga en horquillas",
+        "Anclaje 3P sin marcos rectangulares pesados en la zaga"
+      ],
+      "pros": [
+        "Reduces varios kilos de peso suspendido al negociar las 48 paellas del Stelvio",
+        "Anchura contenida para adelantar ciclistas y autocaravanas en carreteras estrechas"
+      ],
+      "cons": [
+        "La forma interior curvada aprovecha mejor el espacio con bolsas blandas específicas",
+        "Los herrajes 3P específicos de tu moto se venden aparte"
+      ],
+      "analysis": "Subir el Stelvio con dos maletas de aluminio de 48 litros cargadas hasta los topes convierte las horquillas cerradas en primera marcha en un ejercicio de equilibrio. Las Shad SH36 ahorran entre 5 y 6 kilos respecto a un conjunto metálico equivalente con sus bastidores, mejorando claramente la manejabilidad a baja velocidad y el aplomo en bajadas pronunciadas.",
+      "queryES": "Shad SH36 maletas laterales",
+      "queryUS": "Shad SH36 side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reto-paso-stelvio-y-clima-alpino",
+      "heading": "Por qué los Alpes y el Stelvio exigen un equipaje distinto",
+      "level": 2,
+      "paragraphs": [
+        "Cruzar los Alpes en moto combina dos desafíos opuestos: amplitudes térmicas extremas en un mismo día y carreteras estrechas con pendientes del 12% al 15%. Puedes desayunar a 26 °C en Bolzano o Merano y, noventa minutos después, encontrarte con 3 °C, niebla densa y granizo en la cima del Passo dello Stelvio a 2.757 metros.",
+        "Al mismo tiempo, las 48 horquillas de la vertiente norte (Prato allo Stelvio) obligan a girar el manillar casi al tope en primera marcha en subida, a menudo compartiendo carril con ciclistas y autobuses. Llevar una moto sobreanchada o con exceso de peso alto en la parte trasera multiplica la fatiga y el riesgo de caída en parado."
+      ],
+      "bullets": [
+        "Prioriza el volumen modulable y el ahorro de peso frente a maletas cuadradas gigantes.",
+        "Mantén la anchura lateral dentro de los 90-95 cm para pasar holgado en túneles estrechos.",
+        "Lleva siempre las prendas de agua y abrigo en la zona de acceso rápido, nunca al fondo."
+      ]
+    },
+    {
+      "id": "sistema-capas-y-reparto-en-maletas",
+      "heading": "Cómo repartir la ropa de verano, lluvia y frío entre las maletas",
+      "level": 2,
+      "paragraphs": [
+        "La clave para no perder tiempo cambiando de ropa en cunetas sin arcén es dividir el equipaje por frecuencia de uso. Las maletas laterales (SH36 o equivalentes) deben alojar las bolsas interiores estancas con la ropa de hotel, el calzado de paseo, el neceser y las herramientas pesadas pegadas al fondo.",
+        "Reserva la mitad superior del baúl trasero y la bolsa sobredepósito para la gestión del clima: traje de lluvia de dos piezas, guantes impermeables de caña larga, sotoguantes térmicos, un plumas fino comprimible y un cuello polar. Así te vistes en tres minutos antes de empezar la ascensión."
+      ],
+      "callout": {
+        "label": "Tip de puertos de alta montaña",
+        "text": "Si viajas con pasajero y hotel fijo en los Dolomitas o Bormio, deja las maletas laterales en el alojamiento durante la jornada de puertos y sube el Stelvio únicamente con el baúl en posición compacta y la bolsa de depósito."
+      }
+    },
+    {
+      "id": "bolsas-interiores-y-seguridad-en-hoteles",
+      "heading": "Bolsas interiores y seguridad en paradas turísticas",
+      "level": 2,
+      "paragraphs": [
+        "En los Alpes es habitual encadenar cuatro o cinco puertos al día y llegar cansado al alojamiento bajo lluvia fina. Sacar bolsas interiores de lona con asa de las maletas laterales evita subir cajas pesadas y sucias de insectos a la habitación del hotel.",
+        "Además, en paradas para comer en miradores o teleféricos concurridos, contar con cierre rígido con llave tanto en laterales como en el baúl permite dejar cascos, guantes e intercomunicadores dentro de la moto con tranquilidad."
+      ],
+      "table": {
+        "caption": "Mapa rápido de carga para 7-10 días en los Alpes",
+        "headers": [
+          "Compartimento",
+          "Contenido recomendado",
+          "Peso objetivo"
+        ],
+        "rows": [
+          [
+            "Maleta lateral izquierda",
+            "Ropa de ruta y hotel en bolsa interior + calzado",
+            "5 - 7 kg"
+          ],
+          [
+            "Maleta lateral derecha",
+            "Herramientas, compresor, aceite + ropa térmica extra",
+            "5 - 7 kg"
+          ],
+          [
+            "Baúl trasero (SH58X)",
+            "Chubasquero, guantes invierno, plumas + espacio cascos",
+            "3 - 4 kg en marcha"
+          ],
+          [
+            "Bolsa sobredepósito",
+            "Documentación, viñetas Suiza/Austria, tarjetas y agua",
+            "2 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "documentacion-peajes-y-normativa-alpina",
+      "heading": "Viñetas, peajes y normativa de ruido y botiquín",
+      "level": 3,
+      "paragraphs": [
+        "Si tu ruta alpina cruza Austria y Suiza, recuerda llevar a mano en la bolsa sobredepósito la tarjeta bancaria y espacio en el parabrisas o botella de horquilla para la viñeta de autopista austríaca (10 días) o la anual suiza. En Austria es obligatorio llevar un botiquín homologado para moto, y en algunos puertos del Tirol existen restricciones de decibelios superiores a 95 dB en ficha técnica."
+      ]
+    },
+    {
+      "id": "revision-precarga-y-neumaticos-antes-de-subir",
+      "heading": "Ajuste rápido de suspensión antes de atacar los puertos",
+      "level": 3,
+      "paragraphs": [
+        "Con las tres maletas cargadas, sube la precarga del amortiguador trasero entre un 60% y un 80% (o al máximo si viajas con acompañante) para que la moto no se hunda de atrás al acelerar saliendo de las paellas en pendiente. Revisa las presiones de neumáticos en frío cada mañana en el valle, ya que a 2.700 metros la temperatura ambiente baja bruscamente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros necesito para viajar 10 días por los Alpes en moto?",
+      "answer": "Para una persona viajando de hotel, entre 70 y 90 litros totales (por ejemplo dos maletas de 36L más bolsa de depósito, o un baúl de 58L más bolsa de sillín) son suficientes. En pareja conviene alcanzar los 110-130 litros con el trío completo."
+    },
+    {
+      "question": "¿Es mejor llevar alforjas blandas o maletas rígidas al Stelvio?",
+      "answer": "Al ser una ruta 100% asfáltica con muchas paradas turísticas y hoteles, las maletas rígidas ligeras (como las Shad SH36) son más prácticas por su cierre con llave y rapidez de acceso bajo lluvia."
+    },
+    {
+      "question": "¿Qué meses está abierto el Paso del Stelvio para ir en moto?",
+      "answer": "Habitualmente abre desde finales de mayo o principios de junio hasta finales de octubre o primeros de noviembre, aunque incluso en julio y agosto puede nevar puntualmente en la cima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": 220,
+  "slug": "rockbros-bolsa-sobredeposito-eva-rigida-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Rockbros Bolsa Sobredepósito Rígida EVA: Análisis y Opiniones",
+  "metaDescription": "Análisis de Rockbros Bolsa Depósito EVA: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Givi EA106B en Amazon ES y USA.",
+  "primaryKeyword": "rockbros bolsa deposito moto opiniones",
+  "secondaryKeywords": [
+    "rockbros bolsa depósito eva",
+    "givi ea106b",
+    "kemimoto tank bag",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en rockbros bolsa deposito moto opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Rockbros Bolsa Depósito EVA",
+    "Givi EA106B",
+    "Kemimoto Tank Bag"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "5 a 8 litros aprox. (compacta)",
+    "material": "EVA termoconformada rígida + poliéster / PU",
+    "mountSystem": "Correas universales / imanes (según versión)",
+    "waterproofRating": "Cremallera laminada + funda de lluvia incluida",
+    "maxLoadKg": "2 kg recomendados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min",
+  "wordCount": 1674,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La bolsa sobredepósito rígida EVA de Rockbros es una alternativa económica y funcional para llevar móvil, cartera, llaves, powerbank y gafas en rutas diarias sin gastar lo que cuesta un sistema de anillo rápido. Su carcasa semirrígida mantiene la forma aunque vaya vacía, incorpora ventana táctil superior para el teléfono y funda impermeable. Frente a rivales como la Givi EA106B ofrece mejor rigidez estructural a precio contenido, aunque su fijación por correas es más lenta al repostar.",
+  "comparisonTable": {
+    "caption": "Comparativa de bolsas sobredepósito compactas económicas en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad aprox.",
+      "Estructura",
+      "Sistema de fijación",
+      "Ventana móvil",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Rockbros Bolsa Depósito EVA",
+        "5L - 8L",
+        "Carcasa rígida EVA",
+        "Correas rápidas / imanes según modelo",
+        "Sí, pantalla TPU táctil",
+        "32€ - 45€"
+      ],
+      [
+        "Givi EA106B",
+        "6 litros",
+        "Poliéster 600D flexible",
+        "2 imanes + 4 correas seguridad",
+        "Sí, bolsillo superior transparente",
+        "45€ - 58€"
+      ],
+      [
+        "Kemimoto Tank Bag",
+        "6L - 10L",
+        "EVA / poliéster Oxford",
+        "Correas universales / imanes",
+        "Sí, visor superior abatible",
+        "35€ - 50€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rockbros Bolsa Depósito EVA",
+      "badge": "Mejor rigidez por menos de 45€",
+      "bestFor": "Motoristas urbanos y ruteros de fin de semana con presupuesto ajustado que buscan una bolsa que no se deforme ni flamee",
+      "category": "Bolsa sobredepósito semirrígida universal",
+      "capacitySpec": "Entre 5 y 8 litros reales según versión (suficiente para móvil, documentación, guantes y botella pequeña)",
+      "materialSpec": "Carcasa superior de EVA prensada con acabado carbono y base antideslizante",
+      "mountSpec": "Juego de 4 correas con hebillas de liberación rápida (compatible con depósitos plásticos o metálicos)",
+      "waterproofSpec": "Cremalleras selladas resistentes a salpicaduras + funda impermeable incluida",
+      "priceRange": "32€ - 45€",
+      "keySpecs": [
+        "Cuerpo termoconformado en EVA que conserva el perfil aerodinámico incluso vacío",
+        "Bolsillo superior transparente en TPU compatible con pantallas táctiles hasta 6,8 pulgadas",
+        "Puerto pasacables delantero para alimentar el móvil desde una batería externa interior",
+        "Asa de transporte y correa bandolera desmontable para llevártela al bajar de la moto"
+      ],
+      "pros": [
+        "No se hunde ni pierde forma con el viento como las bolsas textiles baratas",
+        "Válida para depósitos de plástico o aluminio gracias a las correas universales",
+        "Precio muy competitivo frente a marcas europeas tradicionales"
+      ],
+      "cons": [
+        "Repostar gasolina requiere soltar al menos las dos hebillas delanteras o laterales",
+        "En días de mucho sol directo, el móvil dentro de la funda transparente puede recalentarse"
+      ],
+      "analysis": "Rockbros ha trasladado su experiencia en bolsas de ciclismo al mundo de la moto con un producto sorprendentemente bien rematado para su rango de precio. La carcasa de EVA absorbe pequeños golpes y evita que el contenido baile. Su punto débil frente a un sistema Tanklock es el tiempo necesario para apartarla en la gasolinera y el contacto directo de la base con la pintura si no limpias el polvo antes de montarla.",
+      "queryES": "Rockbros bolsa deposito moto EVA",
+      "queryUS": "Rockbros motorcycle tank bag EVA"
+    },
+    {
+      "name": "Givi EA106B",
+      "badge": "Alternativa magnética rápida en depósitos de acero",
+      "bestFor": "Motos con depósito metálico donde se busca poner y quitar la bolsa en dos segundos sin desabrochar correas",
+      "category": "Bolsa sobredepósito magnética compacta",
+      "capacitySpec": "6 litros",
+      "materialSpec": "Poliéster 600D con inserciones reflectantes y base engomada",
+      "mountSpec": "2 imanes extraíbles + 4 correas para depósitos no metálicos + cincha al manillar",
+      "waterproofSpec": "Funda impermeable amarillo flúor incluida",
+      "priceRange": "45€ - 58€",
+      "keySpecs": [
+        "Doble sistema de fijación: imanes potentes para acero o correas para plástico",
+        "Dos bolsillos laterales con cremallera para llaves, peajes o monedas",
+        "Funda flúor de alta visibilidad para lluvia intensa",
+        "Diseño compacto que no molesta al girar el manillar en la mayoría de naked"
+      ],
+      "pros": [
+        "Si tu depósito es metálico, quitarla para repostar lleva literalmente un segundo",
+        "Acabados textiles contrastados con buen servicio postventa en Europa"
+      ],
+      "cons": [
+        "Estructura blanda que tiende a aplastarse si llevas pocos objetos",
+        "Los imanes pueden atrapar limaduras metálicas si dejas la bolsa en el suelo del garaje"
+      ],
+      "analysis": "La Givi EA106B juega la carta de la rapidez en motos con depósito de chapa de acero, como muchas Suzuki, Kawasaki o modelos retro. Sin embargo, cada vez más motos modernas cubren el depósito con tapas plásticas donde los imanes no agarran; en ese escenario, la Rockbros EVA iguala el sistema de montaje por correas y ofrece una estética mucho más rígida y moderna por menos dinero.",
+      "queryES": "Givi EA106B bolsa deposito",
+      "queryUS": "Givi EA106B tank bag"
+    },
+    {
+      "name": "Kemimoto Tank Bag",
+      "badge": "Mayor modularidad y espacio extra",
+      "bestFor": "Motoristas que necesitan algo más de altura interior o fijación mixta imán-correa",
+      "category": "Bolsa sobredepósito multifunción",
+      "capacitySpec": "6 a 10 litros según variante",
+      "materialSpec": "Poliéster Oxford 1680D / carcasa EVA según edición",
+      "mountSpec": "Imanes integrados más correas de seguridad desmontables",
+      "waterproofSpec": "Tejido repelente al agua con cubierta impermeable",
+      "priceRange": "35€ - 50€",
+      "keySpecs": [
+        "Amplio compartimento principal con divisores internos de red",
+        "Base con material antideslizante texturizado",
+        "Compatible con uso en asiento trasero mediante las mismas correas",
+        "Bolsillo superior con visera parasol para mejorar la lectura del GPS"
+      ],
+      "pros": [
+        "Versatilidad para usarse también como bolsa de colín si cambias de moto",
+        "Visera superior útil para reducir reflejos del sol en la pantalla del teléfono"
+      ],
+      "cons": [
+        "Algo más voluminosa en motos deportivas con cúpula baja",
+        "Calidad de cremalleras correcta pero inferior a YKK de gama alta"
+      ],
+      "analysis": "Kemimoto ofrece distintas variantes en Amazon con capacidad ligeramente superior a la Rockbros básica. Es interesante si quieres aprovechar la bolsa tanto en el depósito como atada al asiento del pasajero, aunque su silueta resulta menos compacta en motos con manillares bajos o semimanillares.",
+      "queryES": "Kemimoto bolsa deposito moto",
+      "queryUS": "Kemimoto motorcycle tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-espacio-real-eva",
+      "heading": "Ergonomía en marcha y capacidad útil de la Rockbros EVA",
+      "level": 2,
+      "paragraphs": [
+        "Con un volumen que oscila entre los 5 y los 8 litros según la variante elegida, esta bolsa sobredepósito está diseñada para liberar los bolsillos de la chaqueta sin entorpecer la conducción. Su perfil bajo permite tumbarte ligeramente sobre el depósito en autovía o mover el torso en carreteras de curvas sin chocar con el pecho.",
+        "En su interior caben sin apreturas una cartera, llaves de casa, gafas de sol con funda rígida, un powerbank de 10.000 mAh, un paquete de toallitas para la visera y unos guantes finos de entretiempo. Al ser semirrígida, no necesitas rellenarla por completo para que mantenga su forma limpia."
+      ],
+      "bullets": [
+        "Longitud compacta (~28-30 cm) que suele respetar el giro completo del manillar en motos naked y trail.",
+        "Cremallera de doble carro fácil de accionar con guantes de verano.",
+        "Base con goma rugosa de alta fricción para evitar desplazamientos laterales en frenadas fuertes."
+      ]
+    },
+    {
+      "id": "anclaje-por-correas-e-imanes-cuidado-pintura",
+      "heading": "Sistema de fijación y cómo evitar arañazos en la pintura",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de versiones de la Rockbros EVA disponibles en Amazon se fijan mediante cuatro correas con hebillas rápidas: dos frontales que rodean la pipa de dirección y dos traseras que pasan por debajo del borde del asiento o por el subchasis. También existen variantes con imanes laterales para depósitos de acero.",
+        "El único riesgo real de cualquier bolsa apoyada directamente sobre el depósito es el efecto lija: si queda polvo o arenilla atrapada entre la base de la bolsa y el barniz del depósito, las microvibraciones acabarán creando marcas mates en la laca."
+      ],
+      "callout": {
+        "label": "Protección de pintura obligatoria",
+        "text": "Antes de colocar la bolsa tras lavar o rodar por pistas, pasa una microfibra húmeda por el depósito y la base de la bolsa. Si la usas a diario, aplica un recorte de vinilo transparente protector (PPF) en la zona de apoyo."
+      }
+    },
+    {
+      "id": "ventana-tactil-y-gestion-del-calor-movil",
+      "heading": "Ventana táctil para el móvil: ventajas y precaución con el calor",
+      "level": 2,
+      "paragraphs": [
+        "La tapa superior integra un compartimento transparente en TPU sensible al tacto con paso inferior para cable USB. Permite llevar el teléfono como navegador secundario sin exponerlo a la lluvia directa ni montar soportes adicionales en el manillar.",
+        "Sin embargo, conviene tener en cuenta dos detalles físicos: mirar hacia abajo al depósito aparta más la vista de la carretera que un soporte a la altura de los relojes, y bajo el sol de verano un móvil cargando dentro de una bolsa cerrada negra puede alcanzar temperaturas altas y apagar la pantalla por protección térmica."
+      ],
+      "table": {
+        "caption": "Guía rápida de uso para el bolsillo superior de la Rockbros EVA",
+        "headers": [
+          "Escenario de ruta",
+          "Comportamiento de la ventana TPU",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Día nublado o ciudad",
+            "Lectura correcta y buena respuesta táctil",
+            "Activar brillo automático y modo conducción"
+          ],
+          [
+            "Sol directo en verano (>30°C)",
+            "Riesgo de sobrecalentamiento del teléfono",
+            "No cargar por cable a la vez que navegas con pantalla encendida"
+          ],
+          [
+            "Lluvia intensa en ruta",
+            "Funda impermeable cubre también la ventana",
+            "Usar indicaciones por voz en el intercomunicador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impermeabilidad-real-y-funda-de-lluvia",
+      "heading": "Impermeabilidad real frente a lluvia ligera y tormentas",
+      "level": 2,
+      "paragraphs": [
+        "La carcasa exterior de EVA tratada con PU repele sin problemas una llovizna corta o las salpicaduras de asfalto húmedo. La cremallera principal cuenta con solapa laminada que frena la entrada directa de agua frontal.",
+        "No obstante, en lluvia persistente de más de veinte minutos es imprescindible colocar la funda impermeable elástica que viene incluida. Ten presente que el agua tiende a escurrirse por el borde de las correas hacia la parte baja de la cremallera, por lo que si llevas documentación en papel o electrónica sensible, métela dentro de una bolsa zip interior."
+      ],
+      "bullets": [
+        "Resistencia sin funda: lluvia ligera y chubascos cortos de hasta 15-20 minutos.",
+        "Resistencia con funda puesta: adecuada para viajes bajo agua, aunque oscurece la visibilidad del móvil superior.",
+        "Secado rápido: tras la ruta, abre la bolsa y deja secar la base antideslizante antes de guardarla."
+      ]
+    },
+    {
+      "id": "comparativa-correas-vs-anillo-rapido",
+      "heading": "¿Correas universales de 35€ o sistema de anillo rápido de 140€?",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre comprar esta Rockbros EVA o invertir en un sistema de anillo rápido (como Givi Tanklock o SW-Motech PRO) se reduce a dos factores: frecuencia de uso y comodidad al repostar. Con la Rockbros necesitas desabrochar las dos hebillas delanteras cada vez que abres el tapón de gasolina.",
+        "Si haces rutas esporádicas de domingo o quieres probar si te resulta cómodo llevar bulto sobre el depósito antes de gastar tres veces más, la Rockbros EVA cumple con nota. En cambio, si viajas miles de kilómetros al año y repostas dos o tres veces al día, el anillo rápido acaba amortizándose por pura comodidad y cuidado de la pintura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena la bolsa Rockbros EVA?",
+    "paragraphs": [
+      "Por debajo de 45 euros, la Rockbros Bolsa Sobredepósito Rígida EVA ofrece una rigidez estética y una calidad de materiales difícil de igualar en el segmento económico. Es especialmente recomendable para motos con depósitos plásticos o carenados complejos donde las bolsas magnéticas no agarran.",
+      "Antes de pulsar comprar en Amazon, comprueba las medidas exactas de la versión elegida (largo y ancho) y compáralas con la distancia entre tu asiento y el manillar girado al tope para asegurarte de que no pulse el claxon o el botón de arranque al maniobrar en parado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la bolsa Rockbros EVA para motos con depósito de plástico?",
+      "answer": "Sí. La versión con correas universales se sujeta rodeando la pipa de dirección por delante y el subchasis o bajo el asiento por detrás, por lo que funciona igual en depósitos de acero, aluminio o cubiertas de plástico."
+    },
+    {
+      "question": "¿Toca el manillar al girar por completo en maniobras en parado?",
+      "answer": "En la mayoría de motos trail y naked con manillar ancho queda espacio suficiente si la colocas centrada hacia el asiento. En motos deportivas con semimanillares muy cerrados conviene medir la distancia desde el tapón hasta la tija antes de instalarla."
+    },
+    {
+      "question": "¿La bolsa Rockbros EVA es completamente impermeable sin funda?",
+      "answer": "No. La carcasa repele salpicaduras y lluvia ligera gracias al material EVA y a su cremallera laminada, pero bajo lluvia continua es necesario poner la funda impermeable incluida para evitar filtraciones por las costuras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

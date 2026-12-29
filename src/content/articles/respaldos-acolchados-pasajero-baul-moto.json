@@ -1,0 +1,316 @@
+{
+  "id": 303,
+  "slug": "respaldos-acolchados-pasajero-baul-moto",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mochilas-perneras-organizacion",
+  "title": "Mejores Respaldos Acolchados para Baúl de Moto (Givi y SHAD)",
+  "metaDescription": "Guía de mejores respaldos baul moto pasajero: comparamos Shad D0RI80, Givi E172 y las mejores opciones en Amazon España y USA.",
+  "primaryKeyword": "mejores respaldos baul moto pasajero",
+  "secondaryKeywords": [
+    "shad d0ri80",
+    "givi e172",
+    "givi e131s",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores respaldos baul moto pasajero con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Shad D0RI80",
+    "Givi E172",
+    "Givi E131S",
+    "Shad D0RI47"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Compatibles con baúles de 39L a 59L",
+    "material": "Espuma de poliuretano de alta densidad",
+    "mountSystem": "Tornillos pasantes con plantilla o adhesivo 3M",
+    "waterproofRating": "Piel sintética impermeable / células cerradas",
+    "maxLoadKg": "Apoyo lumbar ergonómico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "9 min",
+  "wordCount": 1766,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un respaldo acolchado específico convierte el baúl trasero en un apoyo lumbar seguro para el acompañante y evita golpes contra las aristas duras de la tapa al acelerar. Cada modelo encaja en baúles concretos: el Shad D0RI80 es la referencia doble para los SH58X y SH59X; el Givi E172 cubre los Trekker Outback de aluminio; el Givi E131S está pensado para el V47 y V56; y el Shad D0RI47 ajusta en la gama media SH40-SH47.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad directa de respaldos Givi y Shad en Amazon",
+    "headers": [
+      "Modelo de respaldo",
+      "Baúles compatibles",
+      "Diseño",
+      "Sistema de fijación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Shad D0RI80",
+        "SH58X, SH59X, SH48 (según kit)",
+        "Doble pieza (lumbar + dorsal)",
+        "Tornillos pasantes con plantilla",
+        "45€ - 60€"
+      ],
+      [
+        "Givi E172",
+        "Trekker Outback 58L (OBKN58)",
+        "Doble pieza moldeada",
+        "Adhesivo 3M / tornillos según versión",
+        "55€ - 75€"
+      ],
+      [
+        "Givi E131S",
+        "Givi V47 Tech / Monokey",
+        "Una pieza anatómica",
+        "2 tornillos con plantilla",
+        "40€ - 55€"
+      ],
+      [
+        "Shad D0RI47",
+        "SH40, SH44, SH45, SH47",
+        "Una pieza compacta",
+        "Tornillos pasantes con goma",
+        "28€ - 40€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad D0RI80",
+      "badge": "Mejor apoyo doble para viaje",
+      "bestFor": "Pasajeros habituales en motos con baúl Shad SH58X, SH59X o SH50 que recorren tiradas largas",
+      "category": "Respaldo doble de baúl",
+      "capacitySpec": "Doble almohadilla (inferior lumbar + superior en tapa)",
+      "materialSpec": "Poliuretano expandido de alta densidad recubierto de símil piel",
+      "mountSpec": "Tornillos pasantes con arandelas de estanqueidad y plantilla",
+      "waterproofSpec": "Espuma de célula cerrada impermeable y lavable",
+      "priceRange": "45€ - 60€",
+      "keySpecs": [
+        "Diseño en dos piezas que mantiene libre la junta de apertura de la tapa",
+        "Funciona en todas las alturas del SH58X/SH59X sin impedir la expansión",
+        "Grosor generoso que absorbe baches y protege la espalda de la cerradura",
+        "Incluye tornillería completa y plantilla de centrado exacto"
+      ],
+      "pros": [
+        "Apoyo lumbar y dorsal completo que reduce la fatiga del acompañante",
+        "No interfiere con el mecanismo extensible del baúl"
+      ],
+      "cons": [
+        "Reduce unos 2,5 cm el espacio longitudinal del asiento trasero",
+        "Requiere taladrar la pared trasera del baúl para atornillarlo"
+      ],
+      "analysis": "El Shad D0RI80 resuelve uno de los puntos críticos de los baúles grandes: cubrir tanto la zona inferior fija como el borde superior de la tapa donde suele apoyar la parte alta de la espalda. Al dividirse en dos almohadillas independientes, la tapa sigue abriendo con total suavidad y el pasajero deja de notar el escalón duro del cierre en cada aceleración.",
+      "queryES": "Shad D0RI80 respaldo baul",
+      "queryUS": "Shad D0RI80 backrest"
+    },
+    {
+      "name": "Givi E172",
+      "badge": "Referencia para aluminio Outback",
+      "bestFor": "Propietarios de Givi Trekker Outback 58L (OBKN58 / EVO 58) que viajan a dúo",
+      "category": "Respaldo para baúl de aluminio",
+      "capacitySpec": "Dos piezas (base + tapa superior)",
+      "materialSpec": "Poliuretano inyectado resistente a rayos UV e intemperie",
+      "mountSpec": "Fijación mixta de alta adherencia y tornillería según serie",
+      "waterproofSpec": "Material no absorbente, seca con un paño",
+      "priceRange": "55€ - 75€",
+      "keySpecs": [
+        "Contorno exacto adaptado a las aristas rectas del aluminio Outback 58L",
+        "Evita el contacto frío o molesto de las esquineras metálicas con la espalda",
+        "Fácil montaje siguiendo las marcas interiores del baúl",
+        "Acabado negro mate duradero que no se cuartea al sol"
+      ],
+      "pros": [
+        "Imprescindible en baúles de aluminio, cuyas aristas son muy duras para el pasajero",
+        "Integración visual perfecta con la estética adventure de Givi"
+      ],
+      "cons": [
+        "Solo es compatible con el Outback de 58L (el de 42L usa el E173)",
+        "Si el baúl va montado muy adelantado, puede empujar ligeramente la chaqueta con espaldera"
+      ],
+      "analysis": "Un baúl de aluminio cuadrado como el Trekker Outback 58L ofrece una capacidad brutal, pero apoyar la espalda directamente contra su chapa y sus remaches resulta incómodo en menos de media hora. El Givi E172 transforma por completo la experiencia del pasajero gracias a su doble acolchado ergonómico que protege tanto la zona lumbar como los omóplatos.",
+      "queryES": "Givi E172 respaldo baul",
+      "queryUS": "Givi E172 backrest"
+    },
+    {
+      "name": "Givi E131S",
+      "badge": "Mejor para baúles V47 y sport-touring",
+      "bestFor": "Motos con baúl Givi V47 o similar que buscan comodidad sin perder espacio en el asiento",
+      "category": "Respaldo anatómico",
+      "capacitySpec": "Pieza única envolvente",
+      "materialSpec": "Espuma de poliuretano moldeada con textura rugosa antideslizante",
+      "mountSpec": "Atornillado con 2 pernos y casquillos estancos incluidos",
+      "waterproofSpec": "Recubrimiento estanco sin costuras expuestas",
+      "priceRange": "40€ - 55€",
+      "keySpecs": [
+        "Perfil fino y envolvente que recoge los laterales de la cintura",
+        "No tiene costuras textiles que acaben calándose cuando llueve",
+        "Instalación rápida en los puntos premarcados de la carcasa Givi",
+        "Compatible con Givi V47N, V47NN, V47NT y versiones Tech"
+      ],
+      "pros": [
+        "Muy cómodo para viajes de fin de semana sin robar espacio al asiento",
+        "Al no llevar tela ni costuras, no empapa agua tras un chaparrón"
+      ],
+      "cons": [
+        "Compatibilidad específica: comprueba si tu baúl es V47, V56 (usa E111) o V46 (E95S)",
+        "No incluye pieza superior en la tapa"
+      ],
+      "analysis": "El Givi E131S destaca por su diseño de una sola pieza sin costuras exteriores. A diferencia de los respaldos cosidos que absorben humedad como una esponja y mojan la chaqueta del pasajero al día siguiente de llover, su bloque de poliuretano moldeado es totalmente impermeable y se seca en dos segundos con un paño.",
+      "queryES": "Givi E131S respaldo baul V47",
+      "queryUS": "Givi E131S backrest V47"
+    },
+    {
+      "name": "Shad D0RI47",
+      "badge": "Mejor opción económica diaria",
+      "bestFor": "Scooters y motos urbanas con baúles Shad SH40, SH44, SH45 o SH47",
+      "category": "Respaldo compacto Shad",
+      "capacitySpec": "Almohadilla única curva",
+      "materialSpec": "Poliuretano acolchado negro",
+      "mountSpec": "2 tornillos pasantes con junta de goma",
+      "waterproofSpec": "Resistente al agua y rayos UV",
+      "priceRange": "28€ - 40€",
+      "keySpecs": [
+        "Compatible con toda la familia media de Shad (SH40, SH44, SH45 y SH47)",
+        "Grosor equilibrado que suaviza el borde del baúl en ciudad y extrarradio",
+        "Incluye plantilla adhesiva para perforar sin errores",
+        "Precio muy contenido y repuesto oficial de fácil disponibilidad"
+      ],
+      "pros": [
+        "Excelente relación coste-confort para trayectos diarios en pareja",
+        "Montaje sencillo en 10 minutos con un destornillador y broca de 6 mm"
+      ],
+      "cons": [
+        "Cubre una superficie menor que el D0RI80 doble",
+        "En baúles SH40 muy adelantados puede quedar justo para pasajeros altos"
+      ],
+      "analysis": "Para el día a día en scooter o moto naked con un baúl mediano como el SH40 o el SH47, el Shad D0RI47 es el complemento más agradecido por menos de 40 euros. Elimina la sensación de llevar un bloque de plástico duro en los riñones y aporta al acompañante la confianza psicológica de saber dónde termina el asiento al acelerar.",
+      "queryES": "Shad D0RI47 respaldo baul",
+      "queryUS": "Shad D0RI47 backrest"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-instalar-respaldo-baul",
+      "heading": "Por qué un respaldo de baúl mejora la seguridad y el confort del pasajero",
+      "level": 2,
+      "paragraphs": [
+        "Muchos motoristas consideran el respaldo del baúl un simple detalle estético, hasta que viajan de paquete durante dos horas. Cuando el acompañante no tiene un punto de apoyo blando, tiende a tensar los brazos y agarrarse con fuerza al piloto en cada salida de semáforo o adelantamiento, lo que acaba agotando a ambos.",
+        "Un respaldo acolchado permite que el pasajero relaje los hombros, apoye la zona lumbar con suavidad y mantenga una postura natural. Además, si llevas chaqueta con protección de espalda rígida (nivel 2), el acolchado evita el golpe seco y ruidoso de la espaldera contra el plástico o el aluminio del baúl en cada bache."
+      ],
+      "bullets": [
+        "Reduce la fatiga cervical y lumbar del acompañante en tiradas de más de 100 km.",
+        "Protege la pintura o el aluminio del baúl frente a roces continuos de cremalleras y hebillas.",
+        "Aporta mayor sensación de seguridad psicológica al acelerar."
+      ]
+    },
+    {
+      "id": "compatibilidad-exacta-referencias",
+      "heading": "Cómo acertar con la referencia exacta según tu modelo de baúl",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar un respaldo en Amazon es elegir un modelo universal genérico o confundir la referencia de la misma marca. Cada baúl Givi y Shad tiene una curvatura frontal distinta; si montas un respaldo equivocado, quedarán huecos abiertos en los bordes por donde entrará agua y suciedad.",
+        "Antes de pedirlo, mira la etiqueta interior o el frontal de tu baúl para confirmar el código exacto (por ejemplo, SH58X, SH47, V47, OBKN58 o B37) y busca el código de respaldo oficial asignado por el fabricante."
+      ],
+      "table": {
+        "caption": "Tabla rápida de equivalencias baúl-respaldo (Givi y Shad)",
+        "headers": [
+          "Marca",
+          "Modelo de baúl",
+          "Respaldo oficial correcto"
+        ],
+        "rows": [
+          [
+            "Shad",
+            "SH58X / SH59X / SH50 / SH48",
+            "Shad D0RI80 (doble) o D0RI75"
+          ],
+          [
+            "Shad",
+            "SH40 / SH44 / SH45 / SH47",
+            "Shad D0RI47"
+          ],
+          [
+            "Givi",
+            "Trekker Outback 58L (OBKN58)",
+            "Givi E172"
+          ],
+          [
+            "Givi",
+            "V47 Monokey",
+            "Givi E131S"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "espacio-asiento-espaldera",
+      "heading": "Ojo al espacio disponible: respaldo + chaqueta con espaldera",
+      "level": 2,
+      "paragraphs": [
+        "Un respaldo acolchado añade entre 2,5 y 4 centímetros de grosor hacia adelante. En motos maxi-trail o gran turismo con asientos amplios eso es una ventaja, pero en naked deportivas o scooters cortos puede dejar al pasajero demasiado pegado a la espalda del piloto.",
+        "Si tu acompañante lleva una chaqueta con espaldera gruesa integrada y ya notas que el baúl queda justo, comprueba primero si la parrilla de tu moto permite retrasar el baúl uno o dos centímetros en sus correderas antes de atornillar el respaldo."
+      ],
+      "callout": {
+        "label": "Prueba antes de taladrar",
+        "text": "Presenta el respaldo sobre el baúl sujeto con cinta de carrocero y pídele a tu acompañante que se suba con su chaqueta de moto puesta; así comprobarás en parado si la posición le resulta cómoda o le empuja hacia adelante."
+      }
+    },
+    {
+      "id": "montaje-sin-filtraciones",
+      "heading": "Montaje paso a paso: tornillos pasantes vs adhesivo 3M",
+      "level": 2,
+      "paragraphs": [
+        "Los respaldos oficiales de Shad y Givi para baúles de plástico utilizan tornillos pasantes con arandelas de goma, mientras que algunos modelos para aluminio o versiones económicas emplean cinta adhesiva de doble cara 3M VHB. La fijación atornillada es definitiva y no se despega nunca con el calor del verano ni con la pistola de lavado.",
+        "En muchos baúles Givi y Shad, si miras por la cara interior de la carcasa verás ya unas pequeñas cruces o círculos moldeados en el plástico que indican dónde perforar. Utiliza siempre la plantilla de papel incluida para confirmar la distancia entre centros antes de pasar la broca."
+      ],
+      "bullets": [
+        "Usa broca para metal/plástico de 6 mm a bajas revoluciones para un corte limpio.",
+        "Coloca las arandelas de goma por el exterior entre el respaldo y la carcasa del baúl.",
+        "Si montas un modelo con adhesivo 3M, limpia primero el aluminio con alcohol isopropílico y espera 24 horas antes de viajar."
+      ]
+    },
+    {
+      "id": "materiales-durabilidad-lluvia",
+      "heading": "Poliuretano moldeado vs espuma tapizada con costuras",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar opciones en Amazon verás respaldos genéricos tapizados en polipiel con costuras decorativas frente a los respaldos originales de poliuretano inyectado de célula cerrada. Aunque los tapizados pueden parecer más mullidos al tacto en seco, las costuras filtran agua cuando llueve.",
+        "Para una moto que duerme en la calle o viaja bajo lluvia, el poliuretano moldeado de Givi y Shad ofrece una ventaja clara: no absorbe humedad, resiste el sol sin agrietarse durante años y se limpia con agua y jabón neutro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué respaldo elegir para tu baúl Givi o SHAD",
+    "paragraphs": [
+      "La regla es directa: elige siempre el respaldo oficial diseñado para el código exacto de tu baúl. Si tienes un Shad SH58X o SH59X, el Shad D0RI80 te dará el mejor soporte lumbar y dorsal sin bloquear la expansión; si montas un SH40, SH44, SH45 o SH47, el Shad D0RI47 es la opción económica perfecta.",
+      "En el catálogo de Givi, apuesta por el Givi E172 si viajas con el baúl de aluminio Trekker Outback de 58 litros, y por el Givi E131S si llevas un V47 asfáltico. Comprueba siempre las medidas del asiento antes de taladrar para garantizar que tu acompañante gane comodidad sin perder espacio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El respaldo de baúl sirve como apoyo continuo para recostarse todo el viaje?",
+      "answer": "Está pensado como apoyo lumbar suave y barrera de confort ante aceleraciones y baches, pero no sustituye al respaldo de un sillón ni está homologado para soportar todo el peso del cuerpo inclinado hacia atrás en marcha."
+    },
+    {
+      "question": "¿Entra agua dentro del baúl por los agujeros de los tornillos del respaldo?",
+      "answer": "No si instalas las juntas de goma o arandelas estancas que vienen en el kit oficial y aprietas los tornillos de forma uniforme. La propia base del respaldo presiona contra la junta sellando el orificio."
+    },
+    {
+      "question": "¿Puedo pegar un respaldo atornillado con cinta de doble cara para no taladrar?",
+      "answer": "No es recomendable. Los respaldos diseñados para tornillos suelen tener huecos o salientes traseros que reducen la superficie de contacto plana; con el calor del verano y las vibraciones, la cinta acabará cediendo y podrías perder el respaldo en carretera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-moteras-aerodinamicas-impermeables",
+    "mejores-bolsas-interiores-maletas-baul-moto",
+    "ogio-no-drag-mach-5-mochila-moto-analisis",
+    "kriega-r20-r25-mochila-moto-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

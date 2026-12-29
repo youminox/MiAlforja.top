@@ -1,0 +1,235 @@
+{
+  "id": 275,
+  "slug": "amarrar-carga-encima-tapa-baul-limites-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baules-top-case-traseros",
+  "title": "Llevar Saco o Esterilla Encima de la Tapa del Baúl: Límites y Amarre",
+  "metaDescription": "Guía práctica sobre llevar equipaje encima del baul moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "llevar equipaje encima del baul moto",
+  "secondaryKeywords": [
+    "llevar equipaje encima del baul moto",
+    "givi s150",
+    "rok straps 12-42\"",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre llevar equipaje encima del baul moto",
+  "amazonBrandsModels": [
+    "Givi S150",
+    "ROK Straps 12-42\""
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "10L - 25L sobre tapa",
+    "material": "Nylon reforzado / Poliéster + látex",
+    "mountSystem": "Parrilla superior Givi S150 + ROK Straps",
+    "waterproofRating": "Depende de funda o bolsa estanca",
+    "maxLoadKg": "2 - 3 kg máximo sobre tapa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min",
+  "wordCount": 1333,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Llevar un saco de dormir, una esterilla o el traje de agua encima de la tapa del baúl es seguro siempre que no superes los 2 o 3 kilos de carga exterior y respetes el límite total del conjunto (normalmente 5 a 10 kg incluyendo lo que va dentro). Utiliza una parrilla superior específica como la Givi S150 y cinchas sin ganchos metálicos como las ROK Straps 12-42\" para evitar arrancar las bisagras o fisurar el plástico.",
+  "comparisonTable": {
+    "caption": "Límites de peso recomendados y qué objetos conviene atar encima del baúl",
+    "headers": [
+      "Tipo de baúl",
+      "Carga máx. total",
+      "Carga máx. sobre tapa",
+      "Objetos recomendados arriba"
+    ],
+    "rows": [
+      [
+        "Baúl plástico pequeño (30L-39L)",
+        "3 - 5 kg",
+        "1 - 1,5 kg",
+        "Chubasquero, esterilla espuma"
+      ],
+      [
+        "Baúl plástico touring (46L-58L)",
+        "5 - 10 kg",
+        "2 - 2,5 kg",
+        "Saco dormir ultraligero, tienda compacta"
+      ],
+      [
+        "Baúl aluminio (42L-58L)",
+        "10 kg",
+        "3 - 4 kg",
+        "Esterilla, rulo estanco 15L con ropa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi S150",
+      "badge": "Parrilla superior universal",
+      "bestFor": "Baúles termoplásticos que no traen argollas de amarre de serie en la tapa",
+      "category": "Parrilla portaequipajes sobre baúl",
+      "capacitySpec": "Superficie de apoyo de 41 x 27 cm",
+      "materialSpec": "Nylon reforzado con fibra de vidrio y base antideslizante",
+      "mountSpec": "Atornillada sobre la tapa mediante 4 casquillos sellados con juntas de goma",
+      "waterproofSpec": "Incluye juntas tóricas para mantener estanco el interior del baúl",
+      "priceRange": "55€ - 75€",
+      "keySpecs": [
+        "Seis puntos de paso amplios para cinchas planas de 25 mm",
+        "Superficie texturizada que evita que el saco resbale al frenar",
+        "Kit de tornillería con arandelas de estanqueidad incluidas",
+        "Compatible con la mayoría de baúles planos o ligeramente curvos de Givi, Kappa y Shad"
+      ],
+      "pros": [
+        "Evita pasar correas por debajo del baúl o apretar la tapa contra el cierre",
+        "Distribuye la tensión de las cinchas en cuatro puntos amplios de la tapa",
+        "Permite abrir el baúl sin desmontar la carga superior"
+      ],
+      "cons": [
+        "Exige taladrar cuatro agujeros en la tapa de tu baúl",
+        "Si se aprieta mal la junta, puede filtrar agua en lavados a presión"
+      ],
+      "analysis": "Atar un bulto rodeando todo el baúl con una correa es un error frecuente: termina bloqueando la apertura o doblando el labio de cierre. La parrilla Givi S150 resuelve el problema creando una baca dedicada sobre la tapa. Al quedar fijada con arandelas de goma, puedes abrir el baúl en cada parada sin soltar el saco ni la esterilla.",
+      "queryES": "Givi S150 parrilla baul",
+      "queryUS": "Givi S150 top case rack"
+    },
+    {
+      "name": "ROK Straps 12-42\"",
+      "badge": "Cinchas más seguras sin ganchos",
+      "bestFor": "Amarrar sacos, esterillas o bolsas blandas sobre parrillas superiores sin rayar el baúl",
+      "category": "Correas de sujeción moto",
+      "capacitySpec": "Longitud regulable de 30 a 106 cm (ancho 16 mm o 25 mm)",
+      "materialSpec": "Poliéster trenzado + tramo elástico de caucho natural",
+      "mountSpec": "Bucle de lazo (loop) en ambos extremos sin ganchos metálicos",
+      "waterproofSpec": "Resistente a UV, lluvia y barro",
+      "priceRange": "22€ - 29€ (pareja)",
+      "keySpecs": [
+        "Combinan parte rígida ajustable con tramo elástico que mantiene tensión constante",
+        "Hebilla central de liberación rápida para abrir en segundos con guantes",
+        "Cero ganchos de acero que puedan soltarse en un bache o rayar la tapa",
+        "Capacidad de tracción superior a los pulpos elásticos convencionales"
+      ],
+      "pros": [
+        "No pierden tensión aunque el saco de dormir se comprima con los kilómetros",
+        "Fácil regulación milimétrica para bultos finos o voluminosos",
+        "Imposible que un gancho salte hacia el casco o la pintura"
+      ],
+      "cons": [
+        "Precio superior al de un pulpo clásico de gasolinera",
+        "Hay que recoger el sobrante de cinta tras apretar la hebilla"
+      ],
+      "analysis": "Los pulpos elásticos con gancho metálico tienen dos defectos graves sobre un baúl: pierden fuerza en dos meses y rayan la tapa al vibrar. Las ROK Straps 12-42\" usan bucles cerrados que abrazan las ranuras de la parrilla Givi S150 o las asas metálicas de un baúl de aluminio, manteniendo el saco inmóvil incluso en pistas rizadas.",
+      "queryES": "ROK Straps 12-42 correas moto",
+      "queryUS": "ROK Straps motorcycle stretch straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-y-palanca-subchasis",
+      "heading": "El efecto palanca: por qué 3 kilos arriba pesan como 10 en el manillar",
+      "level": 2,
+      "paragraphs": [
+        "El baúl trasero ya es el punto más alto y retrasado de toda la moto, situado por detrás del eje de la rueda trasera. Cuando añades un bulto encima de la tapa, elevas todavía más el centro de gravedad y multiplicas el brazo de palanca sobre los cuatro tornillos de la parrilla y sobre el propio subchasis.",
+        "Por eso la regla de oro es colocar encima del baúl exclusivamente objetos voluminosos pero muy ligeros: el saco de dormir, la esterilla aislante, el traje de agua o una tienda de campaña ultraligera sin piquetas pesadas. Todo lo que pese (herramientas, latas, candados, agua o electrónica) debe ir abajo, lo más cerca posible del eje trasero y del asiento."
+      ],
+      "bullets": [
+        "Un saco y una esterilla suman entre 1,4 y 2,2 kg: ideales para la tapa del baúl.",
+        "Nunca ates garrafas de agua, cajas de herramientas ni bolsas con botas encima del top case.",
+        "El exceso de peso arriba provoca movimientos parásitos (shimmy) en la dirección a partir de 110 km/h."
+      ]
+    },
+    {
+      "id": "riesgo-bisagras-y-tapa-abierta",
+      "heading": "Cómo evitar romper las bisagras al abrir el baúl con carga arriba",
+      "level": 2,
+      "paragraphs": [
+        "Si montas una parrilla como la Givi S150 y llevas un saco de dos kilos encima, ten en cuenta que al soltar el pestillo la tapa intentará caer hacia atrás con el peso extra multiplicado. En baúles de plástico con topes de cinta o bisagras pequeñas, dejar caer la tapa de golpe puede partir el plástico alrededor de los tornillos.",
+        "Sujeta siempre la tapa con una mano mientras abres con la otra, o apoya ligeramente el bulto contra el respaldo si viajas sin pasajero. En baúles de aluminio con cables de acero limitadores, revisa que los remaches del cable no tengan holgura antes de salir de viaje."
+      ],
+      "callout": {
+        "label": "Regla de carga total",
+        "text": "El límite marcado en la pegatina interior del baúl (5 kg o 10 kg) incluye tanto el equipaje de dentro como lo que ates en la tapa. Si llevas 8 kg dentro y 3 kg arriba, estás sobrecargando la parrilla base."
+      }
+    },
+    {
+      "id": "tecnica-amarre-en-cruz",
+      "heading": "Técnica correcta de amarre en X para que el bulto no rote",
+      "level": 2,
+      "paragraphs": [
+        "Poner dos correas paralelas sobre un cilindro (como un saco de dormir o una esterilla enrollada) permite que el bulto se deslice lateralmente en cuanto frenas fuerte o tomas curvas enlazadas. Para bloquearlo por completo, monta las dos ROK Straps en diagonal formando una X sobre el centro del bulto.",
+        "Si llevas una esterilla de espuma enrollada o un saco dentro de una bolsa de compresión, pasa además una de las correas por el asa o cinta de compresión de la propia bolsa. De ese modo, aunque el tejido resbale por la lluvia, el bulto queda retenido mecánicamente."
+      ],
+      "table": {
+        "caption": "Guía rápida de amarre seguro sobre baúl trasero",
+        "headers": [
+          "Elemento",
+          "Forma correcta",
+          "Error a evitar"
+        ],
+        "rows": [
+          [
+            "Puntos de anclaje",
+            "Parrilla superior (Givi S150) o argollas de aluminio",
+            "Pasar correas por debajo del baúl o por las asas del pasajero"
+          ],
+          [
+            "Tipo de cincha",
+            "ROK Straps o cinchas de leva sin metal",
+            "Pulpos elásticos con gancho de hierro o redes flojas"
+          ],
+          [
+            "Disposición",
+            "Cruce en X pasando por el asa de la bolsa estanca",
+            "Correas paralelas en los extremos del rulo"
+          ],
+          [
+            "Protección lluvia",
+            "Bolsa estanca IPX6 (nunca funda suelta)",
+            "Llevar el saco de dormir con su funda de tela permeable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-lluvia-y-viento",
+      "heading": "Por qué no debes usar fundas de lluvia sueltas encima del baúl",
+      "level": 3,
+      "paragraphs": [
+        "A diferencia de una bolsa sobredepósito protegida tras la cúpula, cualquier carga atada sobre el baúl recibe de lleno las turbulencias del casco y los remolinos de la zaga. Una funda impermeable elástica acabará inflándose como un paracaídas, rompiéndose por las costuras o saliendo volando en autopista. Mete siempre el saco o la esterilla dentro de una bolsa estanca de PVC termosellado con cierre enrollable."
+      ]
+    },
+    {
+      "id": "impacto-en-pasajero-y-altura",
+      "heading": "Espacio del pasajero y visibilidad del piloto",
+      "level": 3,
+      "paragraphs": [
+        "Si viajas con acompañante, comprueba que el bulto atado encima del baúl no sobresalga hacia delante invadiendo la zona de apoyo lumbar o el casco del pasajero al acelerar. Ajusta la anchura del saco al ancho de la tapa del baúl para que no tape la visibilidad por los retrovisores ni cree resistencia aerodinámica innecesaria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal llevar un saco o tienda atado encima del baúl de la moto?",
+      "answer": "Sí, siempre que vaya firmemente sujeto sin riesgo de caída, no supere la anchura máxima legal (100 cm totales ni la anchura de la moto en las zonas altas si sobresale lateralmente) y no oculte la luz de freno, los intermitentes ni la matrícula."
+    },
+    {
+      "question": "¿Hace falta taladrar el baúl para poner la parrilla Givi S150?",
+      "answer": "Sí, la Givi S150 requiere realizar cuatro pequeños taladros en la tapa siguiendo la plantilla incluida. Incluye tornillos con juntas de goma que mantienen la estanqueidad del baúl sin filtraciones."
+    },
+    {
+      "question": "¿Puedo atar cosas encima del baúl usando solo una red elástica (pulpo de malla)?",
+      "answer": "No es recomendable para viajar. Las redes elásticas pierden tensión con el sol y permiten que un saco o esterilla se desplace lateralmente en frenadas bruscas o vientos laterales. Úsala solo para casco ligero en trayectos urbanos muy cortos, nunca en carretera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baules-moto-dos-cascos-integrales",
+    "mejores-baules-traseros-moto-calidad-precio",
+    "shad-sh58x-expandable-analisis-opiniones",
+    "givi-trekker-outback-evo-58-analisis-opiniones",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

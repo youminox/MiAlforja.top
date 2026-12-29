@@ -1,0 +1,234 @@
+{
+  "id": 215,
+  "slug": "organizacion-botiquin-moto-compacto-imprescindibles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-perneras-organizacion",
+  "title": "Botiquín Compacto para Viajar en Moto: Qué Llevar en Menos de 1 Litro",
+  "metaDescription": "Guía práctica sobre botiquin primeros auxilios moto viaje: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "botiquin primeros auxilios moto viaje",
+  "secondaryKeywords": [
+    "botiquin primeros auxilios moto viaje",
+    "rhinowalk crash bar 8l",
+    "givi ea139",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre botiquin primeros auxilios moto viaje",
+  "amazonBrandsModels": [
+    "Rhinowalk Crash Bar 8L",
+    "Givi EA139"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "0,8L - 1L botiquín + bolsa auxiliar",
+    "material": "Estuche estanco TPU / Cordura",
+    "mountSystem": "Defensas / Manillar / Bajo sillín",
+    "waterproofRating": "IPX6 (sellado ante lluvia)",
+    "maxLoadKg": "0,35 - 0,55 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un botiquín de moto realmente útil debe ocupar menos de 1 litro, viajar en una bolsa estanca de acceso rápido (nunca enterrado en el fondo de una maleta) y priorizar el control de hemorragias, curas de abrasión y manta térmica frente a fármacos de relleno. Incluye gasas estériles, vendaje compresivo, clorhexidina monodosis, esparadrapo de tela, guantes de nitrilo, tijeras de trauma y analgésicos básicos.",
+  "comparisonTable": {
+    "caption": "Dónde llevar el botiquín accesible en ruta: bolsas auxiliares recomendadas",
+    "headers": [
+      "Bolsa auxiliar",
+      "Capacidad",
+      "Ubicación en la moto",
+      "Ventaja para emergencias",
+      "Precio habitual"
+    ],
+    "rows": [
+      [
+        "Rhinowalk Crash Bar 8L",
+        "8 litros (o versión compacta)",
+        "Defensas laterales o colín",
+        "100% estanca IPX6 y acceso sin bajar maletas",
+        "35€ - 48€"
+      ],
+      [
+        "Givi EA139",
+        "Bolsa compacta manillar/defensa",
+        "Manillar o barra de protección",
+        "Apertura inmediata con cremallera y perfil discreto",
+        "32€ - 45€"
+      ],
+      [
+        "Estuche estanco bajo sillín",
+        "0,5 - 1 litro",
+        "Hueco bajo asiento o bolsa depósito",
+        "Cero volumen exterior, siempre en la moto",
+        "12€ - 22€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rhinowalk Crash Bar 8L",
+      "badge": "Estanqueidad total en defensas",
+      "bestFor": "Motos trail con defensas de motor que llevan botiquín, herramientas y chubasquero siempre a mano",
+      "category": "Bolsa impermeable para defensas",
+      "capacitySpec": "8 litros (permite llevar botiquín + kit antipinchazos + herramientas)",
+      "materialSpec": "Lona TPU/PVC termosellada con panel trasero antideslizante y hebillas de leva",
+      "mountSpec": "Cuatro correas envolventes compatibles con defensas tubulares y parrillas",
+      "waterproofSpec": "IPX6 mediante cierre roll-top y costuras soldadas",
+      "priceRange": "35€ - 48€",
+      "keySpecs": [
+        "Resiste barro, lluvia intensa y vadeos sin mojar las gasas estériles",
+        "Se monta en las defensas delanteras manteniendo el centro de gravedad bajo",
+        "Fácil de limpiar con manguera tras rutas off-road"
+      ],
+      "pros": [
+        "Acceso inmediato desde fuera de la moto en caso de accidente",
+        "Sobra espacio para llevar chaleco reflectante, agua y herramientas"
+      ],
+      "cons": [
+        "En caídas fuertes sobre piedra la bolsa de defensa recibe el primer impacto",
+        "Puede resultar voluminosa si solo quieres guardar un botiquín de 1 litro"
+      ],
+      "analysis": "Llevar el botiquín en una bolsa de defensas como la Rhinowalk Crash Bar 8L tiene una ventaja clave en rutas trail: si tú o un compañero sufrís una caída, cualquier persona del grupo puede abrir la bolsa en segundos sin buscar la llave de las maletas. Al ser estanca por cierre roll-top, las vendas y apósitos se mantienen secos incluso tras cruzar ríos.",
+      "queryES": "Rhinowalk Crash Bar 8L",
+      "queryUS": "Rhinowalk Crash Bar Bag 8L"
+    },
+    {
+      "name": "Givi EA139",
+      "badge": "Acceso ultrarrápido en manillar",
+      "bestFor": "Pilotos que prefieren tener el botiquín compacto y documentación a la vista en el manillar o defensa",
+      "category": "Bolsa auxiliar multiusos",
+      "capacitySpec": "Compacta (ideal para botiquín + pequeños esenciales)",
+      "materialSpec": "Poliéster 600D resistente con refuerzos reflectantes e interior acolchado",
+      "mountSpec": "Correas de velcro y hebillas para manillar, defensa o subchasis",
+      "waterproofSpec": "Incluye funda impermeable de alta visibilidad",
+      "priceRange": "32€ - 45€",
+      "keySpecs": [
+        "Apertura superior amplia con cremallera manipulable con guantes",
+        "Bolsillos internos de red para separar tijeras, gasas y medicación",
+        "Tamaño contenido que no tapa el cuadro de instrumentos"
+      ],
+      "pros": [
+        "Organización interna superior para localizar material médico sin vaciar toda la bolsa",
+        "Instalación universal en cuestión de dos minutos"
+      ],
+      "cons": [
+        "No es hermética sin colocar su funda de lluvia exterior",
+        "Capacidad limitada frente a bolsas de defensa de 8 litros"
+      ],
+      "analysis": "La Givi EA139 encaja como un guante para montar un botiquín de acceso inmediato en el manillar o en el travesaño de una moto trail o scrambler. Su formato compacto evita acumular objetos inútiles y sus separadores internos permiten ver de un vistazo las gasas y los guantes de nitrilo en una situación de estrés.",
+      "queryES": "Givi EA139 bolsa",
+      "queryUS": "Givi EA139 bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-accesibilidad-y-normativa",
+      "heading": "Dónde llevar el botiquín y qué exige la normativa en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente es guardar el botiquín en el fondo de la maleta lateral izquierda, debajo de la ropa y el neceser. Si sufres una caída y la maleta queda aplastada bajo la moto o cerrada con llave, ese botiquín es inútil cuando más se necesita. Debe viajar siempre en un punto accesible desde el exterior: bolsa sobredepósito, bolsa de defensas, pernera o un estuche visible en el colín.",
+        "En cuanto a normativa, en España no es obligatorio llevar botiquín en motocicleta, pero sí lo es en varios países europeos habituales en mototurismo, como Austria (norma ÖNORM V 5100), Alemania (DIN 13167 específica para moto) o República Checa. Llevar un kit homologado DIN 13167 sellado te evita multas en controles fronterizos y apenas ocupa 15 x 10 x 5 cm."
+      ],
+      "callout": {
+        "label": "Identificación rápida en caso de emergencia",
+        "text": "Coloca una cruz roja o etiqueta reflectante de 'FIRST AID' visible en el exterior de la bolsa donde guardes el botiquín para que otro motorista o un testigo pueda localizarlo al instante."
+      }
+    },
+    {
+      "id": "contenido-imprescindible-en-menos-de-1-litro",
+      "heading": "Lista exacta de material en menos de 1 litro (sin relleno inútil)",
+      "level": 2,
+      "paragraphs": [
+        "Los kits comerciales baratos suelen llenarse de decenas de tiritas diminutas y toallitas secas que no sirven ante una caída en moto. En menos de 1 litro de volumen real (aproximadamente 400 gramos de peso) puedes montar un equipo muy superior dividido en tres bloques: trauma y hemorragia, curas de abrasión y confort térmico.",
+        "Envasa el material textil al vacío o en bolsas zip transparentes para reducir el volumen a la mitad y protegerlo de la humedad aunque abras la bolsa bajo la lluvia."
+      ],
+      "bullets": [
+        "Control de trauma: 2 pares de guantes de nitrilo (talla L), 1 vendaje compresivo tipo israelí o venda elástica cohesiva, 1 tijera corta-ropa de punta roma.",
+        "Limpieza y quemaduras: 5 monodosis de suero fisiológico, 4 monodosis de clorhexidina al 2%, 3 sobres de gasas estériles grandes (10x10 cm) y 1 rollo de esparadrapo de tela.",
+        "Protección y medicación: 1 manta térmica de emergencia oro/plata, 1 parche ocular estéril, analgésicos habituales (ibuprofeno/paracetamol) y antihistamínico."
+      ]
+    },
+    {
+      "id": "tabla-distribucion-botiquin-moto",
+      "heading": "Desglose técnico de peso y volumen por componente",
+      "level": 2,
+      "paragraphs": [
+        "Planificar cada gramo te permite llevar el botiquín incluso en salidas cortas de domingo donde no montas maletas ni baúl. Esta distribución cabe sin problema en un estuche de 0,8 litros:"
+      ],
+      "table": {
+        "caption": "Distribución optimizada de un botiquín de moto de 0,85 litros",
+        "headers": [
+          "Bloque",
+          "Elementos clave",
+          "Volumen aprox.",
+          "Función principal"
+        ],
+        "rows": [
+          [
+            "Trauma y corte",
+            "Tijeras punta roma + venda compresiva + 2 pares nitrilo",
+            "350 ml",
+            "Cortar cordura y frenar sangrado activo"
+          ],
+          [
+            "Asepsia y curas",
+            "Suero monodosis + clorhexidina + gasas + esparadrapo",
+            "250 ml",
+            "Limpiar gravilla y cubrir abrasiones"
+          ],
+          [
+            "Supervivencia y fármacos",
+            "Manta térmica + pastillas básicas + tarjeta datos ICE",
+            "250 ml",
+            "Evitar hipotermia tras caída e identificar alergias"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tarjeta-medica-y-mantenimiento",
+      "heading": "Tarjeta de datos médicos (ICE) y caducidad anual",
+      "level": 3,
+      "paragraphs": [
+        "Incluye dentro del botiquín una tarjeta plastificada con tu nombre, grupo sanguíneo, alergias a medicamentos, patologías relevantes y dos teléfonos de contacto de emergencia (ICE). Si viajas solo y quedas inconsciente, el teléfono móvil puede estar bloqueado o roto.",
+        "Revisa el botiquín una vez al año antes de la temporada de viajes: el calor acumulado bajo el asiento o en el depósito degrada el adhesivo del esparadrapo y caduca las monodosis de suero y analgésicos."
+      ]
+    },
+    {
+      "id": "lo-que-no-debes-incluir-sin-formacion",
+      "heading": "Qué evitar si no tienes formación sanitaria",
+      "level": 3,
+      "paragraphs": [
+        "No llenes el botiquín con material invasivo, pomadas antibióticas que pueden dar alergia o torniquetes tácticos de imitación que se rompen al apretar. Un buen vendaje compresivo, presión directa con gasas estériles y la llamada al 112 resuelven la inmensa mayoría de incidentes en ruta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio llevar botiquín en moto en España?",
+      "answer": "No es obligatorio por ley en España para motocicletas, aunque sí es muy recomendable. En países como Austria o Alemania sí pueden multarte si circulas sin un kit homologado DIN 13167."
+    },
+    {
+      "question": "¿Dónde es mejor guardarlo si viajo en moto deportiva sin maletas?",
+      "answer": "En el hueco bajo el colín si cabe un estuche plano en bolsa zip, en una pernera de pierna accesible o en la parte superior de una bolsa sobredepósito compacta."
+    },
+    {
+      "question": "¿Por qué usar clorhexidina monodosis en lugar de alcohol o agua oxigenada?",
+      "answer": "Porque el alcohol y el agua oxigenada dañan el tejido sano en heridas abiertas por abrasión de asfalto, mientras que la clorhexidina acuosa al 2% desinfecta sin escocer tanto y las monodosis no se derraman por el calor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-moteras-aerodinamicas-impermeables",
+    "mejores-bolsas-interiores-maletas-baul-moto",
+    "ogio-no-drag-mach-5-mochila-moto-analisis",
+    "kriega-r20-r25-mochila-moto-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

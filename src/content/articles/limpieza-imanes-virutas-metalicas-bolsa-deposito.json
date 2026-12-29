@@ -1,0 +1,251 @@
+{
+  "id": 228,
+  "slug": "limpieza-imanes-virutas-metalicas-bolsa-deposito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Por Qué Debes Limpiar las Virutas de los Imanes Antes de Cada Salida",
+  "metaDescription": "Guía práctica sobre limpiar imanes bolsa sobredeposito virutas: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "limpiar imanes bolsa sobredeposito virutas",
+  "secondaryKeywords": [
+    "limpiar imanes bolsa sobredeposito virutas",
+    "givi ea106b",
+    "oxford m15r",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre limpiar imanes bolsa sobredeposito virutas",
+  "amazonBrandsModels": [
+    "Givi EA106B",
+    "Oxford M15R"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "6 a 15 litros (bolsas magnéticas estándar)",
+    "material": "Poliéster 600D / Ripstop con base antideslizante",
+    "mountSystem": "Imanes de neodimio encapsulados + correa de tija",
+    "waterproofRating": "Funda impermeable exterior incluida",
+    "maxLoadKg": "2 a 4 kg recomendados en depósito"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min",
+  "wordCount": 1411,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los imanes de neodimio de una bolsa sobredepósito atraen polvo férrico microscópico y virutas metálicas del asfalto o del suelo del garaje cada vez que la apoyas fuera de la moto. Si colocas la bolsa sucia sobre el depósito metálico, esas partículas actúan como lija abrasiva con la vibración del motor y dejan microarañazos profundos en la laca en pocos kilómetros. Basta pasar cinta de carrocero o un paño de microfibra húmedo por las aletas antes de cada ruta.",
+  "comparisonTable": {
+    "caption": "Métodos de limpieza de imanes magnéticos y protección de la pintura del depósito",
+    "headers": [
+      "Método de limpieza",
+      "Eficacia contra virutas",
+      "Riesgo para la base de goma",
+      "Tiempo requerido",
+      "Recomendación de uso"
+    ],
+    "rows": [
+      [
+        "Cinta de carrocero / cinta americana",
+        "Muy alta (arranca partículas incrustadas)",
+        "Nulo; no deja residuos ni humedece",
+        "15 segundos",
+        "Método diario antes de apoyar la bolsa"
+      ],
+      [
+        "Masilla limpiadora (tipo Blu-Tack)",
+        "Máxima en costuras y bordes",
+        "Nulo",
+        "30 segundos",
+        "Ideal tras viajes con polvo o pistas"
+      ],
+      [
+        "Paño de microfibra seco o húmedo",
+        "Media (puede arrastrar la viruta)",
+        "Bajo si se sacude con frecuencia",
+        "20 segundos",
+        "Solo como complemento tras retirar partículas"
+      ],
+      [
+        "Aire comprimido",
+        "Baja frente a neodimio potente",
+        "Nulo",
+        "30 segundos",
+        "Insuficiente; el imán retiene el hierro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA106B",
+      "badge": "Compacta y fácil de limpiar",
+      "bestFor": "Motos naked, clásicas y deportivas con depósito de acero que necesitan una bolsa diaria para móvil, cartera y llaves",
+      "category": "Bolsa sobredepósito magnética",
+      "capacitySpec": "6 litros",
+      "materialSpec": "Poliéster 600D PU con inserciones reflectantes y base antideslizante",
+      "mountSpec": "2 imanes extraíbles en bolsillos + 4 correas para depósitos no metálicos",
+      "waterproofSpec": "Funda impermeable flúor incluida",
+      "priceRange": "40€ - 55€",
+      "keySpecs": [
+        "Imanes extraíbles que facilitan la limpieza independiente y el lavado de la bolsa",
+        "Ventana transparente superior para smartphone de hasta 6,5 pulgadas",
+        "Correa de seguridad obligatoria para pasar alrededor de la pipa de dirección",
+        "Tamaño reducido que no interfiere con el giro completo del manillar"
+      ],
+      "pros": [
+        "Al poder sacar los imanes de sus bolsillos, limpias la base sin obstáculos",
+        "Muy ligera y adaptable a depósitos estrechos o con formas curvas"
+      ],
+      "cons": [
+        "Solo tiene 2 imanes principales; a alta velocidad conviene usar siempre las correas de apoyo",
+        "Los 6 litros se quedan justos si quieres llevar un traje de lluvia completo"
+      ],
+      "analysis": "La Givi EA106B destaca por permitir extraer sus dos imanes de los bolsillos laterales. Eso evita que las virutas queden atrapadas permanentemente junto a las costuras y facilita pasar cinta adhesiva o lavar la tela sin oxidar los discos magnéticos.",
+      "queryES": "Givi EA106B bolsa deposito imanes",
+      "queryUS": "Givi EA106B magnetic tank bag"
+    },
+    {
+      "name": "Oxford M15R",
+      "badge": "Mayor capacidad con base engomada",
+      "bestFor": "Rutas de fin de semana en motos sport-touring o retro con depósito metálico amplio",
+      "category": "Bolsa sobredepósito magnética",
+      "capacitySpec": "15 litros",
+      "materialSpec": "Nailon Ripstop 420D ligero con cremalleras resistentes al agua",
+      "mountSpec": "Base magnética de alta sujeción con aletas flexibles + correa de seguridad",
+      "waterproofSpec": "Funda interior estanca extraíble",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "15 litros reales capaces de alojar cámara compacta, documentación, agua y capas térmicas",
+        "Base de goma suave diseñada para minimizar el deslizamiento sobre la laca",
+        "Bolsillo superior portamapas y salida sellada para cable de carga USB",
+        "Asa acolchada y correa para llevarla como bandolera al bajar de la moto"
+      ],
+      "pros": [
+        "Fijación muy firme gracias a múltiples puntos magnéticos repartidos en las aletas",
+        "Interior estanco desmontable que protege el contenido sin fundas externas incómodas"
+      ],
+      "cons": [
+        "Al ser más ancha, exige revisar toda la superficie de las aletas antes de cada apoyo",
+        "No compatible con depósitos de plástico o aluminio salvo usando correas"
+      ],
+      "analysis": "La Oxford M15R ofrece una superficie de contacto amplia y muy estable en autopista, pero precisamente por su tamaño y potencia magnética requiere disciplina de limpieza: una sola viruta bajo su base engomada puede marcar el depósito en una jornada de vibraciones.",
+      "queryES": "Oxford M15R bolsa sobredeposito",
+      "queryUS": "Oxford M15R tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-virutas-metalicas",
+      "heading": "De dónde salen las virutas metálicas que arruinan la pintura",
+      "level": 2,
+      "paragraphs": [
+        "Muchos motoristas creen que basta con no dejar la bolsa sobre un banco de taller para evitar las virutas. En la práctica, el enemigo está en cualquier lugar cotidiano donde apoyas el equipaje durante una parada.",
+        "Los imanes de neodimio encapsulados en las aletas generan un campo magnético capaz de atraer partículas de hierro a varios centímetros de distancia: polvo de pastillas de freno acumulado en el suelo del garaje, esquirlas de grava ferrosa en miradores de montaña, mesas metálicas de áreas de servicio e incluso hebillas o llaves sueltas dentro de una mochila."
+      ],
+      "bullets": [
+        "Polvo de frenos: el ferodo y el desgaste de los discos dejan limaduras microscópicas en el suelo del parking.",
+        "Gasolineras: al dejar la bolsa en el suelo o sobre el surtidor mientras repostas, las aletas recogen arenilla con alto contenido férrico.",
+        "Efecto lija constante: las vibraciones del motor entre 4.000 y 7.000 rpm hacen microdesplazar la base un milímetro por segundo sobre esa partícula."
+      ],
+      "callout": {
+        "label": "Regla de oro en ruta",
+        "text": "Nunca apoyes la base magnética de la bolsa sobredeposito boca abajo en el suelo, en bancos de hormigón o sobre tapas metálicas de alcantarilla. Colócala siempre boca arriba o sobre el asiento de la moto."
+      }
+    },
+    {
+      "id": "tecnica-limpieza-paso-a-paso",
+      "heading": "Cómo limpiar los imanes correctamente sin rayar la base",
+      "level": 2,
+      "paragraphs": [
+        "Limpiar unos imanes potentes con un trapo seco sin precaución puede empeorar el problema: si arrastras una esquirla metálica por la goma protectora, puedes incrustarla en el tejido o rayar el recubrimiento blando. El método más seguro es levantar las partículas en vertical.",
+        "Lleva siempre en un bolsillo lateral de la bolsa un pequeño rollo de cinta de carrocero o un trozo de masilla adhesiva reutilizable."
+      ],
+      "bullets": [
+        "Paso 1: Inspecciona al tacto con la yema de los dedos toda la superficie inferior de las aletas y la zona central.",
+        "Paso 2: Presiona una tira de cinta de carrocero (o cinta americana de baja adherencia) sobre cada imán y retírala en vertical; verás los puntos negros metálicos pegados al adhesivo.",
+        "Paso 3: Pasa un paño de microfibra ligeramente humedecido tanto por la base de la bolsa como por la parte superior del depósito antes de apoyar el equipaje.",
+        "Paso 4: No dejes caer la bolsa de golpe sobre el depósito; apóyala primero por un borde y bájala suavemente sin arrastrarla."
+      ]
+    },
+    {
+      "id": "proteccion-deposito-vinilo",
+      "heading": "Capas de protección adicionales para depósitos delicados",
+      "level": 2,
+      "paragraphs": [
+        "Las pinturas modernas al agua y los acabados mate son especialmente vulnerables a las bolsas magnéticas. En un acabado mate, cualquier microarañazo crea un brillo imposible de pulir sin arruinar el efecto satinado de fábrica.",
+        "Si usas la bolsa a diario, combinar la limpieza de imanes con una barrera física sobre el depósito elimina el riesgo al 100%."
+      ],
+      "table": {
+        "caption": "Opciones de protección superficial para depósitos con bolsa de imanes",
+        "headers": [
+          "Protector",
+          "Coste aproximado",
+          "Impacto visual",
+          "Eficacia anti-rayas"
+        ],
+        "rows": [
+          [
+            "Lámina transparente PPF (poliuretano)",
+            "20€ - 45€",
+            "Invisible bien aplicada",
+            "Muy alta; absorbe partículas y roce"
+          ],
+          [
+            "Alfombrilla antideslizante microperforada",
+            "6€ - 12€",
+            "Se retira al quitar la bolsa",
+            "Alta si también se sacude tras cada parada"
+          ],
+          [
+            "Cera o sellante cerámico en el depósito",
+            "15€ - 30€",
+            "Invisible",
+            "Media; facilita la limpieza pero no frena virutas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-anillo-tanklock",
+      "heading": "Cuándo conviene pasar a un sistema de anillo en el tapón",
+      "level": 2,
+      "paragraphs": [
+        "Las bolsas de imanes siguen siendo prácticas, baratas y universales para motos con depósito de acero, pero tienen un límite claro cuando haces pistas de tierra o viajes de varios días con lluvia y barro. El agua sucia que salpica la rueda delantera acaba colándose por capilaridad entre la base y la pintura.",
+        "Si haces mototurismo frecuente o tienes un depósito con cubierta plástica, los sistemas de fijación al tapón de gasolina (como Givi Tanklock o SW-Motech PRO) mantienen la bolsa suspendida a unos milímetros de la pintura, evitando cualquier contacto y desgaste."
+      ]
+    },
+    {
+      "id": "mantenimiento-post-lluvia",
+      "heading": "Mantenimiento de imanes tras rodar bajo la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llueve en ruta, la humedad queda atrapada entre el imán y el depósito aunque la bolsa lleve funda exterior. Si guardas la bolsa mojada en el armario al llegar a casa, los discos metálicos internos pueden desarrollar óxido superficial que termina manchando la tela.",
+        "Al terminar un viaje bajo agua, separa la bolsa del depósito cuanto antes, seca la base con un paño limpio y déjala airear boca arriba durante unas horas. En modelos con imanes extraíbles, sácalos para comprobar que las costuras internas están completamente secas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los imanes de la bolsa sobredepósito pueden dañar el móvil o las tarjetas de crédito?",
+      "answer": "Los smartphones modernos con memoria flash no se borran por los imanes de la bolsa, aunque la brújula interna puede descalibrarse temporalmente si el teléfono apoya justo encima de un imán de neodimio. En cambio, las tarjetas con banda magnética antigua o los tickets de peaje sí pueden desmagnetizarse si van pegados al fondo de la bolsa."
+    },
+    {
+      "question": "¿Puedo poner un trapo entre la bolsa de imanes y el depósito para no rayarlo?",
+      "answer": "No es recomendable usar un trapo grueso o suelto porque reduce la fuerza de atracción magnética y permite que la bolsa resbale con el viento a alta velocidad. Es mucho más seguro usar una lámina adhesiva transparente PPF o una alfombrilla fina antideslizante específica."
+    },
+    {
+      "question": "¿Qué hago si ya tengo pequeños arañazos en el depósito por culpa de la bolsa?",
+      "answer": "Si la laca es brillante y el arañazo es superficial (no engancha la uña), puedes recuperarlo con un pulimento de corte fino aplicado a mano con microfibra. Si el depósito tiene pintura mate, nunca lo pulas porque sacarás brillo en esa zona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

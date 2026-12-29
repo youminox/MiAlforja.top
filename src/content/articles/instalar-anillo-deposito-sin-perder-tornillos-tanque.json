@@ -1,0 +1,242 @@
+{
+  "id": 148,
+  "slug": "instalar-anillo-deposito-sin-perder-tornillos-tanque",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Guía Paso a Paso para Instalar el Aro del Depósito sin Que Caigan Tornillos",
+  "metaDescription": "Guía práctica sobre instalar aro tanklock tornillos deposito: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "instalar aro tanklock tornillos deposito",
+  "secondaryKeywords": [
+    "instalar aro tanklock tornillos deposito",
+    "givi st611 tanklock",
+    "sw-motech pro daypack",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre instalar aro tanklock tornillos deposito",
+  "amazonBrandsModels": [
+    "Givi ST611 Tanklock",
+    "SW-Motech PRO Daypack"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "5 a 9 litros (uso diario y ruta)",
+    "material": "Poliéster termoformado EVA / Nailon balístico 1680D",
+    "mountSystem": "Anillo rápido Tanklock / PRO magnético",
+    "waterproofRating": "Funda impermeable incluida",
+    "maxLoadKg": "2 a 5 kg sobre el depósito"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min",
+  "wordCount": 1072,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un aro Tanklock o PRO en la boca del depósito sin que caiga ningún tornillo dentro del tanque de gasolina, mantén siempre la tapa del tapón cerrada durante todo el montaje o tapona el orificio con un trapo limpio de microfibra que sobresalga. Retira y sustituye únicamente los tornillos estructurales que indica el manual, usa punta Allen exacta y aplica fijador de roscas medio solo si el fabricante lo especifica.",
+  "comparisonTable": {
+    "caption": "Sistemas de anclaje rápido al depósito más populares y requisitos de montaje",
+    "headers": [
+      "Sistema / Bolsa compatible",
+      "Tipo de fijación",
+      "Tornillos sustituidos",
+      "Par de apriete orientativo",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Givi Tanklock (ej. ST611)",
+        "Mecánico con pestaña de clic",
+        "3 a 5 tornillos del cerco (según moto)",
+        "3 - 5 Nm (suave, sin forzar)",
+        "95€ - 125€ (bolsa) + 18€ aro"
+      ],
+      [
+        "SW-Motech PRO (ej. Daypack)",
+        "Guía magnética + bloqueo mecánico",
+        "3 a 6 tornillos con casquillos espaciadores",
+        "3 - 5 Nm según manual del aro",
+        "140€ - 175€ (bolsa) + 35€ aro"
+      ],
+      [
+        "Shad Click System",
+        "Anclaje clic con botón pulsador",
+        "3 a 4 tornillos del tapón",
+        "3 - 4 Nm",
+        "85€ - 120€ (bolsa) + 20€ aro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi ST611 Tanklock",
+      "badge": "Estándar práctico y asequible",
+      "bestFor": "Motoristas que buscan una bolsa semirrígida compacta para móvil, llaves, cartera y documentación sin rozar la pintura",
+      "category": "Bolsa sobredepósito Tanklock",
+      "capacitySpec": "6 litros",
+      "materialSpec": "EVA termoformado revestido en poliéster 600D resistente a rayos UV",
+      "mountSpec": "Sistema Givi Tanklock con aro metálico específico BF",
+      "waterproofSpec": "Cremalleras selladas + funda impermeable incluida",
+      "priceRange": "95€ - 125€",
+      "keySpecs": [
+        "Ventana transparente superior para smartphone con paso de cable de carga",
+        "Estructura semirrígida que mantiene la forma aunque vaya vacía",
+        "Enganche y desenganche en un segundo con palanca lateral roja",
+        "Separación de varios milímetros respecto al barniz del depósito"
+      ],
+      "pros": [
+        "Aros específicos BF muy económicos y fáciles de encontrar para cientos de motos",
+        "Tamaño contenido que no molesta al girar el manillar en motos naked o sport-touring"
+      ],
+      "cons": [
+        "El aro específico de la moto se compra aparte",
+        "Hay que acertar con la alineación del aro al encajar la bolsa"
+      ],
+      "analysis": "La Givi ST611 es una de las bolsas más montadas en motos de todo tipo porque sus 6 litros bastan para el día a día y su aro Tanklock deja la bolsa flotando sin arañar el tanque. Su montaje requiere apenas diez minutos si sigues el orden correcto de los tornillos.",
+      "queryES": "Givi ST611 Tanklock bolsa deposito",
+      "queryUS": "Givi ST611 Tanklock tank bag"
+    },
+    {
+      "name": "SW-Motech PRO Daypack",
+      "badge": "Acople magnético sin esfuerzo",
+      "bestFor": "Viajeros frecuentes que quitan y ponen la bolsa en cada gasolinera y valoran la máxima calidad de materiales",
+      "category": "Bolsa sobredepósito de anclaje rápido",
+      "capacitySpec": "5 a 8 litros (expandible)",
+      "materialSpec": "Nailon balístico 1680D con tapa de EVA prensado",
+      "mountSpec": "Anillo PRO con guía magnética Fidlock",
+      "waterproofSpec": "Funda de lluvia con ventana transparente incluida",
+      "priceRange": "140€ - 175€",
+      "keySpecs": [
+        "Los imanes del anillo PRO guían la bolsa automáticamente al punto de bloqueo",
+        "Carril inferior regulable para adelantar o atrasar la bolsa según tu depósito",
+        "Expansión por cremallera de 5 a 8 litros para meter guantes extra o cámara",
+        "Anclaje robusto compatible con cierres de cable antirrobo opcionales"
+      ],
+      "pros": [
+        "El acoplamiento magnético hace que encajar la bolsa con guantes sea instantáneo",
+        "Permite ajustar la posición longitudinal para no tocar el manillar ni el claxon"
+      ],
+      "cons": [
+        "Precio superior tanto de la bolsa como del anillo PRO específico",
+        "Incluye más casquillos y piezas pequeñas que conviene vigilar al montar"
+      ],
+      "analysis": "La SW-Motech PRO Daypack destaca por su carril deslizante y por la comodidad del guiado magnético. A la hora de instalar el aro PRO, su manual detalla con exactitud qué tornillos del cerco son reales y cuáles son meros embellecedores.",
+      "queryES": "SW-Motech PRO Daypack bolsa deposito",
+      "queryUS": "SW-Motech PRO Daypack tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-antes-de-empezar",
+      "heading": "La regla de oro para que no caiga ningún tornillo dentro del depósito",
+      "level": 2,
+      "paragraphs": [
+        "El miedo número uno al instalar un aro Tanklock o SW-Motech PRO es que una arandela o un tornillo resbale por la boca de llenado y acabe en el fondo del tanque de gasolina, obligándote a desmontar el depósito y vaciarlo. La solución es tan sencilla como categórica: nunca abras la tapa del tapón mientras manipulas los tornillos.",
+        "En el 95% de las motos, los tornillos del cerco exterior se quitan y se ponen con la trampilla del tapón completamente cerrada con llave. Solo en algunos modelos concretos donde un tornillo oculto queda bajo la bisagra es necesario levantar el tapón; en ese caso único, cubre toda la boca de llenado con un paño limpio de microfibra que sobresalga por fuera antes de tocar ninguna llave Allen."
+      ],
+      "bullets": [
+        "Trabaja con la moto sobre el caballete central o bien apoyada en superficie plana.",
+        "Coloca un trapo alrededor del cerco del depósito para proteger la pintura si se escapa la llave.",
+        "Usa puntas Allen o Torx en buen estado, nunca llaves desgastadas que redondeen las cabezas blandas."
+      ]
+    },
+    {
+      "id": "tornillos-reales-vs-falsos",
+      "heading": "Cómo distinguir los tornillos reales de los embellecedores falsos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas marcas (especialmente Honda, Yamaha y Kawasaki en ciertos modelos) montan cercos de depósito con cinco, seis o siete cabezas Allen visibles, pero dos o tres de ellas son simplemente tapones decorativos de aluminio o plástico que no sujetan nada. Si intentas forzarlos o sustituirlos por los tornillos largos del kit, puedes dañar el cerco.",
+        "Antes de aflojar nada, lee el esquema del fabricante del aro (Givi BF o SW-Motech PRO) que indica exactamente las posiciones horarias de los tornillos que sí roscan en el anillo metálico del tanque."
+      ],
+      "table": {
+        "caption": "Lista de comprobación antes y durante el montaje del aro",
+        "headers": [
+          "Fase del montaje",
+          "Acción clave",
+          "Error habitual que debes evitar"
+        ],
+        "rows": [
+          [
+            "Preparación",
+            "Tapón cerrado + paño sobre depósito",
+            "Abrir el tapón por inercia antes de aflojar"
+          ],
+          [
+            "Desmontaje",
+            "Aflojar 1 a 1 en cruz",
+            "Sacar todos a la vez y perder la alineación de la junta"
+          ],
+          [
+            "Fijación",
+            "Colocar casquillos y apretar a 3-5 Nm",
+            "Apretar a lo bruto y pasar de rosca el aluminio del tanque"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-instalacion",
+      "heading": "Instalación paso a paso en menos de diez minutos",
+      "level": 3,
+      "paragraphs": [
+        "Presenta primero el aro adaptador sobre el cerco del depósito sin sacar ningún tornillo para comprobar su orientación y ver hacia dónde apunta la parte delantera. A continuación, retira los tornillos originales indicados en el plano de uno en uno, o aflójalos en secuencia alterna para que la junta de goma inferior no se mueva ni pierda estanqueidad.",
+        "Coloca los casquillos separadores suministrados (si tu modelo de moto los lleva) y enrosca los tornillos nuevos a mano las tres primeras vueltas para asegurarte de que entran rectos. Una vez todos presentados, apriétalos progresivamente en cruz hasta notar un tope firme pero suave."
+      ],
+      "callout": {
+        "label": "Precaución con el par de apriete",
+        "text": "Las roscas del anillo del depósito suelen ser de métrica pequeña (M4 o M5) sobre aluminio o chapa fina. Un apriete excesivo de más de 5-6 Nm puede partir el tornillo dentro o pasar la rosca. Si usas fijador de roscas, emplea uno de resistencia media en cantidad mínima."
+      }
+    },
+    {
+      "id": "ajuste-posicion-bolsa",
+      "heading": "Ajuste de la base en la bolsa para no tocar el manillar ni el claxon",
+      "level": 2,
+      "paragraphs": [
+        "Con el aro ya fijado en el depósito, toca atornillar la pieza receptora en la base de tu bolsa sobredepósito (en sistemas como Givi Tanklock o SW-Motech PRO suele venir perforada con varios puntos de anclaje). No aprietes del todo esos tornillos inferiores hasta probar la bolsa sobre la moto.",
+        "Encaja la bolsa y gira el manillar completamente hacia izquierda y derecha. Comprueba que las piñas de luces, el botón del claxon, el depósito del líquido de frenos y el botón de arranque no golpean ni presionan la bolsa en los topes de dirección."
+      ],
+      "bullets": [
+        "Deja al menos 1 o 2 centímetros libres entre la bolsa y la tija o el manillar en giro máximo.",
+        "Comprueba también que puedes abrir la tapa del tapón sin que la base del aro roce con la bisagra."
+      ]
+    },
+    {
+      "id": "que-hacer-si-cae-un-tornillo",
+      "heading": "Qué hacer si pese a todo cae un tornillo dentro del tanque",
+      "level": 2,
+      "paragraphs": [
+        "Si por un descuido abriste el tapón y un tornillo cayó al interior, no arranques la moto ni intentes pescarlo dando golpes al depósito. En la mayoría de motos modernas, un imán telescópico flexible de taller (con punta protegida y luz LED) permite recuperarlo por la boca de llenado si es de acero.",
+        "Si el tornillo es de aluminio o acero inoxidable no magnético, o si se ha colado por detrás de los tabiques internos hacia la bomba de gasolina, la única solución segura es desmontar el depósito, vaciar la gasolina en una garrafa limpia y sacarlo boca abajo."
+      ],
+      "bullets": [
+        "Nunca metas herramientas que puedan producir chispas cerca de vapores de gasolina.",
+        "Verifica con un imán antes de montar si los tornillos nuevos de tu kit son férricos o inoxidables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El aro Tanklock o PRO impide abrir el tapón de la gasolina?",
+      "answer": "No. Todos los aros específicos están diseñados dejando libre la bisagra y la cerradura del tapón de combustible para que puedas repostar con normalidad una vez desenganchas la bolsa con un clic."
+    },
+    {
+      "question": "¿Necesito llave dinamométrica para montar el aro del depósito?",
+      "answer": "No es obligatorio si tienes tacto mecánico, pero ayuda mucho a no pasarte. Como referencia, los tornillos M5 del cerco del depósito llevan un par muy bajo, entre 3 y 5 Nm: aprieta con una llave Allen corta sujetándola por el brazo corto."
+    },
+    {
+      "question": "¿Puedo usar el mismo aro si cambio de moto?",
+      "answer": "La bolsa sobredepósito sí te sirve de una moto a otra, pero el anillo metálico inferior (por ejemplo el código BF de Givi o el anillo PRO de SW-Motech) es específico para la forma y el número de tornillos del tapón de cada fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

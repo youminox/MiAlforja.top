@@ -1,0 +1,230 @@
+{
+  "id": 262,
+  "slug": "es-legal-llevar-bidon-gasolina-auxiliar-maleta-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "¿Es Legal Llevar Bidón de Gasolina Homologado en las Maletas de Moto?",
+  "metaDescription": "Guía práctica sobre es legal llevar bidon gasolina en moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "es legal llevar bidon gasolina en moto",
+  "secondaryKeywords": [
+    "es legal llevar bidon gasolina en moto",
+    "givi e162 + tan01",
+    "sw-motech trax bottle kit",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre es legal llevar bidon gasolina en moto",
+  "amazonBrandsModels": [
+    "Givi E162 + TAN01",
+    "SW-Motech TRAX Bottle Kit"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "1L a 2,5L (bidones auxiliares homologados)",
+    "material": "HDPE homologado UN / Acero inoxidable en soporte",
+    "mountSystem": "Soporte atornillado exterior a maleta de aluminio",
+    "waterproofRating": "Tapón hermético antivapor con junta",
+    "maxLoadKg": "2 a 3 kg por soporte exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "5 min",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, en España, Europa y gran parte de Latinoamérica es legal transportar pequeñas reservas de gasolina en moto para uso propio, siempre que el bidón esté homologado según normativa ADR / UN (marcado grabado en el envase), vaya cerrado herméticamente y bien sujeto. Nunca uses botellas o garrafas sin homologar, respetando siempre la anchura máxima legal de 100 cm y vaciándolo antes de embarcar en ferris.",
+  "comparisonTable": {
+    "caption": "Soportes y bidones homologados más habituales para montar en maletas de moto",
+    "headers": [
+      "Kit de referencia",
+      "Capacidad",
+      "Homologación",
+      "Ubicación recomendada",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Givi E162 + TAN01",
+        "2,5 litros",
+        "Bidón plástico HDPE homologado UN",
+        "Cara trasera de maleta Trekker Outback",
+        "65€ - 85€ (kit completo)"
+      ],
+      [
+        "SW-Motech TRAX Bottle Kit",
+        "2 x 0,6L (uso agua/aceite o combustible)",
+        "Botellas aluminio con tapón estanco",
+        "Lateral o trasera de maletas TRAX ADV",
+        "60€ - 75€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi E162 + TAN01",
+      "badge": "Kit específico homologado",
+      "bestFor": "Grandes viajes adventure y rutas remotas con gasolineras separadas por más de 250 km",
+      "category": "Soporte y bidón auxiliar",
+      "capacitySpec": "2,5 litros de combustible",
+      "materialSpec": "Soporte de acero inoxidable E162 + bidón de polietileno HDPE homologado",
+      "mountSpec": "Atornillado directo a la pared de maletas Givi Trekker Outback",
+      "waterproofSpec": "Tapón de rosca con junta resistente a hidrocarburos",
+      "priceRange": "65€ - 85€",
+      "keySpecs": [
+        "Bidón TAN01 con certificación oficial para transporte de carburante",
+        "Correa metálica o textil de retención que inmoviliza el bidón en baches",
+        "No ocupa espacio interior dentro de la maleta junto a la ropa",
+        "Evita que los vapores de gasolina impregnen el equipaje textil"
+      ],
+      "pros": [
+        "Cumple con la exigencia de recipiente homologado ante cualquier control",
+        "Aislado fuera de la maleta para evitar olores y fugas sobre la ropa"
+      ],
+      "cons": [
+        "Requiere taladrar la pared de la maleta de aluminio (sellando con silicona/juntas)",
+        "Aumenta ligeramente el peso en la parte trasera lateral"
+      ],
+      "analysis": "El conjunto Givi E162 + TAN01 es el estándar legal y seguro para llevar 2,5 litros de gasolina extra en una moto trail. Al llevar el bidón por fuera en una jaula de acero inoxidable atornillada a la cara trasera de la maleta, eliminas el riesgo de que una fuga arruine tu ropa o el saco de dormir y facilitas la inspección en cualquier gasolinera o frontera.",
+      "queryES": "Givi E162 TAN01 bidon gasolina",
+      "queryUS": "Givi E162 TAN01 fuel can"
+    },
+    {
+      "name": "SW-Motech TRAX Bottle Kit",
+      "badge": "Modular para líquidos y reservas",
+      "bestFor": "Viajeros con maletas TRAX ADV que buscan portabotellas dobles desmontables de aluminio",
+      "category": "Soporte de botellas para maleta",
+      "capacitySpec": "2 botellas de 0,6 litros (1,2L totales)",
+      "materialSpec": "Placa base fijada a la maleta + botellas de acero inoxidable",
+      "mountSpec": "Placa de acoplamiento rápido atornillada a la maleta",
+      "waterproofSpec": "Tapones roscados herméticos con junta tórica",
+      "priceRange": "60€ - 75€",
+      "keySpecs": [
+        "Sistema de suelta rápida que permite retirar las botellas en segundos",
+        "Incluye cinchas de sujeción firmes para uso en pistas bacheadas",
+        "Compatible con botellas estándar de combustible tipo MSR o Primus de 1L",
+        "Construcción robusta resistente a golpes y vibraciones"
+      ],
+      "pros": [
+        "Versátil: sirve para agua, aceite de motor o pequeños botes de gasolina homologados",
+        "Mantiene el perfil limpio cuando retiras las botellas en ciudad"
+      ],
+      "cons": [
+        "Las botellas incluidas de 0,6L están pensadas para líquidos generales; para gasolina conviene revisar homologación local o usar botella de combustible certificada",
+        "Exige perforar la maleta para instalar la placa base"
+      ],
+      "analysis": "El SW-Motech TRAX Bottle Kit aporta una base mecánica excelente para transportar líquidos fuera de las maletas. Si tu objetivo principal es llevar combustible auxiliar en países estrictos con la normativa ADR, puedes aprovechar su soporte exterior para alojar una botella de combustible certificada UN y desmontarla rápidamente al aparcar en ciudad.",
+      "queryES": "SW-Motech TRAX Bottle Kit",
+      "queryUS": "SW-Motech TRAX Bottle Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-espana-europa-adr",
+      "heading": "Qué dice exactamente la normativa en España y Europa (ADR)",
+      "level": 2,
+      "paragraphs": [
+        "El transporte de mercancías peligrosas por carretera se rige en Europa por el acuerdo ADR. Sin embargo, el propio ADR contempla exenciones claras para particulares cuando el combustible se transporta para uso propio en vehículos o maquinaria de ocio, siempre que vaya en envases homologados y debidamente asegurados. En España, el Reglamento General de Circulación y la normativa de gasolineras exigen además que el surtido en estación de servicio se realice exclusivamente en recipientes homologados.",
+        "Para que un bidón de gasolina sea legal en tu moto, debe llevar grabado en relieve el código de homologación UN (por ejemplo, 3H1/Y... para plástico HDPE o 1A1 para metal). Un bidón rojo genérico sin marcado UN o una garrafa de agua reutilizada conllevan sanción económica y la negativa del empleado de la gasolinera a dejarte repostar."
+      ],
+      "bullets": [
+        "Lleva siempre el bidón con el marcado UN / CE visible para evitar problemas en controles.",
+        "En España se permite transportar pequeñas reservas (habitualmente hasta 5-10 litros en turismos; en moto lo práctico y seguro son 1 a 2,5 litros).",
+        "Nunca tapes la matrícula ni los intermitentes traseros al atornillar el soporte a la maleta."
+      ]
+    },
+    {
+      "id": "dentro-de-maleta-vs-fuera-en-soporte",
+      "heading": "Por qué nunca debes meter el bidón dentro de la maleta con tu ropa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque desde el punto de vista estrictamente legal podrías guardar un bidón homologado cerrado en el interior de una maleta rígida o un baúl, en la práctica es una pésima idea. Con los cambios de altitud en puertos de montaña y el calor del sol sobre una maleta de aluminio oscura, la gasolina se expande y genera presión de vapor. Cualquier microfuga en el tapón impregnará toda tu ropa y equipo electrónico en cuestión de minutos.",
+        "Además, en caso de caída lateral o golpe trasero, llevar combustible en un compartimento cerrado junto a baterías de litio (powerbanks, intercomunicadores o cámaras) multiplica el riesgo de incendio. Montarlo en un soporte exterior trasero en la maleta mantiene el combustible ventilado y aislado."
+      ],
+      "callout": {
+        "label": "Precaución térmica al llenar el bidón",
+        "text": "Nunca llenes un bidón auxiliar de gasolina hasta el borde superior. Deja siempre al menos un 10% o 15% de cámara de aire libre para absorber la dilatación del combustible cuando suba la temperatura ambiente."
+      }
+    },
+    {
+      "id": "ferris-tuneles-y-fronteras",
+      "heading": "Excepciones importantes: ferris, Eurotúnel y pasos fronterizos",
+      "level": 2,
+      "paragraphs": [
+        "Que sea legal circular por carretera no significa que puedas embarcar con gasolina extra en todas partes. La mayoría de navieras de ferris (Balearia, GNV, Grimaldi, Brittany Ferries) y servicios ferroviarios como el Eurotúnel prohíben expresamente transportar bidones con combustible en bodega fuera del depósito principal del vehículo.",
+        "Si vas a cruzar en barco hacia Marruecos, Baleares, Canarias o Italia, vacía el bidón auxiliar en el depósito de tu moto antes de entrar al puerto y llévalo completamente seco durante la travesía."
+      ],
+      "table": {
+        "caption": "Reglas prácticas de legalidad y seguridad según escenario de viaje",
+        "headers": [
+          "Escenario",
+          "Permitido con bidón UN",
+          "Condición obligatoria"
+        ],
+        "rows": [
+          [
+            "Carretera en España y UE",
+            "Sí (uso propio)",
+            "Envase homologado UN + fijación firme"
+          ],
+          [
+            "Repostaje en gasolinera",
+            "Sí",
+            "Bidón homologado (prohibido en botellas)"
+          ],
+          [
+            "Ferris y túneles ferroviarios",
+            "No (salvo excepción escrita)",
+            "Vaciarlo en el depósito antes de embarcar"
+          ],
+          [
+            "Aparcamiento subterráneo cerrado",
+            "Desaconsejado si hace calor",
+            "Vigilar que no haya olor ni fuga de vapor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-el-soporte-en-la-moto",
+      "heading": "Dónde atornillar el soporte para no superar la anchura máxima",
+      "level": 3,
+      "paragraphs": [
+        "El lugar más seguro para fijar un bidón auxiliar en maletas laterales rígidas es la cara trasera (la que mira hacia atrás, junto a la matrícula) o la cara delantera hacia el pasajero si no estorba sus pantorrillas. Evita colocar bidones en la cara lateral externa de las maletas: en una caída en parado sería el primer punto en recibir el impacto contra el asfalto o las piedras y podrías superar el metro de anchura total legal."
+      ]
+    },
+    {
+      "id": "alternativas-cuando-solo-viajas-por-europa",
+      "heading": "Cuándo merece la pena llevar bidón auxiliar y cuándo no",
+      "level": 3,
+      "paragraphs": [
+        "En Europa occidental, con una moto de autonomía superior a 220 km, rara vez necesitarás gasolina auxiliar salvo en zonas rurales muy concretas de noche. Reservar el bidón externo para rutas por Marruecos, Islandia, Sudamérica o tramos off-road largos te ahorra peso, trámites en ferris y mantenimiento innecesario en el día a día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden multar por llevar una garrafa de agua llena de gasolina en el baúl?",
+      "answer": "Sí. Transportar carburante en recipientes no homologados incumple la normativa de seguridad y transporte de mercancías peligrosas, además de ser peligroso porque el plástico común se degrada con los hidrocarburos y puede rajarse."
+    },
+    {
+      "question": "¿Cuántos litros de gasolina se pueden llevar legalmente en moto?",
+      "answer": "Para uso particular dentro de las exenciones de seguridad, lo habitual y aceptado en moto son bidones homologados pequeños de 1 a 2,5 litros (máximo 5 litros en casos puntuales) bien sujetos y sin exceder las dimensiones ni el peso máximo autorizado de la moto."
+    },
+    {
+      "question": "¿Hay que homologar en la ITV el soporte del bidón atornillado a la maleta?",
+      "answer": "Las maletas desmontables y los accesorios fijados sobre ellas se consideran equipaje o carga, no reforma de importancia del vehículo, siempre que no superen los 100 cm de anchura total ni oculten luces o matrícula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

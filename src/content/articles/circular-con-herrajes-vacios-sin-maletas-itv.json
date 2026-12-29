@@ -1,0 +1,227 @@
+{
+  "id": 166,
+  "slug": "circular-con-herrajes-vacios-sin-maletas-itv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "¿Se Pasa la ITV con los Herrajes Laterales y Parrilla Montados sin Maletas?",
+  "metaDescription": "Guía práctica sobre pasar itv con herrajes maletas vacios: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "pasar itv con herrajes maletas vacios",
+  "secondaryKeywords": [
+    "pasar itv con herrajes maletas vacios",
+    "shad 3p system",
+    "givi m5 monokey",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre pasar itv con herrajes maletas vacios",
+  "amazonBrandsModels": [
+    "Shad 3P System",
+    "Givi M5 Monokey"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Compatible con maletas 23L a 58L",
+    "material": "Acero tubular / Polímero reforzado",
+    "mountSystem": "Anclaje 3P System / Monokey M5",
+    "waterproofRating": "Pintura epoxi anticorrosión",
+    "maxLoadKg": "10 kg por lado / 6-10 kg en parrilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, en España se pasa la ITV con los herrajes laterales y la parrilla trasera montados sin maletas, siempre que no presenten aristas cortantes, no superen la anchura máxima homologada en ficha técnica (ni el límite legal de 1,00 m en motocicletas) y no tapen la matrícula, los intermitentes ni el catadióptrico trasero. Los soportes atornillados no se consideran reforma de importancia si no modifican el chasis.",
+  "comparisonTable": {
+    "caption": "Sistemas de herrajes habituales y su impacto en la inspección técnica",
+    "headers": [
+      "Sistema / Modelo",
+      "Tipo de soporte",
+      "Impacto en anchura sin maletas",
+      "Rebaje de aristas",
+      "Requiere homologación ITV"
+    ],
+    "rows": [
+      [
+        "Shad 3P System",
+        "Herraje lateral en L integrado",
+        "Mínimo; sigue la línea del colín",
+        "Muy limpio, sin marco rectangular",
+        "No (accesorio atornillado)"
+      ],
+      [
+        "Givi M5 Monokey",
+        "Parrilla trasera en nailon técnico",
+        "No añade anchura lateral",
+        "Bordes redondeados de fábrica",
+        "No (montado sobre brazos específicos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad 3P System",
+      "badge": "El herraje más discreto sin maletas",
+      "bestFor": "Motos naked, sport-touring y trail que circulan a diario sin maletas y buscan estética limpia",
+      "category": "Fijación lateral para maletas",
+      "capacitySpec": "Compatible con maletas Shad SH35, SH36, SH23 y alforjas TR40/E48",
+      "materialSpec": "Tubo de acero de 20 mm con acabado en pintura metálica en polvo",
+      "mountSpec": "Anclaje de 3 puntos integrado al subchasis y estriberas",
+      "waterproofSpec": "Tratamiento anticorrosión para uso todo el año",
+      "priceRange": "130€ - 180€",
+      "keySpecs": [
+        "Elimina el clásico rectángulo trasero de tubos al apoyar en tres puntos discretos",
+        "Mantiene la anchura de la moto prácticamente intacta cuando quitas las maletas",
+        "Bordes continuos y tapones plásticos en extremos para evitar salientes cortantes",
+        "Permite pasar la ITV sin desmontar nada al no interferir con los intermitentes"
+      ],
+      "pros": [
+        "Estéticamente pasa casi desapercibido cuando ruedas ligero por ciudad",
+        "Apenas añade peso ni volumen en la parte trasera del colín"
+      ],
+      "cons": [
+        "Solo es compatible con modelos de maletas Shad preparados para sistema 3P",
+        "No sirve como defensa trasera ante caídas laterales fuertes"
+      ],
+      "analysis": "El Shad 3P System es el mejor ejemplo de cómo evitar problemas en la ITV y en el tráfico diario al rodar sin maletas. Al prescindir del marco rectangular tradicional, no sobresale lateralmente ni genera ángulos vivos que puedan levantar sospechas de arista cortante ante el inspector.",
+      "queryES": "Shad 3P System soporte maletas",
+      "queryUS": "Shad 3P System side mount"
+    },
+    {
+      "name": "Givi M5 Monokey",
+      "badge": "Parrilla universal estándar Monokey",
+      "bestFor": "Instalación fija de baúl trasero Monokey en combinación con monorack FZ específico",
+      "category": "Parrilla trasera top case",
+      "capacitySpec": "Soporta baúles Monokey de hasta 58 litros (carga máx. 10 kg)",
+      "materialSpec": "Polímero de nailon reforzado con fibra de vidrio",
+      "mountSpec": "Atornillada sobre brazos específicos Givi Monorack FZ / SR",
+      "waterproofSpec": "Inalterable a lluvia, sol y lavados",
+      "priceRange": "40€ - 55€",
+      "keySpecs": [
+        "Perfil plano y compacto con cantos suavizados de serie",
+        "Sistema de anclaje rápido de 2 puntos delanteros y pestillo trasero",
+        "Permite llevar encima una bolsa blanda con pulpos cuando no montas el baúl",
+        "Homologada para montaje sobre herrajes originales Givi sin modificar el bastidor"
+      ],
+      "pros": [
+        "Muy ligera y sin vibraciones metálicas al circular vacío",
+        "No modifica dimensiones de anchura ni interfiere con la matrícula"
+      ],
+      "cons": [
+        "Exige comprar aparte los brazos específicos para tu modelo de moto",
+        "En rutas muy extremas de off-road es preferible una parrilla metálica como la M8"
+      ],
+      "analysis": "La parrilla Givi M5 es una de las bases más extendidas para montar un top case en moto de carretera o trail asfáltica. Al estar fabricada en polímero con bordes redondeados y quedar por encima del piloto trasero, supera la inspección técnica sin necesidad de desmontarla, siempre que el catadióptrico siga visible desde atrás.",
+      "queryES": "Givi M5 parrilla Monokey",
+      "queryUS": "Givi M5 Monokey plate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-itv-manual-reformas",
+      "heading": "Qué dice el Manual de Reformas de la ITV sobre herrajes y parrillas",
+      "level": 2,
+      "paragraphs": [
+        "Según el Manual de Reformas de Vehículos en España (Grupo 8, Carrocería), los portaequipajes, parrillas y soportes laterales atornillados a los puntos previstos por el fabricante no son reforma de importancia. No requieren proyecto técnico ni anotación en ficha.",
+        "La excepción aparece si cortas, sueldas o taladras el subchasis para adaptarlos, o si reubicas intermitentes con piezas caseras sin homologar."
+      ],
+      "bullets": [
+        "Los herrajes de marcas comerciales (Givi, Shad, SW-Motech, Hepco & Becker) se atornillan a estriberas, asas y puntos de serie.",
+        "Si el kit incluye un soporte para reubicar intermitentes, asegúrate de que los pilotos mantienen su homologación E-mark y la distancia mínima reglamentaria.",
+        "En motos con baúl instalado, los inspectores pueden medir la longitud total si la parrilla sobresale demasiado hacia atrás."
+      ]
+    },
+    {
+      "id": "anchura-maxima-y-aristas-cortantes",
+      "heading": "Anchura máxima legal y control de salientes peligrosos",
+      "level": 2,
+      "paragraphs": [
+        "El Reglamento General de Vehículos establece que la anchura máxima permitida para motocicletas es de 1,00 metro (y nunca debe superar en exceso las cotas de la ficha técnica si el herraje es fijo y desproporcionado). Sin las maletas puestas, casi todos los herrajes laterales quedan por debajo de la anchura del manillar.",
+        "El punto que más miran en la línea de inspección cuando vas con herrajes vacíos es la ausencia de aristas cortantes. Un soporte tubular doblado tras una caída, una pletina artesanal sin biselar o un extremo abierto sin tapón plástico pueden ser motivo de defecto grave."
+      ],
+      "table": {
+        "caption": "Checklist de inspección visual antes de acudir a la ITV",
+        "headers": [
+          "Elemento revisado",
+          "Criterio para pasar favorable",
+          "Motivo de rechazo habitual"
+        ],
+        "rows": [
+          [
+            "Herrajes laterales vacíos",
+            "Tornillería firme, sin holguras ni bordes vivos",
+            "Tubos doblados, pletinas cortantes o tornillos flojos"
+          ],
+          [
+            "Parrilla trasera sin baúl",
+            "Bien fijada, sin tapar luz de freno ni matrícula",
+            "Parrilla inclinada que oculta el catadióptrico"
+          ],
+          [
+            "Intermitentes reubicados",
+            "Visibles a 80° laterales y homologados",
+            "Soportes que tapan el haz del intermitente trasero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "llevar-maletas-o-ir-vacio-itv",
+      "heading": "¿Conviene ir a la ITV con las maletas puestas o solo con los herrajes?",
+      "level": 2,
+      "paragraphs": [
+        "La recomendación práctica más segura es acudir únicamente con los herrajes y la parrilla vacíos, dejando las maletas laterales y el baúl en casa. Las maletas rígidas de aluminio o plástico ancho pueden superar los 95-100 cm de anchura total en motos trail, dando pie a mediciones innecesarias en la estación.",
+        "Además, sin maletas el inspector accede mucho mejor a comprobar la luz de matrícula, el neumático trasero, los rodamientos del basculante y el estado del escape sin que nada estorbe."
+      ],
+      "callout": {
+        "label": "Soportes desmontables rápidos",
+        "text": "Si llevas herrajes tipo Quick-Lock (como los PRO de SW-Motech o PLR de Givi), puedes retirar el marco entero en un minuto con llave de cuarto de vuelta y dejar solo las discretas pestañas en la moto."
+      }
+    },
+    {
+      "id": "circular-en-ciudad-y-agentes",
+      "heading": "Circular por carretera con herrajes vacíos: qué dice Tráfico",
+      "level": 2,
+      "paragraphs": [
+        "En circulación ordinaria por ciudad o carretera tampoco existe sanción por llevar los herrajes montados sin equipaje. Funcionan exactamente igual que las barras de techo vacías en un turismo: son parte de un sistema de carga homologado.",
+        "Eso sí, nunca lleves pulpos elásticos sueltos enganchados a la parrilla vacía ni correas colgando cerca de la rueda trasera. Además de ser motivo de multa por carga mal asegurada, una cinta suelta puede enredarse en la corona o el buje y bloquear la rueda en marcha."
+      ]
+    },
+    {
+      "id": "precauciones-herrajes-artesanales",
+      "heading": "Ojo con los herrajes artesanales y alforjas caseras",
+      "level": 2,
+      "paragraphs": [
+        "Quienes fabrican soportes caseros de pletina de hierro para separar alforjas del escape deben prestar especial atención a los acabados. Un borde recto cortado con radial y pintado en negro canta a simple vista en el foso de inspección.",
+        "Si optas por un soporte hecho a medida, redondea todas las esquinas con un radio mínimo de 2,5 mm, coloca tapones en los tubos huecos y utiliza tornillería autoblocante para que nada vibre durante la prueba de frenado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden tirar en la ITV por llevar la parrilla del baúl sin el baúl puesto?",
+      "answer": "No. La parrilla trasera sin baúl pasa perfectamente la ITV siempre que esté bien atornillada, no tenga piezas rotas o cortantes y no tape la luz de freno, la matrícula ni el catadióptrico."
+    },
+    {
+      "question": "¿Tengo que homologar unos herrajes laterales Givi o Shad en ficha técnica?",
+      "answer": "No. Los soportes específicos que se atornillan a puntos originales del vehículo sin cortar ni soldar el chasis se consideran accesorios desmontables y no constituyen reforma de importancia."
+    },
+    {
+      "question": "¿Qué pasa si los herrajes obligaron a mover los intermitentes traseros?",
+      "answer": "Si los intermitentes se reubicaron con el kit oficial del fabricante del herraje, mantienen visibilidad correcta y conservan su código de homologación grabado en la tulipa, no tendrás problema en la inspección."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

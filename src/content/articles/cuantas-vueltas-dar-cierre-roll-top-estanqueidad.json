@@ -1,0 +1,259 @@
+{
+  "id": 59,
+  "slug": "cuantas-vueltas-dar-cierre-roll-top-estanqueidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "Cómo Cerrar un Petate Roll-Top (Regla de las 3 Vueltas) para Estanqueidad IPX6",
+  "metaDescription": "Guía práctica sobre como cerrar bien bolsa estanca roll top: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "como cerrar bien bolsa estanca roll top",
+  "secondaryKeywords": [
+    "como cerrar bien bolsa estanca roll top",
+    "givi ea115bk 40l",
+    "lomo dry bag 40l",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como cerrar bien bolsa estanca roll top",
+  "amazonBrandsModels": [
+    "Givi EA115BK 40L",
+    "Lomo Dry Bag 40L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "30L - 40L estándar de ruta",
+    "material": "Tarpaulin PVC 500D / TPU sellado RF",
+    "mountSystem": "Cinchas al subchasis + hebillas laterales",
+    "waterproofRating": "IPX6 (3 vueltas completas)",
+    "maxLoadKg": "8 - 12 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para garantizar una estanqueidad IPX6 real en un petate de moto debes dar exactamente tres vueltas completas sobre la barra rígida superior (540 grados de giro) antes de abrochar las hebillas. Si das menos de tres giros queda un canal capilar por donde entra el agua pulverizada a 120 km/h; si llenas la bolsa más del 80 % de su volumen útil, no tendrás cuello suficiente para sellar el cierre.",
+  "comparisonTable": {
+    "caption": "Relación entre número de vueltas en cierre roll-top y nivel de protección real en moto",
+    "headers": [
+      "Vueltas aplicadas",
+      "Ángulo de plegado",
+      "Resistencia al agua en ruta",
+      "Volumen útil aprovechable",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "1 vuelta (180°)",
+        "Pliegue simple",
+        "Solo salpicaduras leves",
+        "~95 %",
+        "Filtración directa por presión de aire y lluvia"
+      ],
+      [
+        "2 vueltas (360°)",
+        "Doble barrera",
+        "Lluvia moderada en ciudad",
+        "~88 %",
+        "Entrada por capilaridad en autopista a más de 100 km/h"
+      ],
+      [
+        "3 vueltas (540°)",
+        "Triple laberinto estanco",
+        "IPX6: lluvia intensa y chorro directo",
+        "~78 - 80 %",
+        "Ninguno si las pletinas quedan planas y sin arrugas"
+      ],
+      [
+        "4+ vueltas (720°+)",
+        "Cuádruple sello",
+        "IPX6+ / inmersión breve",
+        "~65 - 70 %",
+        "Tensión excesiva en costuras o hebillas si va muy lleno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Referencia en petate ruteros",
+      "bestFor": "Viajeros de asfalto que buscan un rulo estanco de 40 litros con cinchas incluidas y refuerzos laterales",
+      "category": "Rulo impermeable roll-top",
+      "capacitySpec": "40 litros nominales (~32L efectivos tras 3 vueltas)",
+      "materialSpec": "Tarpaulin PVC sellado por alta frecuencia sin costuras",
+      "mountSpec": "2 correas elásticas con ganchos incluidas + asa y bandolera",
+      "waterproofSpec": "IPX5/IPX6 con cierre enrollable superior de hebillas rápidas",
+      "priceRange": "55€ - 75€",
+      "keySpecs": [
+        "Válvula de purga de aire integrada para comprimir el volumen",
+        "Banda rígida superior que facilita un enrollado uniforme",
+        "Inserciones reflectantes laterales para visibilidad nocturna"
+      ],
+      "pros": [
+        "Muy fácil de enrollar gracias a las varillas planas de la boca",
+        "Resiste lluvia torrencial en autovía sin calar ni una gota"
+      ],
+      "cons": [
+        "Las gomas elásticas de serie conviene sustituirlas por ROK Straps",
+        "El PVC se vuelve algo más rígido con temperaturas bajo cero"
+      ],
+      "analysis": "El Givi EA115BK 40L es un referente en rutas largas. Su boca incorpora dos pletinas semirrígidas que obligan al PVC a doblarse plano sin arrugas en las esquinas, clave para que la tercera vuelta selle bien. Con la válvula de purga sacas el aire sobrante en segundos.",
+      "queryES": "Givi EA115BK 40L bolsa estanca moto",
+      "queryUS": "Givi EA115BK 40L waterproof tail bag"
+    },
+    {
+      "name": "Lomo Dry Bag 40L",
+      "badge": "Mejor relación durabilidad-precio",
+      "bestFor": "Motoristas trail y aventureros que quieren un petate indestructible y sencillo para cruzar ríos o pistas",
+      "category": "Petate estanco de carga superior",
+      "capacitySpec": "40 litros (disponible también en 30L y 60L)",
+      "materialSpec": "PVC tarpaulin pesado de grado marino con soldadura RF",
+      "mountSpec": "Anillas D-ring y puntos de paso para cinchas de tensión",
+      "waterproofSpec": "Estanqueidad total ante lluvia continua y vadeos breves",
+      "priceRange": "30€ - 45€",
+      "keySpecs": [
+        "Soldaduras termoselladas de ancho extra en toda la base",
+        "Cierre roll-top compatible con anclaje lateral o superior",
+        "Fácil limpieza con manguera tras jornadas de barro"
+      ],
+      "pros": [
+        "Material grueso que soporta rozaduras contra ramas y piedras",
+        "Precio muy contenido frente a marcas de nicho"
+      ],
+      "cons": [
+        "No incluye correas de sujeción específicas para moto",
+        "Sin compartimentos internos; requiere bolsas organizadoras"
+      ],
+      "analysis": "El Lomo Dry Bag 40L hereda del entorno náutico una lona PVC gruesa y soldaduras contundentes. Sin cremalleras externas, carece de puntos débiles frente a la lluvia. Aplicando tres vueltas y fijándolo con cinchas planas de leva, soporta aguaceros continuos sin filtraciones.",
+      "queryES": "Lomo Dry Bag 40L bolsa impermeable moto",
+      "queryUS": "Lomo 40L waterproof motorcycle dry bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-cierre-roll-top",
+      "heading": "Por qué funciona la regla de las tres vueltas en física de fluidos",
+      "level": 2,
+      "paragraphs": [
+        "Un cierre roll-top no usa cremalleras ni juntas de goma para frenar el agua; crea un laberinto mecánico por compresión. Cada vuelta gira 180 grados el camino de entrada.",
+        "A 120 km/h bajo lluvia intensa, las gotas impactan con una presión equivalente a chorro directo (IPX6). Con una o dos vueltas, el viento empuja el agua por capilaridad; con tres vueltas (540°), las hebillas prensan tres capas superpuestas y sellan el paso."
+      ],
+      "bullets": [
+        "1 vuelta (180°): alinea pletinas y cierra la boca.",
+        "2 vueltas (360°): refuerza los extremos laterales.",
+        "3 vueltas (540°): sella por compresión al abrochar los clips."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cerrar-petate",
+      "heading": "Cómo cerrar paso a paso un petate estanco sin dejar bolsas de aire",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es llenar el rulo hasta el borde superior y forzar el cierre. Necesitas entre 12 y 15 centímetros de cuello libre para girar tres veces sin dañar las costuras termoselladas.",
+        "Sigue esta secuencia antes de montar el equipaje sobre el asiento trasero o la parrilla:"
+      ],
+      "bullets": [
+        "Respeta la regla del 80 %: deja libre el último palmo superior.",
+        "Junta las dos bandas planas, sin pellizcar ropa ni correas.",
+        "Expulsa el aire atrapado presionando hacia abajo o abriendo la válvula de purga.",
+        "Enrolla hacia atrás o hacia abajo para que el viento no abra el pliegue.",
+        "Da tres vueltas firmes, alinea los bordes y abrocha las hebillas."
+      ],
+      "callout": {
+        "label": "Truco de ruta contra el efecto globo",
+        "text": "Si no expulsas el aire sobrante antes de la tercera vuelta, el petate quedará hinchado como un balón. Al pasar las cinchas de amarre por encima, la presión aplastará la bolsa de golpe y las correas perderán tensión a los pocos kilómetros."
+      }
+    },
+    {
+      "id": "hebillas-laterales-vs-superiores",
+      "heading": "Hebillas unidas arriba frente a anclaje lateral: cuál sella mejor",
+      "level": 2,
+      "paragraphs": [
+        "Hay dos sistemas para bloquear el roll-top: unir los clips arriba como un asa o bajarlos a los costados de la bolsa.",
+        "Unirlos arriba es rápido si la bolsa va medio vacía, pero el anclaje lateral tensa toda la línea del pliegue como una cuerda y evita que el centro se ahueque con el viento."
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de cierre en petates roll-top para moto",
+        "headers": [
+          "Tipo de bloqueo",
+          "Estanqueidad en esquinas",
+          "Compresión de la carga",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Clips unidos arriba (asa)",
+            "Media (depende de la rigidez)",
+            "Baja",
+            "Bolsas pequeñas de 10L-15L o uso urbano"
+          ],
+          [
+            "Clips bajados a los laterales",
+            "Muy alta (tensa toda la boca)",
+            "Alta",
+            "Petates traseros de 30L-60L en autovía y trail"
+          ],
+          [
+            "Cinta central superior (over-strap)",
+            "Alta si acompaña a clips laterales",
+            "Máxima",
+            "Equipaje voluminoso con tienda y saco de dormir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "materiales-frio-y-mantenimiento",
+      "heading": "PVC, TPU y bolsas con forro interno: comportamiento con el frío",
+      "level": 3,
+      "paragraphs": [
+        "El PVC tarpaulin resiste bien la abrasión, pero cerca de 0 °C se endurece y cuesta más enrollarlo; conviene marcar el pliegue con ambas manos antes de girar. El TPU mantiene la flexibilidad bajo heladas y soporta mejor la fatiga por plegado.",
+        "Si usas alforjas de Cordura con forro impermeable extraíble, el cierre roll-top va en la bolsa interna: da las tres vueltas ahí, nunca solo en la tapa exterior."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-rompen-estanqueidad",
+      "heading": "Cuatro fallos comunes que arruinan un cierre roll-top",
+      "level": 3,
+      "paragraphs": [
+        "Incluso con una bolsa de gama alta, un descuido al cerrar puede provocar que encuentres el saco de dormir húmedo al llegar al destino. Revisa siempre estos cuatro puntos críticos antes de arrancar:"
+      ],
+      "bullets": [
+        "Objetos rígidos en la boca: varillas de tienda o hornillos perforan el laminado al tensar.",
+        "Arena o barro en el pliegue: crea un puente capilar que deja pasar agua.",
+        "Enrollar hacia delante: el viento empuja el agua dentro de la solapa.",
+        "Hebillas mordidas por cinchas: no pases una correa ROK Strap sobre un clip plástico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es realmente impermeable IPX6 un petate roll-top sin cremallera?",
+      "answer": "Sí, de hecho es más fiable a largo plazo que la mayoría de cremalleras impermeables. Con tres vueltas completas y las hebillas tensadas hacia los laterales soporta lluvia torrencial en autopista y lavados suaves sin filtraciones, aunque no está diseñado para permanecer sumergido bajo el agua de forma prolongada (IPX7/IPX8)."
+    },
+    {
+      "question": "¿Qué hago si necesito meter más cosas y solo me da para dos vueltas?",
+      "answer": "Saca aire comprimiendo la ropa en bolsas de compresión o reparte el volumen en una mochila o bolsa sobredepósito. Si circulas con lluvia intensa y solo has dado dos vueltas, cubre la zona del cierre con una funda impermeable adicional o evita que la boca mire hacia el viento."
+    },
+    {
+      "question": "¿Se desgasta el plástico por enrollar y desenrollar el cierre todos los días?",
+      "answer": "En bolsas de PVC o TPU de buena calidad soldadas por alta frecuencia, las pletinas superiores soportan miles de ciclos sin agrietarse. El único cuidado necesario es no doblar la bolsa en ángulos muy agudos cuando está congelada y limpiar la arena del borde antes de plegar."
+    },
+    {
+      "question": "¿Hacia qué lado hay que enrollar el petate en la moto?",
+      "answer": "Siempre hacia la parte trasera de la moto (en contra del sentido de la marcha) o hacia abajo. De este modo, el viento y la lluvia que golpean desde delante resbalan sobre el lomo del pliegue en lugar de meterse por la solapa superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

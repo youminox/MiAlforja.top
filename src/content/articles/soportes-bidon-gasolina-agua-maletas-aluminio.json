@@ -1,0 +1,281 @@
+{
+  "id": 318,
+  "slug": "soportes-bidon-gasolina-agua-maletas-aluminio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Mejores Soportes de Bidón y Portabotellas MOLLE para Maletas Trail",
+  "metaDescription": "Guía de soporte bidon maleta aluminio moto: comparamos Givi E162 + TAN01, SW-Motech TRAX Bottle Kit y las mejores opciones en Amazon España y USA.",
+  "primaryKeyword": "soporte bidon maleta aluminio moto",
+  "secondaryKeywords": [
+    "givi e162 + tan01",
+    "sw-motech trax bottle kit",
+    "rhinowalk portabotellas molle",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en soporte bidon maleta aluminio moto con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Givi E162 + TAN01",
+    "SW-Motech TRAX Bottle Kit",
+    "Rhinowalk Portabotellas MOLLE"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "0,75 L a 2,5 L (bidón / botella)",
+    "material": "Acero inoxidable, aluminio anodizado o Cordura MOLLE",
+    "mountSystem": "Tornillería pasante en maleta de aluminio / Cinchas MOLLE",
+    "waterproofRating": "Inoxidable / Homologado UN para combustible (TAN01)",
+    "maxLoadKg": "2,5 - 3,5 kg por lateral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar un soporte de bidón exterior en las maletas de aluminio libera espacio interior y evita que un derrame accidental de gasolina o aceite contamine tu ropa. El kit Givi E162 + TAN01 es la opción más segura y homologada para combustible de 2,5 litros; el SW-Motech TRAX Bottle Kit ofrece doble portabotellas metálico para agua o aceite, y el Rhinowalk MOLLE permite fijación sin taladrar.",
+  "comparisonTable": {
+    "caption": "Comparativa de soportes para bidón y botellas en maletas trail",
+    "headers": [
+      "Modelo",
+      "Capacidad admitida",
+      "Instalación",
+      "Uso recomendado",
+      "Incluye recipiente",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Givi E162 + TAN01",
+        "2,5 litros (homologado)",
+        "Taladrado en maleta con placa E162",
+        "Gasolina de reserva y grandes travesías",
+        "Sí (si se compra pack)",
+        "65€ - 85€ (pack)"
+      ],
+      [
+        "SW-Motech TRAX Bottle Kit",
+        "2 botellas de 0,6 L / 1 L",
+        "Placa base atornillada + soporte extraíble",
+        "Agua, aceite de cadena o combustible en botella",
+        "Sí (2 botellas de acero)",
+        "70€ - 85€"
+      ],
+      [
+        "Rhinowalk Portabotellas MOLLE",
+        "0,75 L - 1,5 L ajustable",
+        "Sistema MOLLE o correas sin taladrar",
+        "Alforjas blandas y maletas con pasacorreas",
+        "No",
+        "18€ - 28€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi E162 + TAN01",
+      "badge": "Estándar homologado para gasolina",
+      "bestFor": "Viajeros de aventura en rutas con tramos largos sin gasolinera que necesitan 2,5 litros extra legales",
+      "category": "Soporte y bidón de combustible",
+      "capacitySpec": "2,5 litros en el bidón homologado Givi TAN01",
+      "materialSpec": "Soporte E162 en acero inoxidable pintado negro + bidón HDPE homologado",
+      "mountSpec": "Fijación permanente con 4 tornillos pasantes y arandelas estancas sobre maleta de aluminio",
+      "waterproofSpec": "Juntas tóricas de goma para mantener la estanqueidad interior de la maleta",
+      "priceRange": "65€ - 85€",
+      "keySpecs": [
+        "Bidón TAN01 con homologación europea para transporte de carburante",
+        "Correa de nylon de alta resistencia con hebilla metálica de apriete",
+        "Compatible con maletas Trekker Outback, Alaska y otras cajas de aluminio planas"
+      ],
+      "pros": [
+        "Evita multas al usar un bidón específico homologado para hidrocarburos",
+        "Cero holguras gracias a la pletina trasera de refuerzo incluida"
+      ],
+      "cons": [
+        "Exige taladrar cuatro agujeros en el lateral o trasera de la maleta",
+        "Se vende habitualmente por separado: soporte E162 por un lado y bidón TAN01 por otro"
+      ],
+      "analysis": "La combinación del soporte Givi E162 con el bidón TAN01 es la solución más robusta para ampliar la autonomía de motos trail con depósitos pequeños. Al colocar la pletina atornillada directamente en la cara trasera o lateral de la maleta de aluminio, el bidón queda completamente bloqueado incluso en pistas rizadas. Sus juntas de goma sellan los cuatro taladros para que no entre agua dentro del equipaje.",
+      "queryES": "Givi E162 TAN01 soporte bidon",
+      "queryUS": "Givi E162 TAN01 jerrycan holder"
+    },
+    {
+      "name": "SW-Motech TRAX Bottle Kit",
+      "badge": "Mejor kit desmontable para agua",
+      "bestFor": "Moteros con maletas TRAX ADV o ION que quieren quitar el soporte cuando ruedan por ciudad",
+      "category": "Kit doble portabotellas de aluminio",
+      "capacitySpec": "Dos botellas de acero inoxidable de 0,6 litros incluidas",
+      "materialSpec": "Aluminio anodizado y plástico reforzado con fibra de vidrio",
+      "mountSpec": "Placa base atornillada con mecanismo de liberación rápida para el portabotellas",
+      "waterproofSpec": "Sellado estanco de los anclajes mediante casquillos con junta",
+      "priceRange": "70€ - 85€",
+      "keySpecs": [
+        "Permite desenganchar el soporte y las botellas en segundos dejando solo una pletina plana",
+        "Incluye dos botellas metálicas reutilizables libres de BPA",
+        "Plantilla de taladrado de alta precisión incluida en la caja"
+      ],
+      "pros": [
+        "Sistema de quita y pon muy limpio para no ensanchar la moto entre semana",
+        "Calidad de mecanizado y fijación sin vibraciones"
+      ],
+      "cons": [
+        "Las botellas incluidas son de 0,6 L, algo justas para travesías largas por desierto",
+        "No está pensado para bidones rectangulares de gasolina de 2,5 L"
+      ],
+      "analysis": "SW-Motech soluciona uno de los inconvenientes de los soportes fijos: llevar un herraje vacío golpeando o enganchándose en el garaje cuando no estás de viaje. Su sistema de base plana atornillada y acople rápido permite montar las dos botellas metálicas solo cuando sales de ruta, manteniendo la estética limpia de las maletas TRAX el resto del año.",
+      "queryES": "SW-Motech TRAX Bottle Kit",
+      "queryUS": "SW-Motech TRAX Bottle Kit"
+    },
+    {
+      "name": "Rhinowalk Portabotellas MOLLE",
+      "badge": "Sin taladrar la maleta",
+      "bestFor": "Quienes usan alforjas blandas con panel MOLLE o no quieren perforar sus maletas rígidas",
+      "category": "Funda portabotellas táctico",
+      "capacitySpec": "Ajustable para termos o botellas de 0,75 L a 1,5 L",
+      "materialSpec": "Cordura / Poliéster 1000D con cinchas MOLLE traseras y cordón elástico superior",
+      "mountSpec": "Correas con corchetes metálicos a paneles MOLLE o pasacorreas de tapa",
+      "waterproofSpec": "Drenaje inferior metálico y tejido repelente al agua",
+      "priceRange": "18€ - 28€",
+      "keySpecs": [
+        "No requiere taladro ni herramientas para su montaje",
+        "Cordón elástico superior que abraza el cuello de la botella para evitar que salga despedida",
+        "Plegable cuando viaja vacío"
+      ],
+      "pros": [
+        "Instalación reversible al 100% en cualquier alforja o mochila trail",
+        "Precio muy económico y versátil para botellas de camping estándar"
+      ],
+      "cons": [
+        "No apto para bidones pesados de gasolina de más de 1,5 kg",
+        "En maletas de aluminio lisas sin anillas necesitas añadir pasacorreas adhesivos o de tornillo"
+      ],
+      "analysis": "Si llevas alforjas blandas tipo Kryega OS, Givi Canyon o Rhinowalk con paneles MOLLE laterales, perforar no es una opción. Este portabotellas textil se entrelaza en las cintas horizontales y sujeta perfectamente una botella térmica de aluminio de un litro o un bote de spray para la cadena, quedando bien recogido cuando no se utiliza.",
+      "queryES": "Rhinowalk portabotellas MOLLE moto",
+      "queryUS": "Rhinowalk MOLLE bottle holder motorcycle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-colocar-soporte-maleta",
+      "heading": "Dónde colocar el soporte en la maleta: cara trasera frente a cara lateral",
+      "level": 2,
+      "paragraphs": [
+        "La posición del bidón influye directamente en la anchura total de la moto y en la seguridad en caso de caída. Colocar el soporte en la cara trasera de la maleta (mirando hacia el piloto que viene detrás) mantiene intacta la anchura máxima del conjunto, facilitando filtrar entre coches o pasar por pasos estrechos entre piedras y árboles.",
+        "Montarlo en la cara lateral exterior solo tiene sentido cuando la maleta es estrecha o cuando la cara trasera está ocupada por reflectantes o por la forma biselada de la caja. Aun así, hay que vigilar que el bidón no sobresalga por encima del límite legal de anchura ni quede expuesto como primer punto de impacto en un arrastrón lateral."
+      ],
+      "bullets": [
+        "Cara trasera de la maleta: protege el bidón en caídas laterales y no añade anchura extra.",
+        "Cara lateral delantera (lado contrario al escape): solo recomendable en botellas ligeras de agua si viajas solo y necesitas espacio trasero.",
+        "Nunca lo montes en el lado del escape si transportas gasolina en envase plástico, ya que el calor radiante del silenciador puede deformar el recipiente."
+      ],
+      "callout": {
+        "label": "Precaución con la matrícula y los intermitentes",
+        "text": "Al montar un soporte en la cara trasera de la maleta izquierda o derecha, comprueba desde tres metros atrás que el bidón no tape el ángulo de visión lateral del intermitente ni la luz trasera."
+      }
+    },
+    {
+      "id": "como-taladrar-y-sellar-maleta-aluminio",
+      "heading": "Cómo taladrar y sellar una maleta de aluminio sin comprometer su estanqueidad",
+      "level": 2,
+      "paragraphs": [
+        "Perforar una maleta nueva de aluminio de 1,5 mm suele dar respeto, pero siguiendo el orden correcto no pierde ni una gota de estanqueidad. Presenta primero la placa base o la plantilla de papel sobre la zona plana de la maleta, evitando nervaduras, remaches estructurales o esquineras de plástico. Marca los cuatro centros con un punzón para que la broca no patine.",
+        "Utiliza una broca de metal afilada (habitualmente de 5 mm o 6 mm según la tornillería del kit), limpia las virutas de aluminio y aplica una fina capa de sellador de poliuretano o silicona neutra alrededor de cada orificio antes de pasar los tornillos con sus arandelas de goma EPDM. Por el interior, coloca siempre arandelas anchas de ala grande junto a las tuercas autoblocantes para repartir la tensión."
+      ],
+      "table": {
+        "caption": "Pasos y materiales clave para instalar un soporte atornillado en aluminio",
+        "headers": [
+          "Fase",
+          "Herramienta / Material",
+          "Detalle técnico crítico"
+        ],
+        "rows": [
+          [
+            "Replanteo",
+            "Cinta de carrocero y punzón",
+            "Pegar cinta antes de marcar para evitar rayar el anodizado"
+          ],
+          [
+            "Taladrado",
+            "Broca HSS de 5 - 6 mm",
+            "Taladrar a bajas revoluciones y desbarbar el borde interior"
+          ],
+          [
+            "Sellado",
+            "Arandelas EPDM + sellador neutro",
+            "Asegurar estanqueidad IPX6 frente a lluvia por capilaridad"
+          ],
+          [
+            "Fijación",
+            "Tornillos inox A2 + tuerca Nyloc",
+            "Evitar tornillos galvanizados que provocan corrosión galvánica con el aluminio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-transporte-combustible-moto",
+      "heading": "Normativa básica para transportar gasolina auxiliar en moto",
+      "level": 3,
+      "paragraphs": [
+        "Llevar gasolina en una botella de refresco o en un envase de agua no solo es ilegal en Europa y gran parte de Latinoamérica, sino extremadamente peligroso: el plástico PET se degrada con los hidrocarburos y genera electricidad estática. Para transportar carburante de reserva por carretera es obligatorio utilizar un recipiente homologado bajo normativa UN (como el Givi TAN01 o los bidones Rotopax/FuelFriend) con tapón de seguridad.",
+        "Además, en España el límite habitual de transporte particular en envases homologados portátiles sin entrar en ADR de mercancías peligrosas está muy cubierto con bidones de 2 a 5 litros, siempre que vayan firmemente sujetos y ventilados en el exterior, nunca encerrados dentro de un baúl hermético donde puedan acumularse vapores inflamables."
+      ]
+    },
+    {
+      "id": "peso-y-equilibrio-entre-maletas",
+      "heading": "Equilibrio de masas: compensar el peso del bidón",
+      "level": 2,
+      "paragraphs": [
+        "Dos litros y medio de agua pesan 2,5 kg exactos; la misma cantidad de gasolina ronda los 1,85 kg, a lo que hay que sumar el peso del soporte metálico y del propio bidón (alrededor de 800 gramos adicionales). Si colocas ese conjunto en la maleta derecha y la izquierda va casi vacía, notarás una ligera tendencia de la moto a caer hacia ese lado al soltar el manillar.",
+        "La regla práctica es compensar ese peso colocando las herramientas pesadas o los candados en la maleta opuesta, o bien repartir dos botellas simétricas de 1 litro en ambos lados si tu prioridad es la hidratación en ruta."
+      ],
+      "bullets": [
+        "Gasolina: ~0,74 kg por litro + peso del bidón y soporte.",
+        "Agua: 1,0 kg por litro + peso del portabotellas.",
+        "Compensa siempre el lado del bidón guardando la cadena antirrobo o el kit de herramientas en la maleta contraria."
+      ]
+    },
+    {
+      "id": "fijacion-sin-taladrar-alternativas",
+      "heading": "Alternativas sin taladrar: sistemas MOLLE y pasacorreas en la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres perforar unas maletas recién estrenadas o viajas con alforjas blandas, el sistema MOLLE y las cinchas textiles son la alternativa más limpia. Las maletas de aluminio que incorporan cuatro puentes de acero en la tapa permiten sujetar bolsas portabotellas usando correas de compresión con hebilla metálica, aunque en esa posición elevan un poco el centro de gravedad.",
+        "Otra opción cada vez más extendida en alforjas adventure es montar placas adaptadoras laterales con ranuras MOLLE que se fijan mediante tornillos a la placa trasera de la propia alforja. De este modo puedes acoplar fundas como la Rhinowalk sin dañar la capa impermeable principal de TPU."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el soporte adecuado para tu moto y tipo de viaje",
+    "paragraphs": [
+      "Define primero qué líquido vas a transportar. Si es gasolina de emergencia, descarta cualquier funda textil o botella de camping y ve directo a un conjunto homologado como el Givi E162 + TAN01 o sistemas específicos de polietileno de alta densidad.",
+      "Si solo buscas llevar agua fresca, termo de café o aceite de cadena a mano, prioriza un soporte desmontable como el SW-Motech TRAX Bottle Kit si tienes maletas rígidas, o un portabotellas MOLLE como el de Rhinowalk si llevas alforjas blandas. Verifica siempre que las correas de retención rodeen o bloqueen el cuello del envase para que los baches no lo expulsen hacia arriba."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierdo la garantía de la maleta de aluminio si la taladro para poner un soporte?",
+      "answer": "Algunas marcas excluyen de la garantía problemas de estanqueidad en la zona modificada si no se usan sus kits originales y juntas oficiales. Siguiendo las plantillas de Givi o SW-Motech y sellando los tornillos con arandelas EPDM, la maleta mantiene su estanqueidad sin problemas."
+    },
+    {
+      "question": "¿Puedo llevar gasolina en las botellas de acero inoxidable de SW-Motech?",
+      "answer": "No es recomendable ni legal si no cuentan con homologación específica UN para combustibles líquidos, además de que sus tapones roscados convencionales están diseñados para agua y bebidas, no para resistir la presión de vapores de gasolina bajo el sol."
+    },
+    {
+      "question": "¿Es mejor montar el bidón en la maleta o en el soporte lateral del chasis?",
+      "answer": "Montarlo en la cara trasera de la maleta es más rápido de instalar y mantiene el acceso cómodo. Montarlo entre el herraje y el colín requiere más espacio libre, pero protege aún más el bidón y baja ligeramente el centro de gravedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

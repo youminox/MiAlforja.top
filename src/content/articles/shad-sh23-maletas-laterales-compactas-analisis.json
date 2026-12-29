@@ -1,0 +1,283 @@
+{
+  "id": 138,
+  "slug": "shad-sh23-maletas-laterales-compactas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Shad SH23 (3P System): Análisis de Maletas Compactas Urbanas",
+  "metaDescription": "Análisis de Shad SH23: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Givi E22N en Amazon ES y USA.",
+  "primaryKeyword": "shad sh23 opiniones",
+  "secondaryKeywords": [
+    "shad sh23",
+    "givi e22n",
+    "shad sh36",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en shad sh23 opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Shad SH23",
+    "Givi E22N",
+    "Shad SH36"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "46 litros combinados (23L + 23L)",
+    "material": "Polipropileno reforzado resistente a impactos",
+    "mountSystem": "Shad 3P System (soporte lateral en L sin marco cerrado)",
+    "waterproofRating": "Estancas con junta perimetral de goma",
+    "maxLoadKg": "5 kg por maleta (10 kg el juego)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min",
+  "wordCount": 1685,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Shad SH23 ofrecen 23 litros por maleta (46 litros totales) en un formato estrecho de apertura superior pensado para filtrar entre el tráfico sin perder rigidez ni seguridad con llave. Se anclan mediante el ligero sistema Shad 3P System de un solo brazo en L, son completamente impermeables sin fundas adicionales y resultan la alternativa más ágil frente a las Givi E22N o las voluminosas Shad SH36.",
+  "comparisonTable": {
+    "caption": "Shad SH23 frente a Givi E22N y Shad SH36 en tamaño, sistema de anclaje y uso",
+    "headers": [
+      "Modelo",
+      "Capacidad por maleta",
+      "Sistema de fijación",
+      "Apertura",
+      "Cabe casco integral",
+      "Precio aproximado (pareja)"
+    ],
+    "rows": [
+      [
+        "Shad SH23",
+        "23 litros (46L par)",
+        "Shad 3P System (en L)",
+        "Superior con tapa abatible",
+        "No",
+        "170€ - 210€"
+      ],
+      [
+        "Givi E22N",
+        "22 litros (44L par)",
+        "Givi Monokey (tubular)",
+        "Superior con tapa abatible",
+        "No",
+        "165€ - 195€"
+      ],
+      [
+        "Shad SH36",
+        "36 litros (72L par)",
+        "Shad 3P System (en L)",
+        "Lateral clásica (bandeja)",
+        "Sí (hasta talla XXL)",
+        "295€ - 350€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH23",
+      "badge": "Mejor maleta rígida compacta urbana",
+      "bestFor": "Motoristas que circulan a diario por ciudad o carreteras reviradas y quieren maletas rígidas estrechas que no superen la anchura del manillar",
+      "category": "Maletas laterales rígidas compactas",
+      "capacitySpec": "23 litros por lado (492 x 345 x 265 mm)",
+      "materialSpec": "Polipropileno de alta resistencia con sobretapa en aluminio o negro carbono",
+      "mountSpec": "Anclaje exclusivo Shad 3P System de 3 puntos",
+      "waterproofSpec": "Cierre hermético con junta de goma estanca integrada",
+      "priceRange": "170€ - 210€",
+      "keySpecs": [
+        "Apertura superior con una sola mano: nada se cae al abrir en la calle",
+        "Incluye bombín adicional de regalo para unificar la llave con un baúl Shad",
+        "Peso muy contenido y perfil estilizado que mantiene la agilidad entre coches",
+        "Bandeja interior plana sin salientes molestos para aprovechar los 23 litros"
+      ],
+      "pros": [
+        "El soporte 3P System apenas se nota cuando quitas las maletas",
+        "La apertura superior es infinitamente más práctica que la lateral en el día a día",
+        "Estanqueidad real bajo lluvia intensa sin necesidad de bolsas o fundas"
+      ],
+      "cons": [
+        "No cabe un casco integral en su interior debido a su anchura estrecha",
+        "Exige comprar los herrajes 3P específicos de tu modelo de moto por separado"
+      ],
+      "analysis": "Quien busca opiniones sobre las Shad SH23 suele estar harto de llevar mochila a la espalda o de sufrir la anchura excesiva de unas maletas touring de 36 litros en los atascos. Su mayor virtud es el equilibrio entre diseño y ergonomía: al abrirse por arriba, puedes meter el portátil de 13 o 14 pulgadas, la funda del traje de agua, el candado de disco y la compra diaria sin que nada ruede al asfalto. Además, el sistema 3P deja la moto limpia cuando ruedas sin maletas.",
+      "queryES": "Shad SH23 maletas laterales",
+      "queryUS": "Shad SH23 side cases"
+    },
+    {
+      "name": "Givi E22N",
+      "badge": "Alternativa Monokey más veterana",
+      "bestFor": "Usuarios que ya montan herrajes laterales Givi Monokey (PL o PLX) y buscan un par económico y estrecho",
+      "category": "Maletas laterales rígidas compactas",
+      "capacitySpec": "22 litros por lado (470 x 370 x 225 mm)",
+      "materialSpec": "Tecnopolímero negro mate gofrado",
+      "mountSpec": "Sistema Givi Monokey clásico de marco tubular completo",
+      "waterproofSpec": "Sellado con perfil plástico y junta básica",
+      "priceRange": "165€ - 195€",
+      "keySpecs": [
+        "Anchura muy reducida de apenas 22,5 cm por maleta",
+        "Compatible con casi cualquier soporte lateral Monokey estándar de Givi",
+        "Incluye juego de dos llaves idénticas para ambas maletas"
+      ],
+      "pros": [
+        "Extremadamente estrechas para filtrar por ciudad",
+        "Amplísima disponibilidad de recambios y herrajes para motos veteranas"
+      ],
+      "cons": [
+        "Estética más espartana y plástica frente al acabado bicolor de las SH23",
+        "Los marcos tubulares Monokey afean más la trasera cuando desmontas las maletas"
+      ],
+      "analysis": "La comparación entre las Shad SH23 y las Givi E22N es un clásico del segmento urbano. En capacidad real van muy parejas (23 frente a 22 litros) y ambas tienen apertura superior. Si empiezas desde cero en una moto moderna, el sistema 3P de Shad es más discreto y las SH23 ofrecen un acabado más actual. Solo conviene ir a por las E22N si ya tienes instalados los marcos tubulares Givi o si tu moto antigua no dispone de herraje 3P.",
+      "queryES": "Givi E22N maletas laterales",
+      "queryUS": "Givi E22N side cases"
+    },
+    {
+      "name": "Shad SH36",
+      "badge": "Hermana mayor para viajar con casco",
+      "bestFor": "Quienes comparten el mismo herraje 3P System pero necesitan guardar un casco integral o viajar dos semanas en pareja",
+      "category": "Maletas laterales touring",
+      "capacitySpec": "36 litros por lado (72L combinados)",
+      "materialSpec": "Polipropileno reforzado con tapa carbono o aluminio",
+      "mountSpec": "Mismo soporte Shad 3P System que las SH23",
+      "waterproofSpec": "Junta de goma perimetral + doble cierre de seguridad",
+      "priceRange": "295€ - 350€",
+      "keySpecs": [
+        "Capacidad certificada para un casco integral o modular de talla grande",
+        "Bandeja interna y gomas elásticas de sujeción para evitar que caiga el contenido",
+        "Intercambiable en segundos con las SH23 usando el mismo anclaje 3P"
+      ],
+      "pros": [
+        "Mucho más capaces para viajes largos y para guardar el casco al aparcar",
+        "Misma llave y mismo herraje 3P si decides tener ambos juegos"
+      ],
+      "cons": [
+        "Sobresalen bastante más por los lados, penalizando el paso entre coches",
+        "Cuestan alrededor de 130 euros más que las SH23"
+      ],
+      "analysis": "La gran ventaja de entrar en el ecosistema 3P de Shad es que las SH23 y las SH36 comparten exactamente el mismo soporte lateral. Muchos motoristas compran las SH23 para los 300 días de ciudad y rutas de un día, y más adelante añaden unas SH36 (o las combinan con un baúl trasero) cuando planifican un viaje largo de vacaciones.",
+      "queryES": "Shad SH36 maletas laterales",
+      "queryUS": "Shad SH36 side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-3p-diseno-integrado",
+      "heading": "Cómo funciona el anclaje Shad 3P System y por qué es tan discreto",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los bastidores rectangulares tradicionales que rodean todo el lateral del colín, el sistema 3P de Shad utiliza una única barra lateral en forma de L anclada en tres puntos del subchasis. La maleta encaja directamente sobre los tetones de goma y se bloquea con un giro de llave que acciona el pestillo inferior.",
+        "Este diseño ahorra alrededor de dos kilos de hierro respecto a un marco tubular convencional y mantiene la línea deportiva de motos naked o sport-touring cuando circulas sin equipaje. Además, la ligera flexibilidad controlada del brazo 3P absorbe parte de las vibraciones del asfalto bacheado sin transmitir fatiga excesiva al subchasis."
+      ],
+      "bullets": [
+        "Anclaje y desanclaje completo en menos de cinco segundos con la llave.",
+        "Integración visual limpia sin grandes marcos cuadrados vacíos.",
+        "Compatible de forma cruzada con Shad SH35, SH36 y SH38X."
+      ]
+    },
+    {
+      "id": "apertura-superior-capacidad-real",
+      "heading": "Qué cabe realmente en 23 litros de apertura superior",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 23 litros pueda parecer una cifra modesta sobre el papel, la apertura superior aprovecha casi el 100% del volumen útil. Al abrir la tapa hacia arriba, no necesitas gomas interiores ni redes para sujetar el contenido: puedes colocar verticalmente un portátil de 14 pulgadas en su funda, una bolsa de aseo, un candado en U y el traje impermeable.",
+        "Donde sí hay un límite físico claro es en la anchura: sus 26,5 cm totales (descontando el grosor de las paredes y la curva aerodinámica) impiden guardar un casco integral o jet convencional. Si guardar el casco es prioritario, necesitarás acompañarlas de un baúl trasero o pasar a las SH36."
+      ],
+      "table": {
+        "caption": "Objetos cotidianos y de viaje que caben en una Shad SH23",
+        "headers": [
+          "Tipo de carga",
+          "¿Cabe en SH23?",
+          "Aprovechamiento del espacio",
+          "Observación práctica"
+        ],
+        "rows": [
+          [
+            "Portátil 13\" - 14\" + cargador",
+            "Sí (en diagonal o vertical)",
+            "Óptimo con funda de neopreno",
+            "Portátiles gruesos de 15,6\" entran muy justos"
+          ],
+          [
+            "Traje de agua + guantes + braga",
+            "Sí, sobra la mitad del hueco",
+            "Excelente",
+            "Ideal para dejar fijo en una maleta"
+          ],
+          [
+            "Zapatillas + ropa para 3 días",
+            "Sí (enrollada)",
+            "Muy bueno",
+            "Dos maletas cubren un puente de 4 días"
+          ],
+          [
+            "Casco integral o modular",
+            "No",
+            "Incompatible por anchura",
+            "Requiere Shad SH36 o top case trasero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estanqueidad-seguridad-cerradura",
+      "heading": "Estanqueidad frente a lluvia y sistema de llave unificada",
+      "level": 2,
+      "paragraphs": [
+        "El sellado de las SH23 combina un labio macho-hembra en el perímetro de la tapa con una junta elástica continua que comprime al cerrar el pestillo. En lluvia intensa de autopista o lavado con manguera sin apuntar directamente a presión a la bisagra, el interior permanece seco sin recurrir a bolsas estancas adicionales.",
+        "Un detalle muy agradecido en la caja es que Shad incluye un tercer bombín de cerradura adicional junto con las dos maletas. Si ya tienes o compras un baúl trasero de la marca (como un SH47 o SH58X), puedes cambiar el bombín del baúl en diez minutos para abrir todo el equipaje de la moto con una única llave."
+      ],
+      "callout": {
+        "label": "Consejo de montaje del bombín",
+        "text": "Antes de instalar el tercer bombín en tu baúl, lubrica ligeramente los pasadores con polvo de grafito o espray seco de silicona (nunca grasa espesa que atrape polvo) para que el giro de la llave sea suave."
+      }
+    },
+    {
+      "id": "aerodinamica-anchura-ciudad",
+      "heading": "Comportamiento dinámico: ciudad, curvas y autopista",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de motos de cilindrada media (como Yamaha Tracer 7, Kawasaki Versys 650, Honda NC750X o CB500X), el conjunto de las dos Shad SH23 montadas se queda entre 86 y 92 cm de anchura total de extremo a extremo. Eso significa que siguen siendo iguales o más estrechas que los retrovisores y el manillar.",
+        "En autopista a 120-130 km/h apenas generan resistencia aerodinámica ni oscilaciones en la dirección delantera, incluso yendo completamente cargadas a 5 kg por lado. No sufren el típico flameo de las alforjas textiles y mantienen el centro de gravedad bajo respecto a un baúl alto."
+      ]
+    },
+    {
+      "id": "accesorios-bolsas-interiores",
+      "heading": "Bolsas interiores y personalización de tapas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las SH23 se desmontan rápido del soporte 3P, en viajes con hotel diario resulta cómodo usar unas bolsas interiores textiles específicas (como las Shad X0IB47 o bolsas universales compactas de 20L). Así dejas las maletas rígidas cerradas en la moto y subes a la habitación únicamente con las bolsas limpias.",
+        "Por fuera, las SH23 se comercializan habitualmente con la sobretapa en acabado efecto carbono o aluminio anodizado, pudiendo sustituir dicha placa si se raya tras un roce leve en el garaje sin tener que reemplazar toda la maleta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar las Shad SH23 frente a maletas más grandes o alforjas",
+    "paragraphs": [
+      "Las Shad SH23 son la mejor elección si usas la moto todo el año para ir a trabajar o hacer rutas de fin de semana, quieres cerrar tu equipaje con llave rígida a prueba de lluvia y odias llevar una trasera aparatosa que te impida moverte entre el tráfico urbano.",
+      "Si tu objetivo principal es viajar dos personas durante diez días o necesitas guardar obligatoriamente los cascos dentro de las maletas laterales, da el salto directamente a las Shad SH36 sobre el mismo herraje 3P; y si no quieres instalar ningún soporte metálico fijo en tu moto, unas alforjas blandas universales serán más económicas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El precio de las Shad SH23 incluye los soportes 3P para mi moto?",
+      "answer": "No. Salvo ofertas concretas de paquetes completos en tienda, la caja de las Shad SH23 incluye únicamente las dos maletas, dos llaves y un tercer bombín de repuesto. El kit de fijación 3P System debe comprarse aparte buscando la referencia exacta de tu marca, modelo y año de moto."
+    },
+    {
+      "question": "¿Puedo abrir las Shad SH23 si tengo montado un baúl trasero ancho?",
+      "answer": "Sí. Su tapa abre hacia arriba pivotando hacia el exterior o hacia delante según el ángulo del colín, y está diseñada para no chocar con los baúles traseros Shad montados en parrilla estándar."
+    },
+    {
+      "question": "¿Son compatibles las Shad SH23 con herrajes Givi Monokey?",
+      "answer": "No son compatibles. Cada marca utiliza un patrón de anclaje propio: las SH23 solo encajan en soportes Shad 3P System, mientras que para herrajes Givi necesitarás modelos como las Givi E22N."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

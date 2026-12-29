@@ -1,0 +1,291 @@
+{
+  "id": 204,
+  "slug": "oxford-q4r-m15r-bolsa-deposito-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Oxford M15R y Q4R Tank Bag: Análisis de Imanes y Quick Release",
+  "metaDescription": "Análisis de Oxford M15R: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Oxford Q4R en Amazon ES y USA.",
+  "primaryKeyword": "oxford m15r q4r tank bag opiniones",
+  "secondaryKeywords": [
+    "oxford m15r",
+    "oxford q4r",
+    "givi ea106b",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en oxford m15r q4r tank bag opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Oxford M15R",
+    "Oxford Q4R",
+    "Givi EA106B"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "15L (M15R) / 4L (Q4R)",
+    "material": "Nylon Ripstop 420D resistente a desgarros",
+    "mountSystem": "Imanes + correa tija (M15R) / Anillo rápido QR (Q4R)",
+    "waterproofRating": "Funda de lluvia incluida + forro interno estanco",
+    "maxLoadKg": "3 - 5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bolsas sobredepósito Oxford M15R y Q4R representan dos enfoques opuestos dentro de la gama Lifetime Luggage de la marca británica. La M15R ofrece 15 litros con fijación magnética clásica para depósitos metálicos y conversión a mochila, mientras que la Q4R apuesta por 4 litros compactos con sistema Quick Release al tapón del depósito, ideal para motos modernas con cubiertas plásticas sin rayar la pintura.",
+  "comparisonTable": {
+    "caption": "Oxford M15R frente a Oxford Q4R y Givi EA106B",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Sistema de fijación",
+      "¿Sirve en depósito de plástico?",
+      "Protección lluvia",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Oxford M15R",
+        "15 litros",
+        "Imanes + correa seguridad a tija",
+        "No (solo acero magnético)",
+        "Funda impermeable + forro interno",
+        "75€ - 95€"
+      ],
+      [
+        "Oxford Q4R",
+        "4 litros",
+        "Anillo rápido QR al tapón",
+        "Sí (universal según anillo)",
+        "Funda impermeable + cremalleras estancas",
+        "70€ - 90€ (+ anillo aparte)"
+      ],
+      [
+        "Givi EA106B",
+        "6 litros",
+        "2 imanes + 4 correas incluidas",
+        "Sí (usando las 4 correas)",
+        "Funda de lluvia fluorescente",
+        "48€ - 62€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oxford M15R",
+      "badge": "Mejor bolsa magnética de viaje medio",
+      "bestFor": "Motos con depósito metálico que buscan 15 litros versátiles sin instalar anillos en el tapón",
+      "category": "Bolsa sobredepósito magnética",
+      "capacitySpec": "15 litros",
+      "materialSpec": "Nylon Ripstop 420D ligero y resistente",
+      "mountSpec": "Alas magnéticas de alta potencia + correa obligatoria a la pipa de dirección",
+      "waterproofSpec": "Forro interno impermeable extraíble + funda exterior de lluvia",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Portamapas transparente superior con bolsillo para smartphone o navegador",
+        "Conversión rápida en mochila con base acolchada oculta",
+        "Salida eléctrica protegida para cable de carga USB y bolsillo para llaves"
+      ],
+      "pros": [
+        "Imanes muy potentes que no se mueven ni en autovía",
+        "Incluye forro interior estanco además de la funda exterior transparente",
+        "Capacidad real de 15L suficiente para cámara, guantes extra, agua y chubasquero"
+      ],
+      "cons": [
+        "No sirve para depósitos de aluminio o cubiertas plásticas (MT-07, BMW GS modernas, etc.)",
+        "Hay que vigilar la limpieza de la base para no rayar el barniz con polvo metálico"
+      ],
+      "analysis": "La Oxford M15R es una veterana muy apreciada porque resuelve en un solo producto la ruta de fin de semana y el desplazamiento diario. Sus 15 litros no estorban la visión del cuadro de instrumentos en la mayoría de naked y sport-touring, y al llegar a destino se desmonta en dos segundos tirando de las alas magnéticas para colgarla como mochila.",
+      "queryES": "Oxford M15R bolsa deposito",
+      "queryUS": "Oxford M15R magnetic tank bag"
+    },
+    {
+      "name": "Oxford Q4R",
+      "badge": "Mejor compacta Quick Release sin contacto",
+      "bestFor": "Motoristas con depósito de plástico o pintura delicada que solo llevan lo esencial del día",
+      "category": "Bolsa sobredepósito Quick Release",
+      "capacitySpec": "4 litros",
+      "materialSpec": "Nylon Ripstop 420D con cuerpo semirrígido moldeado",
+      "mountSpec": "Sistema Oxford Quick Release al anillo del tapón de combustible",
+      "waterproofSpec": "Cremalleras resistentes al agua + funda impermeable incluida",
+      "priceRange": "70€ - 90€",
+      "keySpecs": [
+        "Cero contacto con la pintura del depósito: queda flotando sobre el anillo",
+        "Bolsillo superior para móvil / GPS y puerto para cable USB",
+        "Liberación en un segundo tirando de la cinta frontal"
+      ],
+      "pros": [
+        "Compatible con depósitos de plástico, fibra o aluminio mediante anillo específico",
+        "Imposible rayar la laca del depósito al quitarla y ponerla en gasolineras"
+      ],
+      "cons": [
+        "El adaptador metálico del tapón (QR Tank Ring) se vende por separado",
+        "4 litros solo dan para móvil, cartera, llaves, gafas y un botellín pequeño"
+      ],
+      "analysis": "La Oxford Q4R es la solución limpia para motos modernas donde los imanes no pegan. Con 4 litros no sustituye a un baúl ni a una bolsa trasera, pero resulta comodísima para tener peajes, documentación, powerbank y gafas a mano sin tocar el manillar al girar.",
+      "queryES": "Oxford Q4R tank bag",
+      "queryUS": "Oxford Q4R quick release tank bag"
+    },
+    {
+      "name": "Givi EA106B",
+      "badge": "Alternativa económica mixta (imanes + correas)",
+      "bestFor": "Presupuestos ajustados que necesitan una bolsa pequeña válida para metal o plástico",
+      "category": "Bolsa sobredepósito compacta",
+      "capacitySpec": "6 litros",
+      "materialSpec": "Poliéster 600D PU con inserciones reflectantes",
+      "mountSpec": "2 imanes extraíbles + 4 correas con hebilla rápida",
+      "waterproofSpec": "Funda impermeable amarillo flúor incluida",
+      "priceRange": "48€ - 62€",
+      "keySpecs": [
+        "Funciona tanto en depósitos metálicos (imanes) como plásticos (correas)",
+        "Bolsillo superior transparente para smartphone",
+        "Base antideslizante y bandolera de transporte"
+      ],
+      "pros": [
+        "Muy económica y lista para usar sin comprar anillos adicionales",
+        "Tamaño intermedio de 6L muy equilibrado para salidas de un día"
+      ],
+      "cons": [
+        "Si usas correas en depósito plástico, repostar lleva más tiempo que con el QR de Oxford",
+        "Acabados textiles más básicos que la serie Ripstop de Oxford"
+      ],
+      "analysis": "Si dudas entre sistema magnético o anclaje al tapón y no quieres gastar en un anillo específico, la Givi EA106B resuelve la papeleta por unos 55 euros gracias a su doble sistema de imanes y correas.",
+      "queryES": "Givi EA106B bolsa deposito",
+      "queryUS": "Givi EA106B tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "imanes-vs-quick-release",
+      "heading": "Imanes (M15R) vs Quick Release (Q4R): qué sistema conviene a tu moto",
+      "level": 2,
+      "paragraphs": [
+        "La primera comprobación antes de elegir entre la M15R y la Q4R es tan sencilla como acercar un imán de nevera a la parte superior de tu depósito. Muchas motos actuales —incluidas Yamaha MT-07, Honda CB650R con tapas laterales o BMW GS— esconden el depósito real bajo carcasas de plástico donde los imanes no tienen agarre.",
+        "Si tu depósito es de acero, la M15R ofrece más del triple de capacidad sin instalar nada permanente en el tapón de gasolina. Si es de plástico o te obsesiona mantener la pintura impoluta sin microrayaduras por polvo atrapado bajo la base, el sistema Quick Release de la Q4R suspende la bolsa unos milímetros en el aire."
+      ],
+      "bullets": [
+        "Magnética (M15R): sin piezas atornilladas en la moto, fácil de pasar de una moto clásica a otra.",
+        "Quick Release (Q4R): repostajes ultrarrápidos y cero rozamiento contra el barniz.",
+        "Correa de seguridad a la tija: obligatoria siempre en bolsas magnéticas para evitar sustos con viento lateral."
+      ],
+      "callout": {
+        "label": "Cuidado de la pintura",
+        "text": "Antes de apoyar cualquier bolsa magnética, pasa la mano o un paño de microfibra por la base de goma y por el depósito; una sola mota metálica o grano de arena actúa como lija con las vibraciones."
+      }
+    },
+    {
+      "id": "capacidad-15l-vs-4l",
+      "heading": "Uso real de 15 litros frente a 4 litros en ruta y ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Quince litros en la Oxford M15R equivalen aproximadamente al volumen de una mochila urbana mediana: puedes llevar un impermeable de dos piezas, guantes de repuesto, botella de agua de 1 litro, cámara réflex compacta, candado de disco y documentación.",
+        "En cambio, los 4 litros de la Q4R están pensados estrictamente como guantera portátil: móvil, cartera, llaves, gafas de sol, pañuelos y una batería externa conectada por el pasacables frontal. A cambio, la Q4R jamás molesta al piloto en conducción deportiva ni al girar el manillar en maniobras en parado."
+      ],
+      "table": {
+        "caption": "Qué cabe realmente en la Oxford M15R frente a la Oxford Q4R",
+        "headers": [
+          "Artículo habitual",
+          "Oxford M15R (15L)",
+          "Oxford Q4R (4L)"
+        ],
+        "rows": [
+          [
+            "Móvil, cartera, llaves y gafas",
+            "Sí, con mucho margen",
+            "Sí, encaje perfecto"
+          ],
+          [
+            "Traje de agua + guantes extra",
+            "Sí, sin problemas",
+            "No, ocupa todo el volumen"
+          ],
+          [
+            "Cámara mirrorless / réflex compacta",
+            "Sí, bien acolchada",
+            "Muy justa o imposible"
+          ],
+          [
+            "Interferencia con manillar deportivo",
+            "Posible en semimanillares cerrados",
+            "Prácticamente nula"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ergonomia-manillar-visibilidad",
+      "heading": "Comprobación de giro de manillar, claxon y lectura del cuadro",
+      "level": 2,
+      "paragraphs": [
+        "En motos deportivas o naked con postura algo adelantada, una bolsa de 15 litros colocada demasiado atrás puede chocar con tu pecho al frenar o pulsar el botón del claxon y los intermitentes al girar el manillar hasta el tope en parado.",
+        "La ventaja de la Q4R es que, además de ser muy baja, su base permite regular ligeramente la posición del anclaje respecto al tapón antes de apretar los tornillos. En la M15R puedes desplazarla unos centímetros hacia adelante o atrás, siempre que las alas magnéticas apoyen planas sobre el metal."
+      ],
+      "bullets": [
+        "Gira el manillar a izquierda y derecha antes de arrancar por primera vez con la bolsa puesta.",
+        "Comprueba que ves los testigos de intermitentes, reserva y temperatura en la pantalla TFT.",
+        "En la Q4R, asegúrate de que el adaptador del tapón coincide con el número de tornillos de tu moto."
+      ]
+    },
+    {
+      "id": "impermeabilidad-ripstop-fundas",
+      "heading": "Construcción Ripstop 420D e impermeabilidad real bajo lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Ambas bolsas utilizan Nylon Ripstop 420D, un tejido ligero con trama antidesgarro que soporta bien la abrasión diaria y el sol. Sin embargo, las cremalleras textiles no son estancas por sí solas ante un aguacero sostenido.",
+        "Oxford lo resuelve de forma muy eficaz en la M15R incluyendo un forro interior impermeable extraíble además de la funda de lluvia exterior transparente. En la Q4R la estructura moldeada repele bien la llovizna, pero conviene colocar la funda incluida si arrecia el temporal."
+      ],
+      "callout": {
+        "label": "Bolsillo para móvil",
+        "text": "Bajo sol directo de verano, guardar el teléfono dentro del bolsillo transparente superior mientras carga por USB puede provocar sobrecalentamiento y apagado térmico; úsalo mejor en días frescos o con la pantalla apagada."
+      }
+    },
+    {
+      "id": "durabilidad-garantia-oxford",
+      "heading": "Detalles prácticos: conversión a mochila, pasacables y durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Un punto fuerte de la M15R es su base acolchada con correas escamoteables para llevarla a la espalda al bajarte de la moto, algo muy práctico en escapadas turísticas donde no quieres dejar nada encima del depósito.",
+        "Las cremalleras de ambos modelos cuentan con tiradores grandes preparados para usarlos con guantes de invierno, y los acabados de Oxford suelen aguantar años de uso intensivo sin que se descose el ribete."
+      ],
+      "bullets": [
+        "Pasacables delantero protegido para conectar un powerbank interno o toma DIN/USB del manillar.",
+        "Ribetes reflectantes laterales que aumentan la visibilidad nocturna en cruces.",
+        "Asa superior robusta en ambos modelos para llevarlas en la mano al repostar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿M15R, Q4R o Givi EA106B?",
+    "paragraphs": [
+      "Elige la Oxford M15R si tu moto tiene depósito metálico y necesitas capacidad real para escapadas de un día o fin de semana sin complicarte con herrajes. Recuerda pasar siempre la correa de seguridad por la tija de dirección.",
+      "Elige la Oxford Q4R si buscas máxima comodidad en repostajes, tu depósito es de plástico o quieres llevar únicamente lo imprescindible (móvil, cartera, llaves, peajes) sin riesgo de rayar el depósito. Asegúrate de añadir a la cesta el anillo Quick Release específico de tu marca y modelo de moto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Oxford Q4R incluye el anillo para el tapón de gasolina?",
+      "answer": "No. La bolsa Oxford Q4R viene con el mecanismo inferior acoplado en la bolsa, pero el anillo metálico específico que se atornilla al tapón de tu moto (Oxford QR Tank Ring) se compra por separado según marca y número de tornillos."
+    },
+    {
+      "question": "¿Puedo usar la Oxford M15R en una moto con depósito de plástico?",
+      "answer": "No de forma segura mediante imanes, ya que necesita chapa de acero para adherirse. Si tu moto tiene cubiertas de plástico sobre el depósito, elige la Oxford Q4R con anillo al tapón o la Givi EA106B con sus 4 correas."
+    },
+    {
+      "question": "¿Se despegan los imanes de la Oxford M15R a velocidad de autopista?",
+      "answer": "Si las alas apoyan planas sobre metal limpio y llevas la correa frontal atada a la pipa de dirección, no se mueve incluso con viento fuerte. Nunca circules sin atar la correa de seguridad delantera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

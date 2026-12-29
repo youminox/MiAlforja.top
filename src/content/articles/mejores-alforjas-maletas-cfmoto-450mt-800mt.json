@@ -1,0 +1,321 @@
+{
+  "id": 304,
+  "slug": "mejores-alforjas-maletas-cfmoto-450mt-800mt",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Mejores Alforjas Impermeables y Baúles para CFMoto 450MT y 800MT",
+  "metaDescription": "Guía de alforjas cfmoto 450mt 800mt: comparamos Rhinowalk 48L, Kriega US-20 Drypack y las mejores opciones en Amazon España y USA.",
+  "primaryKeyword": "alforjas cfmoto 450mt 800mt",
+  "secondaryKeywords": [
+    "rhinowalk 48l",
+    "kriega us-20 drypack",
+    "shad terra tr40",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en alforjas cfmoto 450mt 800mt con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Rhinowalk 48L",
+    "Kriega US-20 Drypack",
+    "Shad Terra TR40",
+    "Givi Outback EVO 58"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "20L a 64L (alforjas) + 58L (baúl)",
+    "material": "TPU / Cordura 1000D / Aluminio 1,5 mm",
+    "mountSystem": "Correas al colín / Herrajes 4P / Monokey",
+    "waterproofRating": "IPX5 / IPX6 / Junta hermética",
+    "maxLoadKg": "10 kg por lado / 10 kg en parrilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "9 min",
+  "wordCount": 1868,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La CFMoto 450MT y la 800MT admiten configuraciones de equipaje muy distintas por su peso y enfoque. Para la ligera 450MT, lo más acertado son alforjas blandas impermeables sin herrajes pesados —como las Rhinowalk 48L con placa anticalor para el escape elevado o una bolsa trasera Kriega US-20 Drypack—; si prefieres seguridad con llave o viajas en pareja en la 800MT, las Shad Terra TR40 o un baúl Givi Outback EVO 58 son la combinación más sólida.",
+  "comparisonTable": {
+    "caption": "Comparativa de equipaje recomendado para CFMoto 450MT y 800MT",
+    "headers": [
+      "Modelo",
+      "Tipo de equipaje",
+      "Moto ideal",
+      "Requiere herrajes",
+      "Capacidad"
+    ],
+    "rows": [
+      [
+        "Rhinowalk 48L",
+        "Alforjas blandas de sillín",
+        "450MT y 800MT",
+        "No (incluye protector escape)",
+        "48 litros (24L + 24L)"
+      ],
+      [
+        "Kriega US-20 Drypack",
+        "Bolsa trasera / sillín modular",
+        "450MT (off-road ligero)",
+        "No (cinchas al subchasis)",
+        "20 litros (ampliable)"
+      ],
+      [
+        "Shad Terra TR40",
+        "Alforjas semirrígidas con llave",
+        "450MT y 800MT",
+        "Sí (Shad 4P System)",
+        "64 litros (32L + 32L)"
+      ],
+      [
+        "Givi Outback EVO 58",
+        "Baúl trasero de aluminio",
+        "800MT (viajes a dúo)",
+        "Sí (Monokey + soporte SR)",
+        "58 litros (2 cascos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rhinowalk 48L",
+      "badge": "Mejor calidad-precio para 450MT",
+      "bestFor": "Propietarios de CFMoto 450MT que buscan alforjas impermeables sin gastar en herrajes metálicos",
+      "category": "Alforjas blandas impermeables",
+      "capacitySpec": "48 litros totales (24L por lado)",
+      "materialSpec": "Poliéster recubierto de TPU impermeable con refuerzo antidesgarro",
+      "mountSpec": "Correas cruzadas sobre/bajo asiento + placa anticalor incluida",
+      "waterproofSpec": "Bolsas interiores estancas extraíbles + cierre roll-top",
+      "priceRange": "115€ - 145€",
+      "keySpecs": [
+        "Incluye escudo térmico metálico para proteger el lado del escape elevado de la 450MT",
+        "Estructura con paneles semirrígidos que evitan que la bolsa entre hacia la rueda",
+        "Anclaje rápido sin necesidad de soportes laterales de acero",
+        "Permite comprimir el volumen cuando viajas con poca carga"
+      ],
+      "pros": [
+        "Ahorras más de 200€ en herrajes laterales y mantienes la moto ligera en tierra",
+        "Estanqueidad real en días de lluvia intensa y pasos de agua"
+      ],
+      "cons": [
+        "En el lado derecho de la 450MT debes colocar con cuidado el protector térmico",
+        "Sin cerradura antirrobo para dejar la moto aparcada en ciudad"
+      ],
+      "analysis": "La CFMoto 450MT brilla por su ligereza y agilidad en pistas, y colgarle 12 kilos de herrajes de acero y maletas de aluminio arruinaría buena parte de su carácter. Las Rhinowalk 48L encajan como un guante en su colín estrecho, dejan libre el asiento del piloto para moverse de pie y resuelven el problema del escape elevado derecho gracias al deflector térmico incluido en la caja.",
+      "queryES": "Rhinowalk alforjas moto 48L",
+      "queryUS": "Rhinowalk motorcycle saddlebags 48L"
+    },
+    {
+      "name": "Kriega US-20 Drypack",
+      "badge": "Referencia modular para trail ligero",
+      "bestFor": "Salidas TET, enduro-trail y rutas de 1 a 3 días en CFMoto 450MT sin alforjas laterales",
+      "category": "Bolsa de sillín impermeable",
+      "capacitySpec": "20 litros (ampliable acoplando US-10 o US-5)",
+      "materialSpec": "Cordura 420D Lite + Hypalon de alta resistencia",
+      "mountSpec": "4 lazos de sujeción bajo el asiento al subchasis",
+      "waterproofSpec": "Forro interior blanco 100% impermeable y lavable",
+      "priceRange": "130€ - 155€",
+      "keySpecs": [
+        "Se fija a la parrilla trasera o al asiento del pasajero sin herrajes laterales",
+        "Sistema modular: permite añadir bolsas US-10 encima o en los laterales",
+        "Ganchos de aleación aeronáutica que no se parten con las vibraciones",
+        "Incluye correa de hombro para usarla como bolsa de viaje al bajar de la moto"
+      ],
+      "pros": [
+        "Anchura cero añadida: pasas por senderos estrechos sin enganchar las piernas",
+        "Garantía de larga duración y resistencia extrema al polvo y barro"
+      ],
+      "cons": [
+        "Capacidad limitada a 20L si viajas más de un fin de semana largo",
+        "Precio por litro superior al de opciones de PVC"
+      ],
+      "analysis": "Si usas la CFMoto 450MT para explorar caminos técnicos y no necesitas llevar equipaje voluminoso, montar una Kriega US-20 Drypack sobre el colín o la parrilla trasera es la configuración más limpia posible. Conservas intacta la estrechez trasera de la moto, no añades peso suspendido detrás del piloto y tienes la opción de escalar a 30 o 40 litros más adelante añadiendo módulos laterales.",
+      "queryES": "Kriega US-20 Drypack",
+      "queryUS": "Kriega US-20 Drypack"
+    },
+    {
+      "name": "Shad Terra TR40",
+      "badge": "Mejor equilibrio blando con llave",
+      "bestFor": "Rutas mixtas asfalto-tierra en CFMoto 800MT o 450MT cuando necesitas bloquear las alforjas al herraje",
+      "category": "Alforjas adventure con herraje 4P",
+      "capacitySpec": "64 litros totales (32L + 32L)",
+      "materialSpec": "Poliéster ultra resistente anti-UV (1500 horas) + refuerzos TPU",
+      "mountSpec": "Herraje lateral Shad 4P System específico con doble cierre de llave",
+      "waterproofSpec": "Bolsas interiores impermeables incluidas",
+      "priceRange": "390€ - 450€ (bolsas)",
+      "keySpecs": [
+        "Sistema Double Locking que fija la alforja al marco 4P y cierra el acceso con llave",
+        "Cinchas de compresión laterales para estabilizar la carga en pista",
+        "Mucho más ligeras y seguras para los tobillos que unas maletas de aluminio",
+        "Capacidad real de 32L por lado con boca amplia de carga superior"
+      ],
+      "pros": [
+        "Combinan la seguridad de un anclaje con llave con la absorción de golpes del textil",
+        "El herraje 4P de Shad es muy rígido y compatible también con maletas Terra de aluminio"
+      ],
+      "cons": [
+        "El kit completo (alforjas + herrajes 4P) eleva el presupuesto total",
+        "En la 450MT ensanchan más la parte trasera que unas alforjas pegadas al colín"
+      ],
+      "analysis": "Las Shad Terra TR40 son la respuesta ideal para quien viaja en la CFMoto 800MT (o hace grandes rutas con la 450MT) y quiere la seguridad de dejar el equipaje cerrado con llave sin sufrir el peso ni el riesgo de lesión en el tobillo del aluminio rígido. Su placa de montaje trasera encaja en segundos sobre el bastidor tubular 4P.",
+      "queryES": "Shad Terra TR40 alforjas",
+      "queryUS": "Shad Terra TR40 saddlebags"
+    },
+    {
+      "name": "Givi Outback EVO 58",
+      "badge": "Máxima capacidad trasera para 800MT",
+      "bestFor": "CFMoto 800MT Touring/Explore en viajes en pareja que exigen guardar dos cascos bajo llave",
+      "category": "Baúl trasero de aluminio",
+      "capacitySpec": "58 litros",
+      "materialSpec": "Aluminio natural o negro anodizado de 1,5 mm",
+      "mountSpec": "Parrilla Givi Monokey (M5, M7, M8 o M9) + soporte específico",
+      "waterproofSpec": "Sellado hermético con junta perimetral y bisagras reforzadas",
+      "priceRange": "460€ - 540€",
+      "keySpecs": [
+        "Aloja dos cascos integrales o modulares con holgura",
+        "Tapa con 4 pasadores metálicos para atar bultos ligeros adicionales",
+        "Esquineras de polímero sustituibles y cerradura Security Lock",
+        "Sistema de rotación y fricción regulable en las bisagras de la tapa"
+      ],
+      "pros": [
+        "Seguridad antirrobo real para cascos, electrónica y documentación en paradas urbanas",
+        "Estética adventure imponente que encaja con las proporciones de la 800MT"
+      ],
+      "cons": [
+        "Demasiado grande y pesado para el subchasis y la ligereza de la 450MT en off-road",
+        "Requiere parrilla Monokey y soporte trasero específico para tu CFMoto"
+      ],
+      "analysis": "Mientras la 450MT pide equipaje blando y ligero, la CFMoto 800MT tiene chasis, par motor y distancia entre ejes de sobra para mover un baúl grande como el Givi Trekker Outback EVO 58. Es la pieza central perfecta para viajar a dúo por carretera y pistas fáciles, permitiendo dejar los dos cascos cerrados bajo llave al bajar a comer.",
+      "queryES": "Givi Trekker Outback EVO 58",
+      "queryUS": "Givi Trekker Outback EVO 58"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-450mt-vs-800mt-equipaje",
+      "heading": "CFMoto 450MT vs 800MT: por qué no deben llevar el mismo equipaje",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten apellido MT, son dos motos completamente distintas a la hora de cargarlas. La CFMoto 450MT pesa unos 175 kg en seco y monta un bicilíndrico de 44 CV pensado para trail técnico y off-road ágil; añadirle 20 kilos de herrajes y maletas de aluminio dispara la inercia en tierra y castiga el amortiguador trasero.",
+        "La CFMoto 800MT, en cambio, supera los 220 kg en orden de marcha, ofrece 95 CV y cuenta con un subchasis largo preparado para pasajero y maletas rígidas. Por eso, en la 450MT conviene priorizar alforjas blandas sin herrajes o bolsas modulares ligeras, mientras que la 800MT aprovecha sin despeinarse sistemas con bastidor 4P o baúles de 58 litros."
+      ],
+      "bullets": [
+        "CFMoto 450MT: carga total recomendada en ruta off-road entre 8 y 14 kg en equipaje blando.",
+        "CFMoto 800MT: soporta kits completos de 3 maletas o alforjas con herraje + pasajero.",
+        "En ambos modelos conviene revisar la precarga del amortiguador trasero tras cargar."
+      ]
+    },
+    {
+      "id": "escape-elevado-450mt-proteccion",
+      "heading": "El punto crítico en la 450MT: cómo proteger las alforjas del escape elevado",
+      "level": 2,
+      "paragraphs": [
+        "La CFMoto 450MT monta un silenciador elevado en el lado derecho que queda muy próximo al paso natural de cualquier alforja de correas. Si apoyas una bolsa de PVC o Cordura directamente sobre el protector del escape, el calor acumulado acabará fundiendo la lona o deformando la costura.",
+        "Si eliges alforjas sin herrajes como las Rhinowalk 48L, instala obligatoriamente la placa metálica deflectora de calor incluida en la abrazadera del escape (o un protector tipo Giant Loop Heat Shield) dejando al menos 2 cm de cámara de aire entre el escape y la alforja derecha."
+      ],
+      "callout": {
+        "label": "Regla de montaje en 450MT",
+        "text": "Antes de salir de viaje, deja la moto al ralentí 10 minutos con las alforjas puestas y comprueba con la mano que el lateral derecho de la bolsa no supere una temperatura tibia."
+      }
+    },
+    {
+      "id": "herrajes-4p-monokey-800mt",
+      "heading": "Herrajes compatibles en CFMoto 450MT y 800MT (Shad 4P y Givi Monokey)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Shad como Givi disponen de catálogos específicos de fijaciones para la familia MT de CFMoto. En la 800MT, el soporte lateral Shad 4P System es especialmente práctico porque admite tanto las maletas rígidas de aluminio Terra (TR36/TR47) como las alforjas semirrígidas Terra TR40 con llave.",
+        "Si prefieres el ecosistema Givi para montar un baúl Outback EVO 58 en la 800MT, recuerda que necesitas el soporte trasero metálico específico para el año de tu moto más la parrilla Monokey (de aluminio M8/M9 si vas a hacer pistas, o nylon M5/M7 para uso asfáltico)."
+      ],
+      "table": {
+        "caption": "Configuración recomendada según tipo de viaje",
+        "headers": [
+          "Escenario de uso",
+          "Moto",
+          "Kit recomendado",
+          "Peso añadido en vacío"
+        ],
+        "rows": [
+          [
+            "TET / Off-road 2-4 días",
+            "CFMoto 450MT",
+            "Kriega US-20 Drypack (+ US-10)",
+            "1,1 kg"
+          ],
+          [
+            "Viaje trail económico 1 semana",
+            "CFMoto 450MT",
+            "Rhinowalk 48L con deflector térmico",
+            "3,8 kg"
+          ],
+          [
+            "Mototurismo mixto con seguridad",
+            "450MT / 800MT",
+            "Shad Terra TR40 + herraje 4P",
+            "8,5 kg aprox."
+          ],
+          [
+            "Gran turismo en pareja por asfalto",
+            "CFMoto 800MT",
+            "Givi Outback EVO 58 + maletas laterales",
+            "15 - 18 kg aprox."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bolsas-defensa-sobredeposito",
+      "heading": "Complementos clave: bolsa sobredepósito y bolsas de defensas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la 450MT como la 800MT cuentan con defensas laterales o accesorios tubulares donde añadir bolsas delanteras de 6 a 8 litros para repartir el peso del kit antipinchazos y el traje de lluvia.",
+        "En el depósito, ten en cuenta que la CFMoto 450MT y la 800MT llevan tapas plásticas rodeando el tapón, por lo que no sirven las bolsas de imanes. Necesitarás una bolsa de anillo rápido específico (Tanklock o Click System) o una bolsa compacta de correas que no estorbe al ponerte de pie sobre las estriberas."
+      ],
+      "bullets": [
+        "En la 450MT evita bolsas sobredepósito altas si mides menos de 1,75 m y conduces de pie en campo.",
+        "Coloca las herramientas pesadas (desmontables, llaves, compresor) lo más abajo y centradas posible.",
+        "Usa siempre bolsas interiores impermeables aunque la maleta sea de aluminio."
+      ]
+    },
+    {
+      "id": "suspension-presiones-carga",
+      "heading": "Ajuste rápido de precarga tras montar el equipaje",
+      "level": 2,
+      "paragraphs": [
+        "La CFMoto 450MT permite regular la precarga del amortiguador trasero mediante llave de gancho, mientras que la 800MT Touring facilita el ajuste según versión. Si cargas más de 15 kilos detrás del piloto, cierra varios puntos de precarga para que la moto no se hunda de atrás y no pierda precisión en la rueda delantera.",
+        "También conviene subir entre 0,2 y 0,3 bar la presión del neumático trasero cuando viajes cargado por asfalto, volviendo a tu presión de campo habitual al entrar en pistas de tierra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de equipaje comprar para tu CFMoto 450MT o 800MT",
+    "paragraphs": [
+      "Si tienes una CFMoto 450MT y buscas mantener su esencia ligera para pistas y viajes de aventura sin gastar una fortuna, la combinación ganadora en Amazon son las alforjas Rhinowalk 48L (con su protector térmico bien montado en el escape) o la modularidad indestructible de una Kriega US-20 Drypack para salidas cortas.",
+      "Si conduces una CFMoto 800MT —o haces viajes largos por Europa y Marruecos donde necesitas dejar la moto aparcada con seguridad—, apuesta por las Shad Terra TR40 con herraje 4P si pisas tierra con frecuencia, o por el baúl Givi Outback EVO 58 si viajas acompañado y quieres guardar dos cascos bajo llave."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se queman las alforjas blandas en la CFMoto 450MT por el escape alto?",
+      "answer": "Pueden quemarse si tocan directamente la salida del silencioso. Para evitarlo, debes instalar el deflector metálico anticalor incluido en kits como el Rhinowalk 48L o montar un escudo térmico adicional en el escape dejando separación suficiente."
+    },
+    {
+      "question": "¿Merece la pena montar maletas de aluminio de 58L en la CFMoto 450MT?",
+      "answer": "Para uso exclusivamente asfáltico es posible respetando el límite de peso de la parrilla (normalmente 5-10 kg), pero en conducción trail/off-road un baúl de 58L más herrajes añade demasiado peso alto detrás del eje trasero y reduce la agilidad de la moto."
+    },
+    {
+      "question": "¿Las bolsas sobredepósito de imanes sirven para la CFMoto 450MT o 800MT?",
+      "answer": "No. Ambas motos tienen cubiertas exteriores de plástico en la zona del depósito, por lo que los imanes no se adhieren. Debes optar por sistemas de anillo rápido atornillado al tapón o bolsas de correas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-alforjas-moto-calidad-precio"
+  ]
+}

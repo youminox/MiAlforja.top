@@ -1,0 +1,234 @@
+{
+  "id": 82,
+  "slug": "anchura-total-moto-maletas-laterales-filtrar-trafico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Anchura Total con Maletas Laterales: Trucos para Calcular Espacios en Tráfico",
+  "metaDescription": "Guía práctica sobre anchura maletas laterales moto trafico: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "anchura maletas laterales moto trafico",
+  "secondaryKeywords": [
+    "anchura maletas laterales moto trafico",
+    "givi e22n",
+    "shad sh23",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre anchura maletas laterales moto trafico",
+  "amazonBrandsModels": [
+    "Givi E22N",
+    "Shad SH23"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "44L - 46L (maletas estrechas)",
+    "material": "Polipropileno / aluminio perfilado",
+    "mountSystem": "Monokey / 3P System estrecho",
+    "waterproofRating": "Sellado en tapa",
+    "maxLoadKg": "5 a 10 kg por lado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de oro para circular entre coches sin golpes con maletas laterales es que la anchura trasera total no supere la distancia entre los extremos de tus espejos retrovisores (habitualmente entre 82 y 92 cm en motos naked y trail). Mientras un juego de aluminio adventure de 45L+37L puede alcanzar los 102-108 cm, maletas estrechas de carga superior como las Givi E22N o Shad SH23 mantienen el ancho por debajo de los 85 cm.",
+  "comparisonTable": {
+    "caption": "Anchura total aproximada de la moto según el tipo de maleta lateral instalada",
+    "headers": [
+      "Configuración de equipaje",
+      "Ancho por maleta",
+      "Anchura total estimada",
+      "Aptitud para tráfico urbano"
+    ],
+    "rows": [
+      [
+        "Moto naked / trail sin maletas (manillar + espejos)",
+        "-",
+        "80 - 92 cm",
+        "Referencia base"
+      ],
+      [
+        "Maletas estrechas urbanas (Givi E22N / Shad SH23)",
+        "22 - 26 cm",
+        "80 - 88 cm",
+        "Excelente (pasa donde pasa el manillar)"
+      ],
+      [
+        "Maletas sport-touring curvas (Shad SH36 / Givi V37)",
+        "32 - 38 cm",
+        "92 - 98 cm",
+        "Media (requiere margen extra)"
+      ],
+      [
+        "Maletas aluminio adventure (37L - 48L)",
+        "25 - 30 cm + herraje ancho",
+        "98 - 108 cm",
+        "Limitada en atascos estrechos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi E22N",
+      "badge": "Referencia estrecha para tráfico diario",
+      "bestFor": "Motoristas que usan la moto a diario en ciudad y quieren maletas rígidas que no superen el ancho del manillar",
+      "category": "Maletas laterales estrechas Monokey",
+      "capacitySpec": "44 litros totales (22L + 22L)",
+      "materialSpec": "Tecnopolímero negro mate resistente a roces",
+      "mountSpec": "Soportes Monokey PL / PLR",
+      "waterproofSpec": "Sellado perimetral en tapa superior",
+      "priceRange": "150€ - 190€",
+      "keySpecs": [
+        "Anchura unitaria de solo 225 mm que mantiene la moto perfilada",
+        "Apertura superior para meter y sacar el portátil o el traje de agua sin que caiga nada",
+        "Muy ligeras (apenas añaden peso al tren trasero)"
+      ],
+      "pros": [
+        "Permiten filtrar tráfico casi igual que sin maletas",
+        "Precio muy económico para ser un juego rígido con llave Monokey"
+      ],
+      "cons": [
+        "No cabe ningún casco en su interior",
+        "Requieren bastidores tubulares Monokey específicos"
+      ],
+      "analysis": "Las Givi E22N son el ejemplo perfecto de cómo ganar 44 litros rígidos bajo llave sin convertir la moto en un camión. Gracias a sus 22,5 cm de fondo y a su apertura superior, la anchura total de la moto suele quedarse por debajo de los retrovisores, evitando el clásico susto de pasar delante con el manillar y enganchar atrás contra el paragolpes de un coche.",
+      "queryES": "Givi E22N maletas laterales moto",
+      "queryUS": "Givi E22N side cases"
+    },
+    {
+      "name": "Shad SH23",
+      "badge": "Alternativa compacta con herraje 3P limpio",
+      "bestFor": "Motos naked y sport-touring que buscan maletas estrechas con un soporte lateral discreto",
+      "category": "Maletas laterales compactas 3P System",
+      "capacitySpec": "46 litros totales (23L + 23L)",
+      "materialSpec": "Polipropileno reforzado con tapa aluminio o negro",
+      "mountSpec": "Shad 3P System (barra lateral en L muy pegada al colín)",
+      "waterproofSpec": "Cierre hermético superior",
+      "priceRange": "165€ - 210€",
+      "keySpecs": [
+        "Diseño de carga superior de solo 265 mm de ancho",
+        "El soporte 3P System acerca la maleta al chasis reduciendo el ancho total",
+        "Incluye bombín adicional para unificar llave con baúles Shad"
+      ],
+      "pros": [
+        "El anclaje 3P es mucho más discreto que un marco tubular rectangular",
+        "Apertura superior muy cómoda en garajes estrechos"
+      ],
+      "cons": [
+        "Solo compatibles con motos que dispongan de kit 3P System",
+        "Tampoco admiten casco en su interior"
+      ],
+      "analysis": "Frente a las Givi E22N, las Shad SH23 aportan un soporte 3P más integrado visualmente y 2 litros adicionales en el conjunto. Para quienes se mueven entre coches cada mañana hacia la oficina, ambas soluciones reducen drásticamente el riesgo de toque lateral respecto a maletas de 36 o 45 litros.",
+      "queryES": "Shad SH23 maletas laterales moto",
+      "queryUS": "Shad SH23 side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-anchura-real-moto",
+      "heading": "Cómo medir la anchura real de tu moto antes de salir a rodar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos motoristas suman el ancho de catálogo de las dos maletas, pero olvidan la separación del herraje lateral para librar el escape. En motos trail con silenciador ancho, el soporte derecho sobresale varios centímetros respecto al subchasis.",
+        "Para medirlo con precisión, cuelga dos plomadas desde el borde exterior de cada maleta con la moto recta sobre el caballete, marca los puntos en el suelo y mide la distancia entre marcas."
+      ],
+      "callout": {
+        "label": "Límite legal en España",
+        "text": "Según el Reglamento General de Vehículos, la anchura máxima autorizada para una motocicleta con equipaje es de 1,00 metro (100 cm). Superar esa cifra con maletas anchas puede ser motivo de sanción o desfavorable en ITV si los herrajes lo exceden."
+      }
+    },
+    {
+      "id": "regla-espejos-retrovisores",
+      "heading": "La regla de los retrovisores: por qué te engaña la perspectiva",
+      "level": 2,
+      "paragraphs": [
+        "Sin maletas, sabes por costumbre que si pasan el manillar y los retrovisores, pasa toda la moto. El riesgo aparece con maletas de 95 a 105 cm: la parte delantera pasa entre dos furgonetas, te confías y golpeas un coche con la esquina trasera.",
+        "Mientras la anchura trasera no supere la de tus espejos, mantienes tus referencias habituales. Si la trasera sobresale más de 5 cm por lado, evita huecos justos."
+      ]
+    },
+    {
+      "id": "trucos-practicos-en-trafico-y-peajes",
+      "heading": "Trucos prácticos en tráfico denso, bolardos y cabinas de peaje",
+      "level": 2,
+      "paragraphs": [
+        "Además de los coches parados, hay tres trampas habituales: bolardos de acera al aparcar, columnas de parking y cabinas estrechas de peaje.",
+        "Un truco eficaz es pegar una pequeña cinta reflectante en la esquina delantera de cada maleta para ver exactamente su límite lateral por los retrovisores."
+      ],
+      "bullets": [
+        "En peajes con barrera corta, circula centrado en el carril: nunca te pegues al bordillo de la máquina para alcanzar el ticket.",
+        "Al zigzaguear entre coches parados, recuerda que la cola de la moto barre hacia el exterior al girar cerrado a baja velocidad.",
+        "En ciudad diaria, desmonta las maletas laterales anchas y usa únicamente el baúl trasero o unas E22N/SH23 estrechas."
+      ]
+    },
+    {
+      "id": "asimetria-del-escape-peligro-oculto",
+      "heading": "El peligro oculto de los herrajes asimétricos por el escape",
+      "level": 2,
+      "paragraphs": [
+        "En bastantes motos trail y sport-touring (como la BMW F 850 GS o la Yamaha Tracer 9), el herraje derecho queda más separado del chasis que el izquierdo para dejar hueco al silenciador, o bien se montan maletas asimétricas (por ejemplo, 45L a la izquierda y 37L a la derecha).",
+        "Si montas dos maletas iguales de 36 litros sobre un herraje asimétrico, tendrás 4 o 5 centímetros más de anchura en el lado derecho que en el izquierdo. Tenerlo presente te evitará rozar el lado del escape cuando crees haber librado un obstáculo por el lado contrario."
+      ],
+      "table": {
+        "caption": "Referencias rápidas de anchura según estilo de moto",
+        "headers": [
+          "Tipo de moto",
+          "Ancho típico de manillar/espejos",
+          "Ancho máximo recomendado atrás"
+        ],
+        "rows": [
+          [
+            "Naked media (MT-07, Z650)",
+            "78 - 84 cm",
+            "85 cm (ideal Givi E22N / Shad SH23)"
+          ],
+          [
+            "Sport-Touring (Tracer 9, Ninja 1000SX)",
+            "85 - 90 cm",
+            "92 cm (maletas integradas o SH36)"
+          ],
+          [
+            "Maxitrail (R 1250 GS, Africa Twin)",
+            "92 - 96 cm",
+            "98 - 100 cm (evitar superar el metro)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-estrechas-si-haces-ciudad",
+      "heading": "Qué alternativas montar si haces tráfico urbano todos los días",
+      "level": 2,
+      "paragraphs": [
+        "Si tu rutina combina autovía con diez kilómetros de atasco urbano diario, llevar maletas de aluminio de 37 o 45 litros puestas todo el año penaliza la agilidad y aumenta el estrés entre carriles.",
+        "La combinación más inteligente es dejar un baúl trasero de 45-58 litros para el casco y la compra diaria (cero anchura extra), o recurrir a maletas laterales finas de apertura superior como las Givi E22N o Shad SH23, reservando las maletas grandes exclusivamente para los fines de semana y vacaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la anchura máxima legal con maletas laterales en moto?",
+      "answer": "En España, el Reglamento General de Vehículos fija una anchura máxima total de 1,00 metro (100 cm) para motocicletas, incluyendo soportes y maletas. Conviene comprobar la medida con plomada si montas maletas adventure de gran volumen."
+    },
+    {
+      "question": "¿Es mejor llevar un baúl grande o maletas laterales estrechas en ciudad?",
+      "answer": "Para filtrar tráfico urbano, el baúl trasero siempre ofrece ventaja porque añade cero centímetros de anchura lateral. Si necesitas más capacidad en ciudad, unas maletas estrechas de 22-23 litros como las Givi E22N o Shad SH23 mantienen el ancho contenido dentro del límite del manillar."
+    },
+    {
+      "question": "¿Por qué algunas motos llevan una maleta más pequeña en un lado?",
+      "answer": "Porque el tubo de escape ocupa espacio en ese lateral y obliga a separar el soporte. Poner una maleta de menor fondo en el lado del escape (por ejemplo 37L frente a 45L) compensa la diferencia y mantiene equilibrada la anchura respecto al eje central de la moto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

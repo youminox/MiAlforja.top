@@ -1,0 +1,284 @@
+{
+  "id": 21,
+  "slug": "shad-terra-tr40-alforjas-adventure-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alforjas-blandas-impermeables",
+  "title": "Shad Terra TR40 Adventure (32+32L): Análisis y Doble Cierre 4P",
+  "metaDescription": "Análisis de Shad Terra TR40: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Givi GRT720 Canyon en Amazon ES y USA.",
+  "primaryKeyword": "shad terra tr40 opiniones",
+  "secondaryKeywords": [
+    "shad terra tr40",
+    "givi grt720 canyon",
+    "sw-motech sysbag wp l",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en shad terra tr40 opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Shad Terra TR40",
+    "Givi GRT720 Canyon",
+    "SW-Motech SysBag WP L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "64L (32L + 32L)",
+    "material": "Poliéster ultra resistente / TPU / Hypalon",
+    "mountSystem": "4P System con Double Locking System",
+    "waterproofRating": "Bolsa interior estanca roll-top",
+    "maxLoadKg": "10 kg por alforja (20 kg total)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min",
+  "wordCount": 1720,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Shad Terra TR40 (32+32L) son una de las mejores opciones adventure del mercado si buscas la ligereza y absorción de caídas de una alforja blanda sin renunciar a la seguridad con llave. Su sistema Double Locking bloquea tanto la alforja al herraje 4P System como el acceso al interior, superando a la mayoría de rivales en capacidad útil (64L) y resistencia a la abrasión.",
+  "comparisonTable": {
+    "caption": "Shad Terra TR40 frente a sus rivales directas de gama alta",
+    "headers": [
+      "Modelo",
+      "Capacidad total",
+      "Anclaje requerido",
+      "Seguridad con llave",
+      "Carga máxima",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Shad Terra TR40",
+        "64L (32+32L)",
+        "Shad 4P System (20 mm)",
+        "Doble bloqueo (herraje + acceso)",
+        "10 kg por lado",
+        "490€ - 560€"
+      ],
+      [
+        "Givi GRT720 Canyon",
+        "50L (25+25L)",
+        "Monokey Cam-Side (PL_CAM)",
+        "Cierre Security Lock al herraje",
+        "5 kg por lado (oficial)",
+        "450€ - 520€"
+      ],
+      [
+        "SW-Motech SysBag WP L",
+        "80L (40+40L)",
+        "Soportes PRO / EVO (placa)",
+        "Opcional con cierre aparte",
+        "12,5 kg por lado",
+        "600€ - 680€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad Terra TR40",
+      "badge": "Modelo analizado",
+      "bestFor": "Viajes trail mixtos donde necesitas 64L y cierre con llave real",
+      "category": "Alforjas adventure con herraje",
+      "capacitySpec": "64 litros totales (32L + 32L)",
+      "materialSpec": "Tejido de alta resistencia (1.500h UV) con refuerzos TPU y Hypalon",
+      "mountSpec": "4P System de Shad con doble cierre con llave",
+      "waterproofSpec": "Bolsa interior impermeable extraíble + cierre enrollable",
+      "priceRange": "490€ - 560€",
+      "keySpecs": [
+        "Sistema patentado Double Locking System con una sola llave",
+        "Homologadas para 10 kg de carga por alforja",
+        "8 puntos de agarre reforzados (tipo MOLLE) para carga extra",
+        "Base y zonas de fricción reforzadas contra impactos en pista"
+      ],
+      "pros": [
+        "Bloquea con llave tanto el anclaje a la moto como la apertura superior",
+        "Capacidad de 64L muy superior a los 50L de la competencia directa",
+        "Permite combinar en el mismo herraje 4P las maletas rígidas Terra TR36/TR47"
+      ],
+      "cons": [
+        "Obliga a comprar los herrajes 4P específicos de tu moto aparte",
+        "La bolsa interior amarilla exige orden para no perder volumen en las esquinas"
+      ],
+      "analysis": "El gran argumento de las Shad Terra TR40 frente a otras alforjas blandas es su ingeniería de seguridad. Hasta ahora, optar por equipaje textil implicaba aceptar que cualquiera pudiera abrir las hebillas en una gasolinera. Shad resuelve esto mediante el mecanismo Double Locking en la placa trasera: girando la llave bloqueas la alforja al tubo de 20 mm del herraje 4P y trabas el acceso a la boca enrollable principal. En marcha, sus 32 litros por lado mantienen un ancho contenido y absorben golpes contra piedras sin doblar el subchasis. Su tejido certificado 1.500 horas UV y sus costuras reforzadas soportan hasta 10 kg por costado sin ceder.",
+      "queryES": "Shad Terra TR40 alforjas",
+      "queryUS": "Shad Terra TR40 adventure saddlebags"
+    },
+    {
+      "name": "Givi GRT720 Canyon",
+      "badge": "Rival directo trail",
+      "bestFor": "Quienes ya tienen herrajes Monokey Cam-Side en su moto",
+      "category": "Alforjas adventure con herraje",
+      "capacitySpec": "50 litros totales (25L + 25L)",
+      "materialSpec": "Cordura 1200D W/R + inserciones de Hypalon y carcasa PE",
+      "mountSpec": "Monokey Cam-Side (PL_CAM / PLOR_CAM)",
+      "waterproofSpec": "Bolsa interior IPX5 extraíble de alta visibilidad",
+      "priceRange": "450€ - 520€",
+      "keySpecs": [
+        "Estructura semirrígida con refuerzos internos de polietileno",
+        "Cierre Security Lock para fijar la bolsa al bastidor metálico",
+        "Ranuras laterales M.O.L.L.E. para botellas o bolsas auxiliares",
+        "Cinchas de compresión con hebillas de aluminio"
+      ],
+      "pros": [
+        "Perfil más estrecho (25L por lado) ideal para enduro-trail técnico",
+        "Acabado de Cordura 1200D y Hypalon muy robusto",
+        "Fácil compatibilidad con la amplia red de herrajes Givi"
+      ],
+      "cons": [
+        "14 litros menos de capacidad total que las Shad TR40",
+        "La llave solo bloquea la alforja al soporte, no el acceso al interior"
+      ],
+      "analysis": "Las Givi GRT720 Canyon son el competidor natural de las Terra TR40: sustituyen el aluminio en rutas off-road manteniendo el anclaje rígido rápido. Su punto fuerte es la compacidad de 25 litros por lado, que deja la moto más estrecha entre roderas, junto con refuerzos de polietileno interno que evitan deformaciones al tensar las cinchas. Frente a Shad, ofrecen 14 litros menos de volumen total, la mitad de carga homologada y carecen de bloqueo con llave en la apertura superior. Si ya montas soportes Cam-Side son una compra lógica; si partes de cero, las TR40 entregan más prestaciones.",
+      "queryES": "Givi GRT720 Canyon alforjas",
+      "queryUS": "Givi GRT720 Canyon saddlebags"
+    },
+    {
+      "name": "SW-Motech SysBag WP L",
+      "badge": "Alternativa de gran volumen",
+      "bestFor": "Grandes expediciones que requieren hasta 80 litros estancos",
+      "category": "Alforjas adventure con herraje",
+      "capacitySpec": "80 litros totales (40L + 40L)",
+      "materialSpec": "TPU y EVA termoformado con tejido Ripstop",
+      "mountSpec": "Placa adaptadora Quick-Lock para soportes PRO / EVO",
+      "waterproofSpec": "100% estanca nativa (costuras soldadas sin bolsa interior)",
+      "priceRange": "600€ - 680€",
+      "keySpecs": [
+        "Estanqueidad directa del cuerpo principal sin forro extra",
+        "Capacidad masiva de 40L por alforja",
+        "Tapa frontal en EVA resistente a impactos",
+        "Compatible con sistema de cierre rápido PRO de SW-Motech"
+      ],
+      "pros": [
+        "Mayor volumen disponible en formato alforja con placa",
+        "No necesitas manipular bolsas interiores para mantener todo seco",
+        "Material TPU muy fácil de limpiar tras barro denso"
+      ],
+      "cons": [
+        "Conjunto bastante más caro al sumar placas y soportes PRO",
+        "El ancho con las bolsas llenas penaliza en pistas estrechas"
+      ],
+      "analysis": "Para viajeros que necesitan equipo de acampada completo durante semanas, las SW-Motech SysBag WP L ofrecen 40 litros por costado y construcción en TPU soldado sin bolsas interiores. El acceso enrollable es rápido y la tapa en EVA protege frente a proyecciones de grava. A cambio, el coste total con placas y soportes PRO supera con holgura al conjunto de Shad y no incluye doble cierre con llave de serie. Son ideales si priorizas volumen bruto, mientras las TR40 equilibran mejor tamaño, seguridad y precio.",
+      "queryES": "SW-Motech SysBag WP L alforjas",
+      "queryUS": "SW-Motech SysBag WP L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-double-locking",
+      "heading": "Cómo funciona el sistema Double Locking y el anclaje 4P System",
+      "level": 2,
+      "paragraphs": [
+        "El principal miedo de cualquier motoviajero al pasar de maletas de aluminio a alforjas textiles es dejar la moto aparcada frente a un restaurante o un hotel de paso. Shad atacó este problema diseñando una placa trasera rígida que encaja directamente en los tubos de acero de 20 milímetros de su herraje 4P System, el mismo bastidor que utilizan las maletas rígidas Terra TR36 y TR47.",
+        "Al girar la llave en el bombín superior ocurren dos acciones simultáneas: un pasador mecánico traba la alforja al marco metálico para que nadie pueda soltarla de la moto, y un cable interno bloquea la cincha principal del cierre enrollable, impidiendo abrir la bolsa sin cortar el tejido. No convierte una alforja blanda en una caja fuerte de acero, pero elimina el hurto oportunista en segundos."
+      ],
+      "callout": {
+        "label": "Compatibilidad modular",
+        "text": "Si ya tienes instalado el herraje 4P System en tu trail para maletas de aluminio Terra, las TR40 encajan directamente sin cambiar tornillería. Puedes alternar aluminio para viajes por asfalto y alforjas textiles para rutas de campo en dos minutos."
+      }
+    },
+    {
+      "id": "materiales-resistencia-offroad",
+      "heading": "Construcción, resistencia a la abrasión e impermeabilidad real",
+      "level": 2,
+      "paragraphs": [
+        "Las Terra TR40 no están cosidas con poliéster ligero de carretera. Emplean un tejido técnico de alta tenacidad sometido a pruebas de exposición solar de 1.500 horas UV, combinado con refuerzos de TPU y Hypalon en las aristas inferiores y en los puntos de anclaje. En una caída lateral sobre grava, la alforja desliza y absorbe parte del golpe sin transmitir toda la torsión al subchasis de la moto.",
+        "Para garantizar que el agua no entre ni siquiera al vadear un río o rodar bajo lluvia torrencial, Shad combina un cierre superior enrollable (roll-top) con una bolsa interior estanca extraíble de color claro. Este diseño tiene una ventaja práctica adicional: al llegar al hotel puedes dejar las alforjas montadas y sucias de barro en la moto y subir únicamente las bolsas interiores limpias con tu ropa."
+      ],
+      "bullets": [
+        "Carga homologada de 10 kg por alforja (20 kg totales), el doble que muchos sistemas textiles rivales.",
+        "Ocho puntos de amarre reforzados en cada lateral para fijar botellas de agua, botiquín o herramientas.",
+        "Incluye portabotellas exterior desmontable y bolsa estanca compatible en ambos lados."
+      ]
+    },
+    {
+      "id": "experiencia-en-ruta-y-ergonomia",
+      "heading": "Comportamiento dinámico en pista y asfalto",
+      "level": 2,
+      "paragraphs": [
+        "Con 32 litros por lado, el volumen de las TR40 permite viajar diez días sin baúl trasero, manteniendo el centro de gravedad bajo. Las seis hebillas de ajuste rápido comprimen la carga cuando llevas la alforja a medio llenar, evitando rebotes en baches o vibraciones en autovía.",
+        "Al incorporar placa trasera rígida y mecanismo de cerradura metálico, pesan algo más en vacío que unas alforjas rackless puras. A cambio, la rigidez sobre el soporte 4P es total y nunca se desplazan hacia la rueda trasera ni hacia el silencioso de escape."
+      ],
+      "table": {
+        "caption": "Ficha técnica verificada de las Shad Terra TR40",
+        "headers": [
+          "Parámetro",
+          "Especificación Shad Terra TR40"
+        ],
+        "rows": [
+          [
+            "Capacidad total",
+            "64 litros (32L izquierda + 32L derecha)"
+          ],
+          [
+            "Dimensiones por unidad",
+            "40 x 25 x 38 cm aprox."
+          ],
+          [
+            "Peso máximo recomendado",
+            "10 kg por alforja"
+          ],
+          [
+            "Herraje compatible",
+            "Shad 4P System (tubo 20 mm)"
+          ],
+          [
+            "Resistencia climática",
+            "Bolsa interior impermeable + cierre roll-top"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inconvenientes-a-considerar",
+      "heading": "Puntos débiles que debes valorar antes de comprarlas",
+      "level": 3,
+      "paragraphs": [
+        "Aunque su equilibrio general es sobresaliente, las Shad Terra TR40 no son perfectas para todos los perfiles. La necesidad de montar el herraje 4P System suma entre 180 y 240 euros al presupuesto inicial si aún no lo tienes, además de añadir unos cuatro kilos de acero permanentes en la zaga de la moto.",
+        "Por otro lado, en motos trail ligeras o enduro-trail como una Yamaha Ténéré 700 o una KTM 690 Enduro enfocadas a senderos muy técnicos, un conjunto de 32 litros por lado puede resultar más ancho de lo deseable si estás acostumbrado a sistemas rackless minimalistas de 15-18 litros por costado."
+      ]
+    },
+    {
+      "id": "instalacion-y-mantenimiento-tr40",
+      "heading": "Consejos de montaje y cuidado del sistema 4P",
+      "level": 3,
+      "paragraphs": [
+        "Al instalar el herraje 4P System, aplica fijador de roscas medio en los tornillos del subchasis y revisa el par de apriete tras los primeros 300 kilómetros de pista. Mantén limpios los pasadores de bloqueo con lubricante seco de silicona para que la llave gire suave tras jornadas con polvo o barro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena elegir las Shad Terra TR40",
+    "paragraphs": [
+      "Las Shad Terra TR40 son la compra más redonda si viajas en una trail media o maxitrail (BMW R 1250/1300 GS, Honda Africa Twin, Yamaha Ténéré 700, Suzuki V-Strom, Triumph Tiger) y alternas tramos largos de enlace por carretera con pistas de tierra o ripio. Te ofrecen la tranquilidad de la llave para parar a comer tranquilo y te quitan el miedo a doblar una maleta de aluminio en una caída tonta.",
+      "Antes de pedirlas en Amazon, verifica que el herraje 4P System específico para tu año y modelo de moto esté disponible y recuerda que algunos modelos con escape alto asimétrico utilizan placas ligeramente desplazadas para igualar el ancho trasero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Shad Terra TR40 incluyen los herrajes 4P System en el precio?",
+      "answer": "No. La caja incluye el par de alforjas TR40, las dos bolsas interiores impermeables, el portabotellas auxiliar y el juego de llaves, pero el bastidor metálico 4P System específico para tu moto se vende por separado."
+    },
+    {
+      "question": "¿Sirven los soportes 3P System de Shad para las Terra TR40?",
+      "answer": "No, las Terra TR40 están diseñadas exclusivamente para el herraje 4P System de marco rectangular de 20 mm, que ofrece mayor superficie de apoyo y resistencia off-road que el sistema 3P pensado para maletas de carretera."
+    },
+    {
+      "question": "¿Son impermeables sin colocar la bolsa interior?",
+      "answer": "El tejido exterior es altamente hidrofóbico y aguanta salpicaduras y lluvia ligera, pero la estanqueidad garantizada al 100% bajo aguacero continuo o vadeo se consigue utilizando las bolsas interiores impermeables incluidas."
+    },
+    {
+      "question": "¿Se puede unificar la llave de las TR40 con un baúl trasero Shad?",
+      "answer": "Sí, Shad ofrece bombines intercambiables para unificar la apertura de las alforjas TR40 con sus baúles traseros Terra (como el TR48 o TR55) y evitar llevar múltiples llaves en el llavero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alforjas-moto-calidad-precio",
+    "mejores-alforjas-impermeables-moto-trail",
+    "rhinowalk-alforjas-impermeables-48l-analisis",
+    "givi-grt720-canyon-alforjas-trail-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

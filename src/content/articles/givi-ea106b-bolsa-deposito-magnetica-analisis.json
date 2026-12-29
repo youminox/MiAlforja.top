@@ -1,0 +1,278 @@
+{
+  "id": 140,
+  "slug": "givi-ea106b-bolsa-deposito-magnetica-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Givi EA106B Magnética (6L): Análisis Calidad-Precio con Portamóvil",
+  "metaDescription": "Análisis de Givi EA106B: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Oxford M15R Magnetic en Amazon ES y USA.",
+  "primaryKeyword": "givi ea106b magnetica opiniones",
+  "secondaryKeywords": [
+    "givi ea106b",
+    "oxford m15r magnetic",
+    "rockbros bolsa depósito eva",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en givi ea106b magnetica opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Givi EA106B",
+    "Oxford M15R Magnetic",
+    "Rockbros Bolsa Depósito EVA"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "6 litros",
+    "material": "Poliéster 600D PU + inserto antideslizante en PVC",
+    "mountSystem": "2 imanes extraíbles + 4 correas universales de apoyo",
+    "waterproofRating": "Funda impermeable flúor incluida",
+    "maxLoadKg": "2 a 3 kg recomendados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "8 min",
+  "wordCount": 1595,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Givi EA106B de 6 litros es la bolsa sobredepósito magnética de entrada más popular para moto de carretera con depósito metálico gracias a su tamaño compacto, su ventana superior táctil para el móvil y su precio por debajo de los 55 euros. Incluye imanes extraíbles, correa de seguridad al manillar y funda de lluvia, posicionándose como una opción urbana más ligera frente a la Oxford M15R Magnetic o las bolsas rígidas Rockbros EVA.",
+  "comparisonTable": {
+    "caption": "Givi EA106B frente a Oxford M15R Magnetic y Rockbros Bolsa Depósito EVA",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Fijación principal",
+      "Portamóvil superior",
+      "Protección lluvia",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Givi EA106B",
+        "6 litros",
+        "2 imanes + 4 correas (híbrida)",
+        "Sí, ventana transparente",
+        "Funda flúor incluida",
+        "42€ - 55€"
+      ],
+      [
+        "Oxford M15R Magnetic",
+        "15 litros",
+        "Imanes de alta potencia + correa",
+        "Sí, porta-mapa/tablet",
+        "Forro interior estanco",
+        "85€ - 110€"
+      ],
+      [
+        "Rockbros Bolsa Depósito EVA",
+        "4 a 6 litros",
+        "4 correas (o imanes según versión)",
+        "Sí, visor rígido táctil",
+        "Carcasa EVA + funda lluvia",
+        "35€ - 48€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA106B",
+      "badge": "Mejor bolsa magnética calidad-precio",
+      "bestFor": "Motoristas con depósito de acero que quieren llevar móvil, cartera, llaves y gafas sin instalar anillos en el tapón",
+      "category": "Bolsa sobredepósito magnética",
+      "capacitySpec": "6 litros (310 x 160 x 130 mm aproximados)",
+      "materialSpec": "Poliéster 600D PU laminado con base antideslizante",
+      "mountSpec": "2 bolsillos con imanes extraíbles + 4 correas incluidas para depósitos no metálicos",
+      "waterproofSpec": "Funda impermeable amarillo flúor con ventana superior transparente",
+      "priceRange": "42€ - 55€",
+      "keySpecs": [
+        "Compartimento superior transparente compatible con smartphones de hasta 6,5 pulgadas",
+        "Dos imanes potentes en bolsillos laterales que se pueden extraer si usas las correas",
+        "Correa frontal de seguridad para abrazar la pipa de dirección o tija",
+        "Bandolera incluida para llevarla colgada al bajar de la moto"
+      ],
+      "pros": [
+        "Perfil bajo que no tapa el cuadro de instrumentos ni molesta al girar el manillar",
+        "Muy económica e incluye funda impermeable y correas de adaptación",
+        "Se quita en dos segundos al repostar o aparcar"
+      ],
+      "cons": [
+        "Con dos imanes en lugar de cuatro, en motos muy rápidas conviene abrochar la correa de seguridad",
+        "En verano el móvil bajo el plástico transparente puede calentarse si recibe sol directo"
+      ],
+      "analysis": "Quien busca opiniones sobre la Givi EA106B busca una solución sencilla para dejar de llevar los bolsillos llenos en salidas domingueras o trayectos al trabajo. No pretende sustituir a una bolsa touring de 15 litros ni a un sistema Tanklock rígido que no toca la pintura. Su gran acierto son los 6 litros estrechos: cabe lo esencial sin estorbar al acoplarte sobre el depósito, y si cambias de moto a una con tapa plástica puedes retirar los imanes y utilizar las cuatro correas de serie.",
+      "queryES": "Givi EA106B bolsa deposito",
+      "queryUS": "Givi EA106B magnetic tank bag"
+    },
+    {
+      "name": "Oxford M15R Magnetic",
+      "badge": "Más capacidad y agarre magnético",
+      "bestFor": "Viajeros de rutas largas con depósito metálico que necesitan 15 litros reales y múltiples imanes de sujeción",
+      "category": "Bolsa sobredepósito touring",
+      "capacitySpec": "15 litros",
+      "materialSpec": "Nylon 420D Ripstop con base gomosa",
+      "mountSpec": "Imanes potentes distribuidos en 4 aletas + correa de seguridad",
+      "waterproofSpec": "Forro interno impermeable extraíble",
+      "priceRange": "85€ - 110€",
+      "keySpecs": [
+        "Más del doble de volumen útil que la Givi EA106B",
+        "Aletas magnéticas más anchas para máxima estabilidad a alta velocidad",
+        "Salida protegida para cable de carga USB o auriculares"
+      ],
+      "pros": [
+        "Excelente estabilidad sin movimiento lateral gracias a sus cuatro puntos magnéticos",
+        "Ideal para llevar cámara de fotos, botella de agua y ropa de abrigo ligera"
+      ],
+      "cons": [
+        "Cuesta casi el doble y es mucho más voluminosa en motos deportivas o naked bajas",
+        "Puede tapar parte de la instrumentación en motos con cuadro muy retrasado"
+      ],
+      "analysis": "Frente a la Givi EA106B, la Oxford M15R Magnetic juega en el terreno del mototurismo de varios días. Sus 15 litros permiten guardar un chubasquero completo, guantes de repuesto y documentación grande, pero en ciudad resulta bastante más aparatosa. Si solo necesitas espacio para el móvil, la cartera y un powerbank, la EA106B es mucho más ágil.",
+      "queryES": "Oxford M15R Magnetic",
+      "queryUS": "Oxford M15R magnetic tank bag"
+    },
+    {
+      "name": "Rockbros Bolsa Depósito EVA",
+      "badge": "Alternativa semirrígida económica",
+      "bestFor": "Motos con depósito de plástico o aluminio donde los imanes no pegan y se busca estética rígida de carbono",
+      "category": "Bolsa sobredepósito semirrígida",
+      "capacitySpec": "4 a 6 litros",
+      "materialSpec": "Carcasa EVA termoformada + poliéster",
+      "mountSpec": "Sistema de correas rápidas (disponible en versión correas o imán)",
+      "waterproofSpec": "Cremalleras selladas + funda impermeable",
+      "priceRange": "35€ - 48€",
+      "keySpecs": [
+        "Carcasa rígida en EVA que mantiene la forma aunque vaya vacía",
+        "Visera parasol superior para reducir reflejos sobre la pantalla del móvil",
+        "Precio muy competitivo en Amazon"
+      ],
+      "pros": [
+        "Estética más deportiva y resistente a deformaciones",
+        "La visera ayuda a leer el GPS con sol"
+      ],
+      "cons": [
+        "Acabados de cremalleras y costuras inferiores a los de Givi",
+        "La carcasa rígida no se adapta bien a depósitos muy curvos"
+      ],
+      "analysis": "La bolsa Rockbros en EVA compite directamente en precio con la Givi EA106B. Su carcasa semirrígida luce bien en motos naked modernas, pero su base plana suele asentarse peor sobre depósitos redondeados que la base flexible de la Givi, y el servicio de repuestos de cremalleras o fundas es más limitado.",
+      "queryES": "Rockbros bolsa deposito moto EVA",
+      "queryUS": "Rockbros motorcycle tank bag EVA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anclaje-iman-y-correas",
+      "heading": "Cómo sujetan los 2 imanes y cuándo usar las correas incluidas",
+      "level": 2,
+      "paragraphs": [
+        "La Givi EA106B incorpora dos imanes de neodimio alojados en dos bolsillos internos situados en la base delantera y trasera (o aletas laterales según el apoyo del depósito). En depósitos de chapa de acero con superficie relativamente plana, la fuerza de atracción es suficiente para uso urbano y carretera secundaria.",
+        "No obstante, Givi añade siempre cuatro correas desmontables y una cinta frontal para rodear la columna de dirección. Pasar esa cinta frontal alrededor de la tija es obligatorio por seguridad: impide que un golpe de viento lateral o una frenada brusca desplacen la bolsa hacia el manillar."
+      ],
+      "bullets": [
+        "Depósito metálico de acero: usa los 2 imanes + correa frontal de seguridad a la dirección.",
+        "Depósito de plástico, aluminio o recubierto de fibra (como muchas BMW o Yamaha modernas): extrae los imanes y fija la bolsa con las 4 correas bajo el chasis.",
+        "Comprueba antes de comprar con un imán de nevera si la zona superior de tu depósito es realmente ferromagnética."
+      ]
+    },
+    {
+      "id": "portamovil-tactil-y-capacidad",
+      "heading": "Capacidad real de 6 litros y compatibilidad del portamóvil",
+      "level": 2,
+      "paragraphs": [
+        "Sus 6 litros están distribuidos en un compartimento principal rectangular con apertura de doble cremallera y un bolsillo superior específico para el teléfono. Dentro cabe sin apreturas un juego de herramientas básico, cartera, gafas de sol en funda rígida, un candado de disco compacto, llaves y un powerbank conectado por cable.",
+        "La ventana superior transparente mide aproximadamente 17 x 9 cm útiles, suficiente para teléfonos actuales de hasta 6,5 o 6,7 pulgadas sin fundas excesivamente gruesas. La lámina de PVC transmite bien el tacto capacitivo, aunque con guantes de invierno gruesos necesitarás punteras táctiles."
+      ],
+      "callout": {
+        "label": "Precaución térmica con el smartphone",
+        "text": "En días de verano por encima de 32 °C, el teléfono cargando con el GPS encendido dentro de una funda plástica transparente cerrada puede alcanzar temperatura de protección y apagar la pantalla. Deja la cremallera ligeramente abierta para ventilar o úsalo solo en tramos puntuales."
+      }
+    },
+    {
+      "id": "cuidado-pintura-deposito",
+      "heading": "Cómo evitar microarañazos en la pintura con bolsas magnéticas",
+      "level": 2,
+      "paragraphs": [
+        "Toda bolsa magnética apoya directamente sobre el barniz del depósito, a diferencia de los sistemas Tanklock sobre anillo. Si hay polvo metálico o arena fina pegada a la base de la bolsa o al depósito, el mínimo movimiento acabará dejando marcas circulares en la laca.",
+        "La regla de oro es pasar un paño de microfibra rápido por el depósito y la base antideslizante antes de apoyar la Givi EA106B, y levantar la bolsa verticalmente al retirarla en lugar de arrastrarla hacia un lado."
+      ],
+      "table": {
+        "caption": "Comparativa de fijación magnética (EA106B) frente a anillo Tanklock",
+        "headers": [
+          "Aspecto práctico",
+          "Bolsa magnética (Givi EA106B)",
+          "Sistema de anillo (Givi Tanklock)"
+        ],
+        "rows": [
+          [
+            "Inversión inicial",
+            "42€ - 55€ (todo incluido)",
+            "90€ - 140€ (bolsa + aro específico)"
+          ],
+          [
+            "Contacto con pintura",
+            "Directo (requiere limpieza previa)",
+            "Nulo (va suspendida en el aire)"
+          ],
+          [
+            "Rapidez al repostar",
+            "2 segundos (levantar imanes)",
+            "1 segundo (tirar de pestillo rojo)"
+          ],
+          [
+            "Compatibilidad entre motos",
+            "Universal (imán o correas)",
+            "Exige comprar aro para cada moto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "giro-manillar-y-cuadro",
+      "heading": "Interferencia con el manillar, claxon y visibilidad del cuadro",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a sus dimensiones contenidas (31 cm de largo por 13 cm de altura), la Givi EA106B rara vez golpea los interruptores del manillar al girar a tope para maniobrar en parado, un problema muy frecuente en bolsas de 15 o 20 litros.",
+        "Aun así, en motos deportivas R con semimanillares muy cerrados o depósitos cortos, conviene colocar la bolsa centrada lo más atrás posible (sin que moleste al abdomen) y verificar en el garaje con el manillar girado a ambos topes que no pulsa el botón del claxon ni el corte de encendido."
+      ]
+    },
+    {
+      "id": "impermeabilidad-y-funda-lluvia",
+      "heading": "Lluvia, visibilidad nocturna y transporte fuera de la moto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empieza a llover, la funda impermeable amarillo flúor incluida cubre toda la bolsa manteniendo una ventana transparente en la parte superior para seguir viendo el mapa del teléfono. Este detalle es mucho más práctico que las fundas opacas de otras marcas que te dejan sin navegador en cuanto cae un chaparrón.",
+        "Al llegar a tu destino, puedes desabrochar la correa frontal de seguridad, levantar la bolsa y enganchar la cinta bandolera incluida para llevarla cómodamente al hombro como un bolso compacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la Givi EA106B y cuándo elegir otra alternativa",
+    "paragraphs": [
+      "La Givi EA106B es una compra excelente si tu moto tiene depósito metálico, buscas una bolsa sobredepósito barata y compacta para salidas de un día o trayectos diarios, y quieres llevar el móvil a la vista sin gastar más de 55 euros.",
+      "Si tu depósito es de plástico (como en muchas trail modernas), si tienes intolerancia absoluta a cualquier contacto sobre la pintura mate, o si cargas mucho peso en viajes largos, te compensará invertir en una bolsa con anillo rápido Tanklock; y si buscas gran volumen con imanes, la Oxford M15R ofrece el doble de capacidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los imanes de la Givi EA106B pueden borrar tarjetas de crédito o dañar el móvil?",
+      "answer": "Los imanes van orientados hacia abajo en la base para adherirse al acero del depósito. Aunque no suelen afectar a smartphones modernos, evita apoyar tarjetas con banda magnética antigua directamente pegadas al bolsillo inferior de los imanes."
+    },
+    {
+      "question": "¿Sirve la Givi EA106B si mi moto tiene depósito de plástico o aluminio?",
+      "answer": "Sí, pero no mediante los imanes. La bolsa trae cuatro correas específicas y permite extraer los dos imanes de sus bolsillos para fijarla rodeando el depósito y el subchasis delantero."
+    },
+    {
+      "question": "¿Cabe un teléfono de 6,7 pulgadas con funda en el bolsillo superior?",
+      "answer": "La ventana útil mide unos 17 x 9 cm. Teléfonos grandes de 6,5 a 6,7 pulgadas entran si la funda no es rugerizada o demasiado gruesa; con carcasas muy voluminosas puede costar cerrar la cremallera del bolsillo superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

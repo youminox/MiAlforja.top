@@ -1,0 +1,285 @@
+{
+  "id": 8,
+  "slug": "sw-motech-trax-adv-maletas-aluminio-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maletas-laterales-rigidas",
+  "title": "SW-Motech TRAX ADV (37L y 45L): Análisis de Aluminio 1.5 mm",
+  "metaDescription": "Análisis de SW-Motech TRAX ADV: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Givi Trekker Outback EVO en Amazon ES y USA.",
+  "primaryKeyword": "sw motech trax adv opiniones",
+  "secondaryKeywords": [
+    "sw-motech trax adv",
+    "givi trekker outback evo",
+    "shad terra tr47",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en sw motech trax adv opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "SW-Motech TRAX ADV",
+    "Givi Trekker Outback EVO",
+    "Shad Terra TR47"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "82L (45L + 37L) o 90L (45L + 45L)",
+    "material": "Aluminio de 1,5 mm soldado por robot + esquinas poliamida",
+    "mountSystem": "Soportes laterales PRO desmontables Quick-Lock",
+    "waterproofRating": "100% estancas (soldadura + junta EPDM)",
+    "maxLoadKg": "10-12,5 kg por maleta según moto"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min",
+  "wordCount": 1729,
+  "requiresImage": true,
+  "image": "/images/articles/sw-motech-trax-adv-maletas-aluminio-analisis.webp",
+  "imageAlt": "Maletas laterales de aluminio negro anodizado SW-Motech TRAX ADV con esquinas biseladas montadas en una moto maxitrail en puerto de montaña",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Las SW-Motech TRAX ADV son el estándar alemán en maletas de aluminio para maxitrail si buscas estanqueidad total, herrajes PRO desmontables en segundos y una construcción de 1,5 mm soldada por robot sin remaches pasantes en la base. Destacan por sus aristas biseladas para ganar ángulo de inclinación en curvas y por la solidez de sus cierres de acero inoxidable.",
+  "comparisonTable": {
+    "caption": "SW-Motech TRAX ADV frente a las grandes referencias de aluminio",
+    "headers": [
+      "Modelo",
+      "Capacidades disponibles",
+      "Grosor aluminio",
+      "Herraje compatible",
+      "Estanqueidad",
+      "Precio aproximado (pareja)"
+    ],
+    "rows": [
+      [
+        "SW-Motech TRAX ADV",
+        "37L y 45L",
+        "1,5 mm soldado",
+        "PRO / EVO Quick-Lock",
+        "100% estanca (soldadura robot)",
+        "780€ - 890€"
+      ],
+      [
+        "Givi Trekker Outback EVO",
+        "37L y 48L",
+        "1,5 mm aluminio natural/negro",
+        "Monokey Cam-Side (PL_CAM)",
+        "Alta (junta en tapa)",
+        "740€ - 850€"
+      ],
+      [
+        "Shad Terra TR47",
+        "36L y 47L",
+        "1,2 mm aleación forjada",
+        "Shad 4P System",
+        "Alta (doble junta goma)",
+        "680€ - 780€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech TRAX ADV",
+      "badge": "Modelo analizado",
+      "bestFor": "Grandes viajes trail y asfalto donde prima la estanqueidad y herrajes desmontables",
+      "category": "Maletas laterales de aluminio adventure",
+      "capacitySpec": "37L (escape) + 45L (lado opuesto) o 45L + 45L",
+      "materialSpec": "Aluminio de 1,5 mm con recubrimiento en polvo negro o anodizado plata",
+      "mountSpec": "Soportes laterales PRO con cierres rápidos Quick-Lock de cuarto de vuelta",
+      "waterproofSpec": "Uniones soldadas por robot y remaches ciegos estancos + junta en tapa",
+      "priceRange": "780€ - 890€",
+      "keySpecs": [
+        "Tapa completamente desmontable con asas de transporte integradas",
+        "Bordes inferiores biselados para evitar roces en inclinaciones fuertes",
+        "Esquinas protectoras en poliamida reforzada con fibra de vidrio",
+        "Cierres tensores de acero inoxidable con cerradura integrada"
+      ],
+      "pros": [
+        "Los soportes PRO se desmontan por completo en 30 segundos dejando la moto limpia",
+        "Estanqueidad real en vadeos y lluvia torrencial gracias a la soldadura robótica",
+        "Sistema modular con bolsas de tapa, bidones y adaptadores de alta calidad"
+      ],
+      "cons": [
+        "Precio elevado al sumar soportes PRO, kit de adaptadores y bombines",
+        "En la versión de 45L no cabe un casco integral (la boca superior es rectangular)"
+      ],
+      "analysis": "SW-Motech diseñó las TRAX ADV pensando en los puntos débiles históricos de las maletas de aluminio: filtraciones por los remaches del fondo, tapas difíciles de manejar con viento y herrajes fijos aparatosos. Aquí el cuerpo principal está soldado por robot, eliminando juntas propensas a fugas. Las esquinas de poliamida absorben los pequeños golpes en garajes o pasos estrechos sin abollar la chapa de 1,5 mm. Su gran ventaja diferencial frente a Givi y Shad es el herraje PRO: mediante tornillos Quick-Lock de cuarto de vuelta puedes retirar no solo las maletas, sino también los bastidores laterales completos antes de una salida de fin de semana.",
+      "queryES": "SW-Motech TRAX ADV maletas aluminio",
+      "queryUS": "SW-Motech TRAX ADV aluminum panniers"
+    },
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Rival directo trail",
+      "bestFor": "Viajeros que buscan hasta 48L por maleta y red mundial de recambios",
+      "category": "Maletas laterales de aluminio adventure",
+      "capacitySpec": "37L y 48L (combinables según lado del escape)",
+      "materialSpec": "Aluminio de 1,5 mm natural o anodizado negro mate",
+      "mountSpec": "Monokey Cam-Side con sistema antivibración renovado",
+      "waterproofSpec": "Sellado perimetral en tapa con alta resistencia al agua",
+      "priceRange": "740€ - 850€",
+      "keySpecs": [
+        "Sistema Detachable Lid para abrir por un lado o retirar la tapa entera",
+        "Cierre Hold it Active System que permite inclinar la maleta sin soltarla",
+        "Mayor volumen en versión grande (48L frente a 45L de SW-Motech)",
+        "Topes angulares renovados con puntos de paso para cinchas"
+      ],
+      "pros": [
+        "La maleta de 48L ofrece 3 litros extra y sí permite alojar un casco según forma",
+        "La tapa basculante y desmontable mejora la comodidad al cargar",
+        "Gran facilidad para encontrar herrajes Cam-Side para casi cualquier moto"
+      ],
+      "cons": [
+        "El herraje PL_CAM es fijo (no se retira rápido como el PRO de SW-Motech)",
+        "Conjunto ligeramente más pesado en báscula que las Shad Terra"
+      ],
+      "analysis": "Las Givi Trekker Outback EVO son la alternativa italiana más directa a las TRAX ADV. Su última generación EVO refina el mecanismo de tapa para evitar que se atasque con polvo fino y mejora las esquinas protectoras con guías para correas. Si necesitas meter un casco dentro de una maleta lateral o priorizas el máximo volumen posible con 48 litros, Givi tiene ventaja. Sin embargo, si valoras poder quitar el herraje lateral en medio minuto cuando no viajas y prefieres la estanqueidad soldada del cuerpo, las TRAX ADV mantienen un paso por delante.",
+      "queryES": "Givi Trekker Outback EVO maletas",
+      "queryUS": "Givi Trekker Outback EVO panniers"
+    },
+    {
+      "name": "Shad Terra TR47",
+      "badge": "Alternativa más ligera",
+      "bestFor": "Quienes quieren aluminio muy ligero y llave unificada sin llaves extra",
+      "category": "Maletas laterales de aluminio adventure",
+      "capacitySpec": "72L (36+36L) o combinación 47L + 36L",
+      "materialSpec": "Aleación de aluminio forjado de 1,2 mm",
+      "mountSpec": "Shad 4P System (tubo de acero de 20 mm)",
+      "waterproofSpec": "Doble perfil de goma sellante en tapa",
+      "priceRange": "680€ - 780€",
+      "keySpecs": [
+        "Construcción muy ligera gracias a la chapa de 1,2 mm endurecida",
+        "Sistema Terra Lock System en acero inoxidable con asa retráctil integrada",
+        "Compatible en el mismo herraje 4P con las alforjas blandas TR40",
+        "La versión TR47 admite un casco trail o integral estándar"
+      ],
+      "pros": [
+        "Precio más contenido que SW-Motech y Givi en kit completo con herraje",
+        "Peso muy reducido para no sobrecargar el subchasis en rutas largas",
+        "Manejo cómodo con una sola mano gracias a su asa integrada"
+      ],
+      "cons": [
+        "Aluminio de 1,2 mm algo más sensible a abolladuras fuertes que el de 1,5 mm",
+        "El herraje 4P queda fijo en la moto salvo que sueltes tornillería"
+      ],
+      "analysis": "Las Shad Terra TR47 destacan por reducir la factura final y el peso sobre la báscula frente a las marcas alemana e italiana. Al utilizar aluminio forjado de 1,2 mm en lugar de 1,5 mm, ahorran varios cientos de gramos por costado y permiten guardar un casco en la maleta de 47 litros. Además, comparten el bastidor 4P con las alforjas blandas TR40, algo muy práctico si alternas viajes asfálticos y pistas técnicas. A cambio, las SW-Motech TRAX ADV ofrecen mayor robustez estructural ante impactos y un acabado anodizado negro más resistente al roce.",
+      "queryES": "Shad Terra TR47 maletas aluminio",
+      "queryUS": "Shad Terra TR47 aluminum side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-aluminio-soldado",
+      "heading": "Aluminio de 1,5 mm soldado por robot: qué aporta frente a las remachadas",
+      "level": 2,
+      "paragraphs": [
+        "En el universo de las maletas de aluminio, la diferencia entre un modelo económico y uno de expedición está en cómo se unen las planchas. Muchas maletas asequibles doblan una lámina y la cierran con decenas de remaches sin sellar, creando microfisuras por donde entra agua pulverizada al rodar tras un camión en autovía.",
+        "Las SW-Motech TRAX ADV utilizan aluminio de 1,5 milímetros unido mediante soldadura robótica de precisión y remaches ciegos estancos solo en los puntos de anclaje de las placas. El nervio estampado en los laterales aporta rigidez estructural sin aumentar el grosor ni el peso, mientras los chaflanes inferiores evitan que la esquina inferior toque el asfalto al tumbar en puertos de montaña."
+      ],
+      "callout": {
+        "label": "Combinación recomendada",
+        "text": "En motos con escape lateral alto (BMW R 1250/1300 GS, Honda Africa Twin, Ducati Multistrada V4), elige el kit asimétrico de 45L + 37L para equilibrar el ancho total de la trasera respecto al eje de la moto."
+      }
+    },
+    {
+      "id": "sistema-pro-quick-lock",
+      "heading": "Herrajes PRO desmontables: la gran ventaja de SW-Motech",
+      "level": 2,
+      "paragraphs": [
+        "El soporte lateral PRO de SW-Motech está fabricado en acero de 2,5 milímetros optimizado para quedar lo más pegado posible al chasis de cada motocicleta. Su punto fuerte son los cierres rápidos Quick-Lock: con un destornillador plano o la llave específica de la marca, giras un cuarto de vuelta cuatro puntos de fijación y desmontas el bastidor completo en menos de un minuto.",
+        "En la moto solo permanecen unas pequeñas pletinas discretas ocultas bajo el colín. Si te preocupa que alguien intente desmontar el soporte mientras está aparcada, SW-Motech vende un kit antirrobo que sustituye uno de los cierres rápidos por una cerradura con llave."
+      ],
+      "bullets": [
+        "Tapa de apertura superior con cables de retención de acero y posibilidad de retirarla por completo.",
+        "Cuatro puntos de amarre en las esquinas de la tapa para sujetar bolsas auxiliares o esterillas.",
+        "Asas de transporte integradas en los laterales de la tapa para llevarlas cómodamente al hotel."
+      ]
+    },
+    {
+      "id": "tamanos-37l-vs-45l",
+      "heading": "Elegir entre 37 litros y 45 litros: medidas y uso práctico",
+      "level": 2,
+      "paragraphs": [
+        "La TRAX ADV de 37 litros mide 49 x 23 x 37 cm y pesa 5,1 kg en vacío, manteniendo un perfil contenido para pasar entre coches o superar pasos estrechos en pistas. La versión de 45 litros aumenta el ancho hasta los 28 cm (5,4 kg de peso), entregando 8 litros adicionales muy útiles para hornillo, saco de dormir o ropa de invierno.",
+        "Ninguna de las dos está diseñada para guardar un casco integral en su interior debido a la geometría rectangular de la boca superior y los refuerzos de las esquinas; para el casco necesitarás el baúl trasero TRAX ADV Topcase de 38L o una bolsa de asiento."
+      ],
+      "table": {
+        "caption": "Comparativa interna SW-Motech TRAX ADV 37L vs 45L",
+        "headers": [
+          "Parámetro",
+          "TRAX ADV M (37L)",
+          "TRAX ADV L (45L)"
+        ],
+        "rows": [
+          [
+            "Dimensiones",
+            "49 x 23 x 37 cm",
+            "49 x 28 x 37 cm"
+          ],
+          [
+            "Peso en vacío",
+            "5,1 kg",
+            "5,4 kg"
+          ],
+          [
+            "Acabados disponibles",
+            "Plata anodizado / Negro polvo",
+            "Plata anodizado / Negro polvo"
+          ],
+          [
+            "Capacidad casco integral",
+            "No",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "desventajas-y-coste-kit",
+      "heading": "Inconvenientes reales y desglose del presupuesto total",
+      "level": 3,
+      "paragraphs": [
+        "El principal freno de compra de las TRAX ADV es que raramente encuentras todo en una sola referencia simple si compras piezas sueltas. Para montarlas en tu moto necesitas las dos maletas, el soporte lateral PRO específico de tu modelo, el kit adaptador para TRAX y el juego de bombines (que suele incluir 6 cerraduras iguales si añades el baúl).",
+        "Por otro lado, el recubrimiento en polvo negro es muy resistente frente a la corrosión, pero en pistas con maleza cerrada o caídas sobre grava puede sufrir arañazos visibles que en la versión plata anodizada se disimulan mejor."
+      ]
+    },
+    {
+      "id": "mantenimiento-juntas-y-cierres",
+      "heading": "Mantenimiento tras viajes con barro o polvo fino",
+      "level": 3,
+      "paragraphs": [
+        "Después de rodar por pistas polvorientas, limpia la junta de goma EPDM de la tapa con un paño húmedo antes de cerrar a presión para no marcar el labio sellante. Si notas los tensores de acero algo duros al volver de ruta, una gota de aceite de silicona en el eje articulado devuelve la suavidad original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar las SW-Motech TRAX ADV en Amazon",
+    "paragraphs": [
+      "Las SW-Motech TRAX ADV son la inversión más sensata si planeas viajar miles de kilómetros por Europa, Marruecos o América combinando autopista y pistas de ripio, y quieres un sistema modular que dure más de una moto (al cambiar de montura solo cambias el soporte PRO, conservando las maletas).",
+      "Al hacer tu pedido en Amazon España o USA, comprueba si estás comprando el pack completo (Adventure Set con soportes y bombines incluidos) o las maletas sueltas, para evitar sorpresas al recibir la caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un casco integral dentro de la SW-Motech TRAX ADV de 45L?",
+      "answer": "No. Por su anchura de 28 cm y el marco superior de refuerzo, las maletas laterales TRAX ADV de 37L y 45L no alojan un casco integral estándar. Para guardar el casco necesitas un baúl trasero."
+    },
+    {
+      "question": "¿Son impermeables sin bolsas interiores?",
+      "answer": "Sí. La unión por soldadura robótica de las láminas de aluminio de 1,5 mm y la junta perimetral de la tapa garantizan estanqueidad total frente a lluvia intensa y salpicaduras sin necesidad de forros internos, aunque las bolsas interiores facilitan subir el equipaje al hotel."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el acabado negro y el plata?",
+      "answer": "La versión plata lleva anodizado natural que disimula mejor los arañazos de uso off-road y no se oxida. La versión negra cuenta con recubrimiento en polvo muy duradero y estético, aunque los golpes profundos dejan ver el aluminio claro debajo."
+    },
+    {
+      "question": "¿Se pueden usar las TRAX ADV con los soportes antiguos EVO de SW-Motech?",
+      "answer": "Sí, SW-Motech comercializa kits de adaptación económicos tanto para los soportes modernos PRO como para los anteriores EVO, manteniendo la compatibilidad entre generaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "givi-trekker-outback-evo-laterales-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": 334,
+  "slug": "candados-cables-antirrobo-equipaje-blando-moto",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Mejores Candados y Cables de Acero Antirrobo para Alforjas y Cascos",
+  "metaDescription": "Guía de candado antirrobo alforjas casco moto: comparamos Abus Combiflex, Pacsafe Retractasafe y las mejores opciones en Amazon España y USA.",
+  "primaryKeyword": "candado antirrobo alforjas casco moto",
+  "secondaryKeywords": [
+    "abus combiflex",
+    "pacsafe retractasafe",
+    "master lock cable acero",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en candado antirrobo alforjas casco moto con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Abus Combiflex",
+    "Pacsafe Retractasafe",
+    "Master Lock Cable Acero"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Cables de 85 cm a 180 cm de longitud",
+    "material": "Acero trenzado recubierto de vinilo / PVC",
+    "mountSystem": "Combinación numérica de 3/4 dígitos o candado independiente",
+    "waterproofRating": "Resistente a lluvia ocasional y salpicaduras",
+    "maxLoadKg": "Peso pluma: 60 g - 350 g (disuasión portátil)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min",
+  "wordCount": 1524,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores candados y cables antirrobo para equipaje blando y cascos combinan ligereza de bolsillo con acero trenzado recubierto para no rayar la moto durante paradas breves en ruta. El Abus Combiflex (cable retráctil de 85-120 cm) es el más cómodo para atar casco y chaqueta; el Pacsafe Retractasafe añade cuerpo más robusto para unir cremalleras de alforjas, y un cable de acero Master Lock de 5 a 10 mm ofrece mayor resistencia física frente a alicates básicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de candados de cable para equipaje blando y cascos en ruta",
+    "headers": [
+      "Modelo",
+      "Longitud / Grosor",
+      "Tipo de cierre",
+      "Peso aprox.",
+      "Nivel de protección",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Abus Combiflex (2503 / Break)",
+        "85 - 120 cm / 2,0 - 2,5 mm",
+        "Combinación 3 o 4 dígitos retráctil",
+        "58 g - 92 g",
+        "Disuasorio ligero (paradas cortas)",
+        "18€ - 30€"
+      ],
+      [
+        "Pacsafe Retractasafe (250)",
+        "90 cm / 2,4 mm",
+        "Combinación 4 dígitos TSA retráctil",
+        "110 g",
+        "Disuasorio medio (alforjas + casco)",
+        "25€ - 35€"
+      ],
+      [
+        "Master Lock Cable Acero",
+        "150 - 180 cm / 5 - 10 mm",
+        "Candado o combinación integrada",
+        "250 g - 450 g",
+        "Medio-alto frente a corte manual",
+        "18€ - 32€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Abus Combiflex",
+      "badge": "El más compacto para bolsillo y paradas rápidas",
+      "bestFor": "Motoristas que quieren atar un casco integral y la chaqueta al subchasis mientras toman un café o pagan la gasolina",
+      "category": "Candado retráctil de bolsillo",
+      "capacitySpec": "Cable extensible de 85 cm o 120 cm según versión",
+      "materialSpec": "Acero trenzado de 2 a 2,5 mm con funda protectora plástica + cuerpo ABS",
+      "mountSpec": "Combinación numérica reprogramable sin llave",
+      "waterproofSpec": "Apto para lluvia ligera (secar cable antes de recoger)",
+      "priceRange": "18€ - 30€",
+      "keySpecs": [
+        "La versión 2503/120 ofrece 120 cm reales para pasar por mentonera, manga de chaqueta y chasis",
+        "Recogida automática mediante botón lateral en menos de dos segundos",
+        "Cabe en el bolsillo pequeño de la chaqueta o bajo cualquier asiento deportivo"
+      ],
+      "pros": [
+        "Peso mínimo de menos de 100 gramos y cero llaves que perder en ruta",
+        "El recubrimiento plástico protege la calota del casco y la pintura del depósito"
+      ],
+      "cons": [
+        "Su cable de 2,5 mm está pensado contra hurtos oportunistas, no contra cizallas",
+        "Si entra barro o arena en la ranura retráctil, el muelle puede atascarse"
+      ],
+      "analysis": "El Abus Combiflex es el estándar entre viajeros en moto porque resuelve el problema real del día a día: no tener que cargar con el casco y la chaqueta de cordura cuando visitas un mirador o comes en un restaurante de carretera con la moto a la vista. Su cable de 120 cm (en la versión 2503) da juego suficiente para enlazar casco, chaqueta y asidero.",
+      "queryES": "Abus Combiflex candado cable moto",
+      "queryUS": "Abus Combiflex retractable lock"
+    },
+    {
+      "name": "Pacsafe Retractasafe",
+      "badge": "Ideal para bloquear cremalleras y asas de alforjas",
+      "bestFor": "Viajeros con alforjas blandas, bolsas de sillín o mochilas que quieren unir varios tiradores de cremallera al chasis",
+      "category": "Candado retráctil de viaje",
+      "capacitySpec": "Cable de acero de 90 cm de longitud",
+      "materialSpec": "Acero inoxidable trenzado de 2,4 mm recubierto de vinilo + carcasa ABS",
+      "mountSpec": "Combinación de 4 diales con cerradura homologada TSA",
+      "waterproofSpec": "Resistente a intemperie y humedad ambiental",
+      "priceRange": "25€ - 35€",
+      "keySpecs": [
+        "Punta fina de bloqueo que pasa fácilmente por los ojales pequeños de cremalleras de alforjas",
+        "4 diales de combinación con 10.000 combinaciones posibles",
+        "Sistema de recogida retráctil firme sin cabos sueltos"
+      ],
+      "pros": [
+        "Su pasador estrecho entra en casi cualquier tirador de cremallera de equipaje moto",
+        "Construcción muy sólida de diales que no se mueven accidentalmente"
+      ],
+      "cons": [
+        "Los 90 cm se quedan algo justos si quieres atar dos cascos grandes a la vez",
+        "Mismo grosor de cable (2,4 mm) de nivel disuasorio que el Abus"
+      ],
+      "analysis": "El Pacsafe Retractasafe destaca frente a candados genéricos cuando tu objetivo principal son las alforjas textiles y las bolsas sobredepósito. Al tener una punta de inserción fina y un cable flexible de acero recubierto, puedes enhebrar los tiradores de las cremalleras de ambas alforjas y anclarlos al soporte lateral o al subchasis en un solo movimiento.",
+      "queryES": "Pacsafe Retractasafe candado cable",
+      "queryUS": "Pacsafe Retractasafe cable lock"
+    },
+    {
+      "name": "Master Lock Cable Acero",
+      "badge": "Mayor grosor físico contra alicates básicos",
+      "bestFor": "Paradas más largas en ciudades o ferris donde llevas varias bolsas blandas, rulo y cascos que necesitas dejar atados juntos",
+      "category": "Cable de acero trenzado de seguridad media",
+      "capacitySpec": "150 cm a 180 cm de longitud y 5 a 10 mm de grosor",
+      "materialSpec": "Acero trenzado grueso con funda de vinilo antirrayaduras",
+      "mountSpec": "Combinación integrada o doble ojal para candado de arco corto",
+      "waterproofSpec": "Sellado frente a lluvia y suciedad de carretera",
+      "priceRange": "18€ - 32€",
+      "keySpecs": [
+        "Grosor de 5 a 10 mm que exige una cizalla grande para cortarse (imposible con alicates de bolsillo)",
+        "Longitud de hasta 1,8 metros para rodear dos alforjas, un rulo y dos cascos",
+        "Funda transparente o negra que evita marcas en llantas y chasis"
+      ],
+      "pros": [
+        "Nivel de disuasión muy superior a los cables retráctiles de 2,5 mm",
+        "Longitud sobrada para amarrar todo el equipaje de la moto de una sola vez"
+      ],
+      "cons": [
+        "No cabe en el bolsillo de la chaqueta; requiere espacio en bolsa o bajo asiento",
+        "No entra por ojales pequeños de cremalleras (se usa por asas, cinchas y cascos)"
+      ],
+      "analysis": "Cuando viajas en pareja o dejas la moto aparcada en el garaje de un ferry o en una calle concurrida durante varias horas, un cable retráctil fino puede quedarse corto. Un cable de acero Master Lock de 8 a 10 mm con doble bucle (o combinación integrada) ocupa más en la bolsa, pero multiplica el tiempo y la herramienta necesaria para cortarlo, permitiendo abrazar asas de alforjas, rulos y cascos en un único bloque.",
+      "queryES": "Master Lock cable acero antirrobo moto",
+      "queryUS": "Master Lock steel cable lock motorcycle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-puedes-esperar-de-un-cable",
+      "heading": "Qué esperar realmente de un candado de cable en equipaje blando",
+      "level": 2,
+      "paragraphs": [
+        "Ningún cable de acero de 2 a 10 mm convierte unas alforjas textiles en una caja fuerte inviolable: la propia tela puede rasgarse con un cúter si alguien viene decidido a robar. Sin embargo, el 90 % de los robos de cascos y bolsas en ruta son hurtos oportunistas cometidos en diez segundos por alguien que pasa caminando y ve un casco suelto sobre el retrovisor o una bolsa con velcro.",
+        "El papel de estos candados es eliminar el robo fácil: obligar al ladrón a llevar herramienta de corte, hacer ruido y perder tiempo a la vista de todo el mundo."
+      ],
+      "callout": {
+        "label": "Regla de visibilidad",
+        "text": "Deja siempre el cable bien tenso y visible rodeando el chasis o el asidero; cuando el cable queda a la vista, la mayoría de oportunistas ni siquiera intenta tocar el equipaje."
+      }
+    },
+    {
+      "id": "como-atar-alforjas-y-casco",
+      "heading": "Cómo pasar el cable correctamente por casco, chaqueta y alforjas",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es pasar el cable por la hebilla de cierre micrométrico del casco o por la anilla D de la correa de barbilla: basta cortar la tela de la correa para llevarse el casco entero (aunque quede inutilizado) o soltar un tornillo.",
+        "En cascos integrales y modulares, pasa siempre el cable por la mentonera rígida y sácalo por la pantalla abierta. En chaquetas, pásalo por una manga completa hasta el cuello para que no pueda deslizarse por el puño."
+      ],
+      "bullets": [
+        "Casco integral: siempre a través de la mentonera rígida, nunca por la correa.",
+        "Alforjas blandas: pasa el cable por las asas superiores reforzadas y los tiradores metálicos de cremallera.",
+        "Rulo estanco: rodea la cincha de compresión y pásalo por el asa soldada antes de anclar al subchasis.",
+        "Anclaje en la moto: subchasis metálico, estribera trasera o asidero atornillado (nunca retrovisores ni manetas)."
+      ]
+    },
+    {
+      "id": "tabla-escenarios-seguridad",
+      "heading": "Qué tipo de candado elegir según la duración de la parada",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas el mismo nivel de cable para parar cinco minutos a hacer una foto en un puerto que para dejar la moto aparcada dos horas mientras comes en el centro de una ciudad."
+      ],
+      "table": {
+        "caption": "Elección de candado según escenario de parada y equipaje",
+        "headers": [
+          "Escenario",
+          "Tiempo de parada",
+          "Candado recomendado",
+          "Qué protege"
+        ],
+        "rows": [
+          [
+            "Mirador, gasolinera o café rápido",
+            "5 - 20 minutos",
+            "Abus Combiflex 2503",
+            "1 casco integral + chaqueta"
+          ],
+          [
+            "Visita turística corta con alforjas",
+            "30 - 90 minutos",
+            "Pacsafe Retractasafe",
+            "Cremalleras de alforjas + bolso"
+          ],
+          [
+            "Ferry, centro urbano o pareja",
+            "2+ horas",
+            "Master Lock Cable 8-10 mm",
+            "2 cascos + alforjas + rulo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-diales-y-muelles",
+      "heading": "Cómo evitar que los diales y muelles retráctiles se atasquen con el polvo",
+      "level": 2,
+      "paragraphs": [
+        "Los candados retráctiles llevan un muelle espiral interno muy sensible a la arena fina y al óxido. Nunca los guardes húmedos ni enredados en el fondo de una bolsa con barro después de una ruta bajo lluvia.",
+        "Si notas que los diales numéricos van duros tras varios viajes, aplica una gota mínima de lubricante seco de silicona o PTFE y gira las ruedas varias veces."
+      ]
+    },
+    {
+      "id": "combinacion-con-mallas-metalicas",
+      "heading": "Alternativa para viajes largos: mallas de acero (Pacsafe) sobre rulos",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas con equipaje blando de alto valor durante semanas y duermes en campings o zonas urbanas concurridas, puedes complementar el cable con una malla de acero tipo Pacsafe eXomesh. Envuelve todo el rulo o mochila como una red metálica inextensible y se cierra con candado al chasis, impidiendo tanto que se lleven la bolsa como que la abran."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu candado antirrobo de equipaje",
+    "paragraphs": [
+      "Si solo buscas algo que llevar siempre encima en el bolsillo de la chaqueta para no cargar con el casco en paradas breves, el Abus Combiflex (preferiblemente la versión de 120 cm) es la compra más práctica. Si tu foco está en cerrar las cremalleras de alforjas y bolsas de sillín, el pasador fino del Pacsafe Retractasafe facilita mucho el trabajo.",
+      "Para viajes en pareja, ferris o paradas prolongadas en ciudad con varias bolsas blandas, añade a tu kit un cable grueso Master Lock de 150-180 cm: pesa algo más, pero su grosor visual y físico disuade de verdad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven estos candados de cable para evitar que roben la moto entera?",
+      "answer": "No. Son candados ligeros diseñados exclusivamente para asegurar cascos, chaquetas y equipaje blando frente a hurtos oportunistas. Para inmovilizar la moto necesitas un candado de disco con alarma, una U de acero cementado o una cadena homologada."
+    },
+    {
+      "question": "¿Qué longitud de cable necesito para atar dos cascos integrales a la vez?",
+      "answer": "Con 85-90 cm irás muy justo o no llegarás al chasis. Necesitas al menos 120 cm (Abus Combiflex 2503/120) o mejor un cable de 150-180 cm (Master Lock) para pasar por ambas mentoneras con holgura."
+    },
+    {
+      "question": "¿Es mejor candado de combinación o con llave para el equipaje?",
+      "answer": "En equipaje blando suele ser más cómodo el de combinación de 4 dígitos, porque evitas sumar otra llave más al llavero de la moto y no corres el riesgo de perderla en mitad de un viaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

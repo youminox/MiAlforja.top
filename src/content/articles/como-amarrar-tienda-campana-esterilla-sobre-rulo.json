@@ -1,0 +1,241 @@
+{
+  "id": 149,
+  "slug": "como-amarrar-tienda-campana-esterilla-sobre-rulo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "Cómo Amarrar Tienda de Campaña y Esterilla Sobre el Rulo o las Maletas",
+  "metaDescription": "Guía práctica sobre amarrar tienda campana moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "amarrar tienda campana moto",
+  "secondaryKeywords": [
+    "amarrar tienda campana moto",
+    "rok straps 18-60\" heavy duty",
+    "sw-motech drybag 600",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre amarrar tienda campana moto",
+  "amazonBrandsModels": [
+    "ROK Straps 18-60\" Heavy Duty",
+    "SW-Motech Drybag 600"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "60 litros (rulo estanco) + carga exterior",
+    "material": "PVC tarpaulin soldado / Correas poliéster + látex",
+    "mountSystem": "Correas de tensión rápida ROK Straps",
+    "waterproofRating": "Estanqueidad IPX6 en rulo principal",
+    "maxLoadKg": "Hasta 45 kg de resistencia por par de correas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para amarrar una tienda de campaña y una esterilla en moto de forma segura, colócalas en sentido transversal sobre el rulo trasero o longitudinal sobre las tapas de las maletas laterales, nunca sueltas con pulpos elásticos de gancho metálico. Utiliza dos correas ROK Straps independientes cruzadas en paralelo, dejando las varillas de la tienda dentro de una funda resistente al agua y comprobando que la anchura total no supere la del manillar.",
+  "comparisonTable": {
+    "caption": "Sistemas recomendados para sujetar equipo de acampada en moto",
+    "headers": [
+      "Producto / Sistema",
+      "Tipo de sujeción",
+      "Carga de trabajo",
+      "Ventaja principal en ruta",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "ROK Straps 18-60\" Heavy Duty",
+        "Correa plana + tramo elástico",
+        "45 kg por pareja",
+        "Mantiene tensión continua aunque la bolsa se asiente",
+        "24€ - 32€"
+      ],
+      [
+        "SW-Motech Drybag 600",
+        "Rulo estanco de 60L con anillas",
+        "Hasta 15-20 kg en sillín/parrilla",
+        "Aloja tienda, saco y esterilla dentro o encima",
+        "80€ - 105€"
+      ],
+      [
+        "Pulpos elásticos tradicionales",
+        "Cordón elástico con gancho de acero",
+        "Baja / Inestable en baches",
+        "Baratos, pero peligrosos si sueltan un gancho",
+        "8€ - 15€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ROK Straps 18-60\" Heavy Duty",
+      "badge": "Estándar de oro en sujeción",
+      "bestFor": "Amarrar tiendas de campaña, esterillas, rulos y bolsas estancas sin ganchos metálicos que puedan saltar o rayar la moto",
+      "category": "Correas de amarre para moto",
+      "capacitySpec": "Longitud regulable de 45 cm a 150 cm (25 mm de ancho)",
+      "materialSpec": "Cincha de poliéster de alta tenacidad + núcleo de caucho natural",
+      "mountSpec": "Lazos en los extremos que abrazan el subchasis o la parrilla",
+      "waterproofSpec": "Resistente a lluvia, barro y radiación UV",
+      "priceRange": "24€ - 32€",
+      "keySpecs": [
+        "Extremos en bucle sin ganchos metálicos: cero arañazos y cero riesgo de latigazo",
+        "Combinación de cincha rígida ajustable y sección elástica que absorbe vibraciones",
+        "Hebilla central de liberación rápida manipulable incluso con guantes",
+        "Capacidad de carga de hasta 45 kg en el juego de dos correas"
+      ],
+      "pros": [
+        "No se aflojan cuando la esterilla o la tienda se comprimen con los kilómetros",
+        "Fijan con firmeza sobre tubos de subchasis, estriberas o anillas de maletas"
+      ],
+      "cons": [
+        "Hay que recoger la cinta sobrante para que no flamee ni toque la rueda trasera",
+        "Más caras que unos pulpos de gasolinera, aunque duran años"
+      ],
+      "analysis": "Las ROK Straps 18-60\" Heavy Duty sustituyen con enorme ventaja a los pulpos clásicos. Su tramo elástico absorbe el asentamiento de una esterilla hinchable o del tejido de la tienda tras los primeros baches, manteniendo la tensión constante sin estrangular las varillas.",
+      "queryES": "ROK Straps Heavy Duty moto",
+      "queryUS": "ROK Straps 18-60 Heavy Duty motorcycle"
+    },
+    {
+      "name": "SW-Motech Drybag 600",
+      "badge": "Base estanca de gran formato",
+      "bestFor": "Viajeros de mototurismo y acampada que buscan meter todo el campamento en un solo rulo impermeable o amarrar la tienda encima",
+      "category": "Rulo estanco de sillín",
+      "capacitySpec": "60 litros",
+      "materialSpec": "Tarpaulin PVC 500D impermeable con costuras termoselladas",
+      "mountSpec": "4 puntos de anclaje integrados y correas incluidas",
+      "waterproofSpec": "Estanco IPX6 mediante cierre enrollable",
+      "priceRange": "80€ - 105€",
+      "keySpecs": [
+        "Boca ancha de carga superior que facilita meter tiendas largas o sacos gruesos",
+        "Anillas soldadas en los laterales para apilar bolsas más pequeñas o esterillas encima",
+        "Base estable que se adapta bien al asiento del pasajero y a parrillas traseras",
+        "Fácil de limpiar con un manguerazo tras etapas con barro"
+      ],
+      "pros": [
+        "En 60 litros suele caber tienda compacta, saco y esterilla juntos sin dejar nada fuera",
+        "Incluye correas de fijación básica y asa acolchada de transporte"
+      ],
+      "cons": [
+        "Si metes una tienda mojada dentro, humedecerá el saco salvo que uses bolsas separadoras",
+        "Muy voluminoso para motos deportivas con colín corto"
+      ],
+      "analysis": "El SW-Motech Drybag 600 resuelve el dilema clásico de llevar la tienda fuera o dentro: por sus dimensiones admite muchas tiendas de 2 personas con varillas de 40-45 cm en su interior, y si prefieres llevar la tienda fuera por si está húmeda, sus anillas superiores permiten amarrarla encima con seguridad.",
+      "queryES": "SW-Motech Drybag 600 moto",
+      "queryUS": "SW-Motech Drybag 600 tail bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orientacion-y-reparto-pesos",
+      "heading": "Cómo orientar tienda y esterilla: transversal en rulo vs longitudinal en maleta",
+      "level": 2,
+      "paragraphs": [
+        "La tienda de campaña y la esterilla son piezas largas y relativamente ligeras, pero con mucho volumen. Si viajas solo con un rulo estanco sobre el asiento del pasajero, la posición más natural es amarrar la tienda de forma transversal justo detrás de tu espalda o sobre el propio rulo, asegurándote de que los extremos no sobresalgan más allá de la anchura del manillar.",
+        "Si llevas maletas laterales de aluminio con anillas en la tapa, repartir la tienda en una maleta y la esterilla en la otra en sentido longitudinal (de delante hacia atrás) mejora mucho la aerodinámica y evita que la moto parezca un velero cuando sopla viento lateral."
+      ],
+      "bullets": [
+        "Coloca lo más pesado (la tienda con sus varillas y piquetas) lo más cerca posible del centro de la moto y abajo.",
+        "La esterilla de espuma o hinchable es muy ligera pero voluminosa: puede ir arriba del todo sin afectar al centro de gravedad."
+      ]
+    },
+    {
+      "id": "por-que-evitar-pulpos-metalicos",
+      "heading": "Por qué debes jubilar los pulpos elásticos de gancho metálico",
+      "level": 2,
+      "paragraphs": [
+        "Un pulpo elástico convencional tiene dos defectos críticos en moto: cede ante la fuerza de un bache fuerte —dejando que la tienda baile o se deslice hacia el escape— y sus ganchos de acero pueden soltarse bajo tensión y golpear el carenado, la visera o la mano.",
+        "Las correas mixtas tipo ROK Straps eliminan ambos riesgos gracias a sus extremos de lazo cerrado que rodean el tubo del subchasis o el asa de la maleta, y a su hebilla de ajuste que fija la longitud exacta antes de tensar el tramo de goma."
+      ],
+      "table": {
+        "caption": "Puntos de amarre recomendados y zonas prohibidas en la moto",
+        "headers": [
+          "Zona de la moto",
+          "¿Apta para amarrar?",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Subchasis trasero / asas de pasajero",
+            "Sí (recomendada)",
+            "Pieza estructural rígida capaz de soportar tensión continua"
+          ],
+          [
+            "Anillas en tapa de maleta aluminio",
+            "Sí (hasta 5 kg)",
+            "Diseñadas para carga ligera exterior como esterillas o tienda"
+          ],
+          [
+            "Intermitentes o portamatrículas plástico",
+            "No (prohibida)",
+            "Se parten con la vibración y pueden dejar caer la carga a la rueda"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-paso-a-paso-amarre",
+      "heading": "Técnica paso a paso para un amarre inamovible sobre el rulo",
+      "level": 3,
+      "paragraphs": [
+        "Antes de subir la tienda a la moto, comprueba que las piquetas metálicas y las puntas de las varillas quedan bien envueltas dentro de su bolsa para que no perforen la lona del rulo estanco con las vibraciones. Si la tienda tiene asas o pasadores textiles en la funda, pasa las correas por dentro de esas asas: así, aunque la funda resbale lateralmente, no podrá salirse de la moto.",
+        "Coloca dos correas paralelas separadas unos 25-30 cm entre sí. Pasa los bucles por el subchasis o las anillas de la parrilla, abrocha las hebillas sobre la tienda y tensa hasta que la parte elástica quede estirada aproximadamente al 60% de su recorrido."
+      ],
+      "callout": {
+        "label": "Regla de los 50 kilómetros",
+        "text": "Para siempre tras los primeros 30-50 km de ruta para comprobar la tensión. Las esterillas enrolladas y los tejidos de la tienda se comprimen con el traqueteo y suelen pedir un par de centímetros extra de apriete."
+      }
+    },
+    {
+      "id": "proteccion-agua-y-escape",
+      "heading": "Protección frente a la lluvia y distancia de seguridad con el escape",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de fundas de tienda de campaña originales no son impermeables sino meramente resistentes a salpicaduras. Si llueve en autovía, el agua pulverizada por la rueda trasera empapará la tienda por la costura en media hora. Métela dentro de una bolsa estanca ligera tipo drysack antes de amarrarla fuera.",
+        "Vigila también los extremos sueltos de las correas: haz un nudo simple o sujétalos con velcro para que ningún cabo quede colgando cerca de la cadena de transmisión, del neumático trasero o del silencioso caliente."
+      ],
+      "bullets": [
+        "En motos trail con escape alto, deja un mínimo de 10 cm libres o usa un protector térmico si la bolsa se acerca.",
+        "Guarda la tienda mojada por la mañana en el exterior sobre el rulo para no mojar el saco de dormir ni la ropa seca."
+      ]
+    },
+    {
+      "id": "errores-normativa-y-anchura",
+      "heading": "Anchura legal y visibilidad de luces al cargar bultos largos",
+      "level": 2,
+      "paragraphs": [
+        "Si montas una tienda cuyas varillas miden 55 cm de largo de forma transversal sobre el colín de una moto estrecha, comprueba que no tapa el piloto trasero ni los intermitentes cuando te sientas encima y la suspensión baja.",
+        "Para rutas frecuentes en moto, merece la pena invertir en una tienda de trekking con varillas plegadas cortas (35 a 42 cm), ya que cabe transversalmente sin sobresalir del perfil de la moto ni engancharse en peajes o ramas en pistas estrechas."
+      ],
+      "bullets": [
+        "Mide la longitud empaquetada de tu tienda antes de planificar el viaje: menos de 45 cm es la medida ideal para moto.",
+        "Evita amarrar bultos que oculten la matrícula o el catadióptrico trasero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor llevar la tienda de campaña dentro del rulo estanco o atada por fuera?",
+      "answer": "Si cabe dentro del rulo estanco (como el SW-Motech Drybag 600), irá más protegida del agua y del polvo. Sin embargo, si recoges la tienda mojada por el rocío de la mañana, atarla por fuera encima del rulo evita mojar el resto del equipaje seco."
+    },
+    {
+      "question": "¿Cuántas correas ROK Straps necesito para amarrar una tienda y una esterilla?",
+      "answer": "Un juego de dos correas ROK Straps Heavy Duty es suficiente para fijar firmemente tienda y esterilla sobre un rulo o parrilla, siempre que queden paralelas, pasen por las asas de las fundas y se compruebe la tensión tras los primeros kilómetros."
+    },
+    {
+      "question": "¿Qué longitud máxima debe tener una tienda para llevarla transversalmente en moto?",
+      "answer": "Lo ideal es que la funda empaquetada mida entre 35 y 45 centímetros de largo. A partir de 55-60 cm empieza a sobresalir demasiado por los laterales en motos trail medias y naked, aumentando el riesgo de golpes o turbulencias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

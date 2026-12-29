@@ -1,0 +1,279 @@
+{
+  "id": 189,
+  "slug": "lomo-bolsa-estanca-moto-40l-60l-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "Lomo 40L y 60L Motorcycle Dry Bag: Análisis Estanco Económico",
+  "metaDescription": "Análisis de Lomo Dry Bag 40L: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Lomo Dry Bag 60L en Amazon ES y USA.",
+  "primaryKeyword": "lomo dry bag moto opiniones",
+  "secondaryKeywords": [
+    "lomo dry bag 40l",
+    "lomo dry bag 60l",
+    "givi ea115bk 40l",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en lomo dry bag moto opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Lomo Dry Bag 40L",
+    "Lomo Dry Bag 60L",
+    "Givi EA115BK 40L"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "40 litros o 60 litros (roll-top)",
+    "material": "Lona PVC tarpaulin con costuras soldadas RF",
+    "mountSystem": "Bucles de amarre para correas sobre sillín/parrilla",
+    "waterproofRating": "100% impermeable bajo lluvia torrencial",
+    "maxLoadKg": "10 a 15 kg según parrilla de la moto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "8 min",
+  "wordCount": 1556,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bolsas estancas Lomo 40L y 60L Motorcycle Dry Bag son rulos de lona PVC termosoldada con cierre roll-top que ofrecen estanqueidad total bajo lluvia intensa por una fracción del precio de las marcas premium. La versión de 40 litros es la medida más equilibrada para viajes de hasta una semana en el asiento del pasajero, mientras que la de 60 litros resulta ideal para transportar tienda de campaña y saco en rutas largas.",
+  "comparisonTable": {
+    "caption": "Lomo Dry Bag 40L frente a Lomo Dry Bag 60L y Givi EA115BK 40L",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Dimensiones orientativas",
+      "Material y sellado",
+      "Amarres incluidos",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Lomo Dry Bag 40L",
+        "40 litros",
+        "~52 x 30 cm",
+        "PVC Tarpaulin soldado RF",
+        "Bucles de cinta + correa hombro",
+        "32€ - 45€"
+      ],
+      [
+        "Lomo Dry Bag 60L",
+        "60 litros",
+        "~62 x 35 cm",
+        "PVC Tarpaulin soldado RF",
+        "Bucles de cinta + correa hombro",
+        "38€ - 52€"
+      ],
+      [
+        "Givi EA115BK 40L",
+        "40 litros",
+        "~54 x 30 cm",
+        "PVC Tarpaulin 840D termosellado",
+        "Incluye 2 elásticos de sujeción",
+        "60€ - 78€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lomo Dry Bag 40L",
+      "badge": "Compra maestra en relación precio-estanqueidad",
+      "bestFor": "Escapadas de 3 a 7 días en cualquier moto naked, trail o sport-touring sin instalar maletas rígidas",
+      "category": "Rulo estanco de sillín",
+      "capacitySpec": "40 litros reales tras tres vueltas de cierre",
+      "materialSpec": "Lona PVC tarpaulin de alto gramaje con costuras soldadas por radiofrecuencia",
+      "mountSpec": "Pasadores textiles superiores/laterales para cinchas o ROK Straps",
+      "waterproofSpec": "Cierre enrollable roll-top 100% impermeable",
+      "priceRange": "32€ - 45€",
+      "keySpecs": [
+        "Boca ancha superior (estilo petate de carga transversal) muy cómoda para buscar ropa",
+        "Asa lateral acolchada y bandolera desmontable para llevarla fuera de la moto",
+        "Sin cremalleras en el compartimento principal: cero puntos débiles frente al agua",
+        "Paneles reflectantes discretos para visibilidad nocturna"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 45 euros con estanqueidad real demostrada",
+        "Su longitud de unos 52 cm no sobresale en exceso por los lados de la moto",
+        "Se limpia en un minuto con agua tras rodar bajo barro o lluvia"
+      ],
+      "cons": [
+        "No incluye correas específicas de amarre a la moto (conviene comprar ROK Straps aparte)",
+        "Sin estructura rígida interna: si va casi vacía debes tensar bien las cinchas"
+      ],
+      "analysis": "Quien busca opiniones sobre la Lomo Dry Bag 40L descubre rápido por qué es un fenómeno entre motoviajeros británicos y europeos: cuesta menos de la mitad que un rulo de marca moto tradicional y aguanta años de lluvia, polvo y sol sin calar una gota. Su formato de carga ancha (tipo duffle) es mucho más práctico en el hotel que los petates antiguos que solo abrían por un extremo.",
+      "queryES": "Lomo 40L dry bag moto",
+      "queryUS": "Lomo 40L motorcycle dry bag"
+    },
+    {
+      "name": "Lomo Dry Bag 60L",
+      "badge": "Para expedición y camping",
+      "bestFor": "Rutas largas con tienda de campaña, esterilla y saco de dormir sobre parrilla ancha o asiento trasero despejado",
+      "category": "Rulo estanco gran capacidad",
+      "capacitySpec": "60 litros reales",
+      "materialSpec": "Lona PVC tarpaulin gruesa con uniones termosoldadas",
+      "mountSpec": "Bucles de amarre reforzados para correas de compresión",
+      "waterproofSpec": "100% impermeable con cierre roll-top de triple vuelta",
+      "priceRange": "38€ - 52€",
+      "keySpecs": [
+        "Espacio holgado para equipo de acampada completo más ropa de una semana",
+        "Base resistente al roce contra parrillas metálicas",
+        "Válida también para atar longitudinalmente si viajas solo",
+        "Disponible habitualmente en negro y amarillo alta visibilidad"
+      ],
+      "pros": [
+        "Por apenas unos euros más que la 40L ganas 20 litros extra de volumen",
+        "Permite guardar varillas de tienda largas sin desmontar"
+      ],
+      "cons": [
+        "En motos estrechas (naked o trail pequeñas) puede sobresalir bastante si se monta transversal",
+        "Cargada al máximo pesa mucho y eleva el centro de gravedad"
+      ],
+      "analysis": "La Lomo Dry Bag 60L es tentadora por su mínima diferencia de precio frente a la de 40 litros, pero conviene medir primero el ancho de tu colín. Si no acampas y solo llevas ropa, la de 40L queda mucho más recogida y estable en autopista.",
+      "queryES": "Lomo 60L dry bag moto",
+      "queryUS": "Lomo 60L motorcycle dry bag"
+    },
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Alternativa con elásticos incluidos",
+      "bestFor": "Motoristas que prefieren marca italiana conocida y un kit listo para montar nada más abrir la caja",
+      "category": "Bolsa rulo estanca",
+      "capacitySpec": "40 litros",
+      "materialSpec": "PVC Tarpaulin 840D de alta frecuencia",
+      "mountSpec": "Incluye 2 correas elásticas con ganchos plásticos",
+      "waterproofSpec": "IPX5 impermeable",
+      "priceRange": "60€ - 78€",
+      "keySpecs": [
+        "Incluye cinchas de fijación básicas en el paquete",
+        "Bandolera acolchada y asa de transporte",
+        "Acabado mate uniforme con logotipos reflectantes",
+        "Tamaño equivalente al Lomo 40L"
+      ],
+      "pros": [
+        "Viene lista para sujetar a la moto sin comprar accesorios extra",
+        "Buena disponibilidad de recambios en tiendas de moto"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Lomo 40L para una capacidad y estanqueidad equivalentes",
+        "Los elásticos de serie son menos precisos que unas correas ROK Straps"
+      ],
+      "analysis": "La Givi EA115BK 40L es una bolsa muy correcta, pero la Lomo 40L combinada con un juego de ROK Straps Heavy Duty sigue costando parecido o menos y ofrece un sistema de amarre mucho más firme.",
+      "queryES": "Givi EA115BK bolsa rulo 40L",
+      "queryUS": "Givi EA115BK 40L dry bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-40l-vs-60l",
+      "heading": "Lomo 40L vs 60L: qué tamaño encaja mejor en tu moto",
+      "level": 2,
+      "paragraphs": [
+        "La duda más habitual antes de comprar es si elegir la Lomo de 40 litros o saltar directamente a la de 60 litros por unos seis euros de diferencia. La respuesta depende de dos factores: la anchura trasera de tu moto y si viajas con equipo de acampada.",
+        "La Lomo 40L mide alrededor de 52 cm de ancho una vez cerrada, lo que encaja dentro de la anchura del manillar de casi cualquier moto naked, trail o custom. La Lomo 60L ronda los 62 cm de largo y tiene mayor diámetro; si la montas atravesada sobre una naked corta sin maletas laterales que la apoyen, los extremos tenderán a caer hacia abajo."
+      ],
+      "table": {
+        "caption": "Guía de elección entre Lomo Dry Bag 40L y 60L según viaje y moto",
+        "headers": [
+          "Escenario de viaje",
+          "Tamaño recomendado",
+          "Motivo práctico"
+        ],
+        "rows": [
+          [
+            "Viaje 3-7 días durmiendo en hotel/hostal",
+            "Lomo 40L",
+            "Sobra espacio para ropa, calzado y herramientas sin abultar"
+          ],
+          [
+            "Ruta de acampada (tienda + saco + esterilla)",
+            "Lomo 60L",
+            "Las varillas de tienda y el saco voluminoso requieren 60L"
+          ],
+          [
+            "Moto naked o deportiva de colín estrecho",
+            "Lomo 40L",
+            "No cuelga por los laterales ni tapa los intermitentes"
+          ],
+          [
+            "Maxi-trail con parrilla ancha o maletas",
+            "Lomo 40L o 60L",
+            "Apoya plana sobre el asiento trasero y las tapas de las maletas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estanqueidad-y-cierre-rolltop",
+      "heading": "Estanqueidad real del PVC termosoldado y cierre roll-top",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de que una bolsa de menos de 45 euros sea tan impermeable como una de 150 euros está en la ausencia total de cremalleras y costuras cosidas con hilo. Lomo fabrica estos rulos con lona PVC tarpaulin gruesa unida por soldadura de radiofrecuencia, creando una bañera continua.",
+        "Para garantizar que no entre agua ni a 120 km/h bajo lluvia torrencial, debes enrollar la boca superior un mínimo de tres vueltas completas sobre sí misma antes de abrochar las hebillas laterales y la cinta superior de compresión. Si enrollas menos de dos vueltas, la capilaridad puede meter humedad por las esquinas."
+      ],
+      "bullets": [
+        "Comprime el aire interior apoyando las rodillas antes de dar la tercera vuelta al cierre.",
+        "Evita meter objetos metálicos con aristas vivas (como desmontables o patas de hornillo) sin envolverlos en un trapo para no perforar el PVC desde dentro."
+      ]
+    },
+    {
+      "id": "como-amarrar-la-bolsa-sin-movimientos",
+      "heading": "Cómo sujetar una Lomo Dry Bag de forma segura al asiento o parrilla",
+      "level": 2,
+      "paragraphs": [
+        "Las bolsas Lomo incluyen pasadores o bucles de cinta cosidos en el exterior para pasar las correas de sujeción, pero no traen correas de moto específicas en la caja (solo la cinta bandolera para llevarla al hombro). Es fundamental comprar un par de cinchas de calidad con hebilla rápida o ROK Straps.",
+        "Pasa las correas por el subchasis o los soportes de las estriberas traseras, crúzalas por encima de la bolsa haciéndolas pasar por los bucles superiores de la Lomo y tensa alternando izquierda y derecha hasta que la bolsa quede inmóvil."
+      ],
+      "callout": {
+        "label": "Regla de los dos extremos",
+        "text": "Pasa siempre las correas por los bucles integrados de la bolsa. Así, aunque la carga se comprima con los baches, la bolsa no podrá deslizarse hacia delante contra tu espalda ni hacia atrás."
+      }
+    },
+    {
+      "id": "uso-como-bolsa-interior-o-modular",
+      "heading": "Orden interno en un petate sin compartimentos",
+      "level": 2,
+      "paragraphs": [
+        "Como cualquier rulo estanco puro, la Lomo 40L y la 60L son un único espacio diáfano sin bolsillos exteriores. Si metes todo suelto, acabarás vaciando media bolsa en el arcén cada vez que busques el traje de agua o una camiseta.",
+        "La solución más cómoda es usar cubos de compresión o bolsas de tela de colores distintos dentro del rulo: ropa limpia al fondo, neceser en un lado y el mono impermeable arriba del todo para sacarlo en diez segundos si empieza a llover."
+      ]
+    },
+    {
+      "id": "durabilidad-y-valor-real",
+      "heading": "Durabilidad a largo plazo y qué esperar por este precio",
+      "level": 2,
+      "paragraphs": [
+        "Tras varias temporadas de uso, las hebillas plásticas de serie aguantan bien siempre que no las pises al bajar la bolsa al suelo o las aplastes contra una piedra. El único desgaste habitual aparece en los roces contra aristas de parrillas metálicas sin goma si no se tensan bien las cinchas.",
+        "Por su precio contenido, la Lomo Dry Bag 40L es probablemente la forma más barata y fiable de equipar cualquier moto para viajar bajo cualquier clima sin invertir en herrajes ni maletas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: Lomo 40L o 60L y accesorios que necesitas",
+    "paragraphs": [
+      "Al añadir la Lomo Dry Bag a tu cesta en Amazon, recuerda incluir un juego de dos correas ROK Straps (18-60\" Heavy Duty) o cinchas de leva de 25 mm, ya que la bolsa no incluye amarres para la moto. Esta pareja cuesta unos 25 euros y te servirá para cualquier moto que tengas en el futuro.",
+      "Elige la Lomo 40L si viajas solo sin tienda de campaña o tienes una moto mediana/compacta. Elige la Lomo 60L únicamente si llevas equipo de camping voluminoso y dispones de una parrilla trasera amplia o maletas laterales donde apoyar sus extremos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Lomo Dry Bag 40L o 60L incluye correas para atarla a la moto?",
+      "answer": "No incluye correas específicas de amarre al subchasis (solo trae la cinta bandolera para transportarla al hombro). Conviene comprar aparte un par de correas tipo ROK Straps o cinchas de 25 mm."
+    },
+    {
+      "question": "¿Entra agua en la Lomo Dry Bag si llueve durante horas en autopista?",
+      "answer": "No, siempre que enrolles la boca superior un mínimo de tres vueltas completas y cierres bien las hebillas laterales. Las costuras están termosoldadas."
+    },
+    {
+      "question": "¿Cabe un casco integral dentro de la Lomo 40L?",
+      "answer": "Por diámetro de boca y anchura sí puede entrar un casco envuelto en su funda textil, aunque al ser una bolsa blanda no ofrece protección rígida frente a golpes si se cae al suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

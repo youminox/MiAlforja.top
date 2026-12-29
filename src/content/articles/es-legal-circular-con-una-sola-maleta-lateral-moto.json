@@ -1,0 +1,235 @@
+{
+  "id": 178,
+  "slug": "es-legal-circular-con-una-sola-maleta-lateral-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletas-laterales-rigidas",
+  "title": "¿Se Puede Viajar con una Sola Maleta Lateral en Moto? Estabilidad y Ley",
+  "metaDescription": "Guía práctica sobre circular con una sola maleta lateral moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "circular con una sola maleta lateral moto",
+  "secondaryKeywords": [
+    "circular con una sola maleta lateral moto",
+    "sw-motech legend gear lc2",
+    "givi e22n",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre circular con una sola maleta lateral moto",
+  "amazonBrandsModels": [
+    "SW-Motech Legend Gear LC2",
+    "Givi E22N"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "13,5L - 22L (maleta lateral individual)",
+    "material": "Lona encerada / ABS Monokey",
+    "mountSystem": "Soporte lateral SLC / Monokey PL",
+    "waterproofRating": "Bolsa interior estanca / Tapa con junta",
+    "maxLoadKg": "5 kg máx. recomendados en uso asimétrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min",
+  "wordCount": 1378,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, es legal circular en moto con una sola maleta lateral montada, siempre que esté bien fijada, no tape la matrícula ni los intermitentes y no supere los 0,50 metros desde el eje longitudinal (1,00 m de ancho máximo). En marcha, llevar una maleta estrecha y ligera apenas altera el equilibrio, pero superar los 8-10 kg en un solo lado genera tendencia a caer hacia ese costado y turbulencias en autopista.",
+  "comparisonTable": {
+    "caption": "Impacto real de circular con una sola maleta según tamaño y peso",
+    "headers": [
+      "Configuración",
+      "Peso cargado aprox.",
+      "Efecto aerodinámico",
+      "Estabilidad en curvas",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Alforja/maleta compacta (13L-22L)",
+        "2 - 4 kg",
+        "Inapreciable hasta 120 km/h",
+        "Neutra (se compensa sin pensar)",
+        "Ideal para uso diario o escapada corta"
+      ],
+      [
+        "Maleta de aluminio mediana (37L)",
+        "6 - 9 kg",
+        "Ligero tiro hacia el lado cargado a >110 km/h",
+        "Se nota al soltar el manillar o en cambios rápidos",
+        "Aceptable con carga moderada y precaución"
+      ],
+      [
+        "Maleta grande muy cargada (45L+)",
+        "10 - 14 kg",
+        "Resistencia asimétrica notable y rebufo lateral",
+        "Descompensación clara en frenada y parado",
+        "Desaconsejado; mejor repartir en dos o usar baúl"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech Legend Gear LC2",
+      "badge": "La mejor maleta individual estilizada",
+      "bestFor": "Motos retro, scrambler y naked con escape en un lado que solo admiten o buscan una alforja lateral individual",
+      "category": "Alforja lateral individual con soporte SLC",
+      "capacitySpec": "13,5 litros",
+      "materialSpec": "Lona encerada resistente al agua + cuero sintético Napalon",
+      "mountSpec": "Anclaje rápido de fibra de vidrio al soporte lateral SLC (se vende lado izquierdo o derecho por separado)",
+      "waterproofSpec": "Bolsa interior impermeable incluida de serie",
+      "priceRange": "150€ - 180€ (bolsa)",
+      "keySpecs": [
+        "Se vende de forma individual para montar solo en el lado contrario al escape elevado",
+        "Sistema de cierre rápido al soporte tubular SLC sin herramientas",
+        "Peso en vacío muy contenido (~1,1 kg) que no descompensa la moto"
+      ],
+      "pros": [
+        "Diseñada específicamente para circular con una sola bolsa lateral en scramblers y café racer",
+        "Estética clásica muy integrada sin parecer un baúl voluminoso"
+      ],
+      "cons": [
+        "Requiere comprar el soporte lateral SLC específico para tu modelo de moto",
+        "Capacidad justa de 13,5 litros (para portátil, impermeable y pequeños objetos)"
+      ],
+      "analysis": "La SW-Motech Legend Gear LC2 demuestra que viajar con una sola maleta lateral no es una rareza, sino la configuración estándar en decenas de motos scrambler y custom con escape alto en el lado derecho. Al ser estrecha y pesar poco más de un kilo vacía, su impacto en la dinámica de conducción es nulo incluso a ritmo alegre por carreteras de curvas.",
+      "queryES": "SW-Motech Legend Gear LC2 bolsa lateral",
+      "queryUS": "SW-Motech Legend Gear LC2 side bag"
+    },
+    {
+      "name": "Givi E22N",
+      "badge": "Opción rígida compacta para ciudad",
+      "bestFor": "Motoristas con herrajes Givi Monokey que quieren llevar una sola maleta estrecha y con llave en desplazamientos diarios",
+      "category": "Maletas laterales rígidas compactas",
+      "capacitySpec": "22 litros por maleta",
+      "materialSpec": "Tecnopolímero ABS ligero con apertura superior",
+      "mountSpec": "Sistema Givi Monokey sobre soportes laterales PL/PLR",
+      "waterproofSpec": "Tapa superior sellada frente a lluvia",
+      "priceRange": "140€ - 170€ (el par)",
+      "keySpecs": [
+        "Perfil muy estrecho (apenas 22,5 cm de ancho) ideal para filtrar entre tráfico",
+        "Apertura superior que evita que se caigan los objetos al abrir en parado",
+        "Cierre con llave Monokey desmontable en segundos"
+      ],
+      "pros": [
+        "Muy ligera y aerodinámica cuando se monta una sola unidad para ir a trabajar",
+        "Mucho más económica que las maletas grandes de aluminio"
+      ],
+      "cons": [
+        "No cabe un casco integral dentro",
+        "Normalmente se venden en pareja (aunque puedes montar solo una y guardar la otra)"
+      ],
+      "analysis": "Aunque las Givi E22N se comercializan habitualmente en pareja, muchos usuarios de motos trail y sport-turismo montan solo una de ellas entre semana para llevar el portátil, el traje de agua y la comida al trabajo sin sacrificar la agilidad en ciudad. Su apertura superior y sus escasos 22 litros mantienen el centro de gravedad bajo y la moto estrecha.",
+      "queryES": "Givi E22N maletas laterales",
+      "queryUS": "Givi E22N side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-legal-una-maleta-espana",
+      "heading": "Qué dice la ley sobre circular con una sola maleta lateral",
+      "level": 2,
+      "paragraphs": [
+        "En España (Reglamento General de Vehículos y normativa de la DGT) y en la gran mayoría de países europeos y latinoamericanos, no existe ninguna prohibición que obligue a llevar dos maletas laterales a la vez. De hecho, muchas motos homologadas de fábrica —como scramblers con escape alto derecho— solo ofrecen soporte y maleta para el lado izquierdo.",
+        "Lo que sí exige la ley y comprueban los agentes de tráfico es que la carga y el equipaje cumplan las dimensiones máximas de anchura, estén firmemente sujetos sin riesgo de caída y no oculten ningún dispositivo obligatorio de alumbrado o señalización."
+      ],
+      "bullets": [
+        "Anchura máxima en moto de dos ruedas: hasta 0,50 metros desde el eje longitudinal hacia cada lado (1,00 m total).",
+        "Visibilidad obligatoria: el intermitente trasero del lado de la maleta y la placa de matrícula deben verse sin obstáculos desde los ángulos reglamentarios.",
+        "ITV: los herrajes desmontables o maletas laterales con anclaje rápido no suelen requerir homologación como reforma si no modifican dimensiones fijas ni aristas cortantes; consulta siempre si tu soporte es fijo."
+      ]
+    },
+    {
+      "id": "estabilidad-dinamica-peso-asimetrico",
+      "heading": "Cómo afecta a la estabilidad y al manillar llevar peso en un solo lado",
+      "level": 2,
+      "paragraphs": [
+        "La física de una motocicleta es sorprendente: cuando ruedas en línea recta a velocidad constante, el efecto giroscópico de las ruedas y la geometría de dirección compensan automáticamente un pequeño desequilibrio lateral sin que tengas que hacer fuerza consciente en el manillar. Sin embargo, si sueltas ambas manos del manillar, notarás inmediatamente que la moto tiende a inclinarse ligeramente hacia el lado de la maleta.",
+        "El problema real aparece al combinar dos factores: mucha masa (más de 8-10 kilos) y mucha resistencia al viento (una maleta cuadrada de aluminio de 45 litros). En autopista por encima de 110-120 km/h, el aire empuja ese único cajón lateral creando un pequeño par de giro que obliga a corregir suavemente el contramanillar, además de hacer más pesadas las maniobras en parado al bajar la pata de cabra."
+      ],
+      "callout": {
+        "label": "Regla del lado izquierdo",
+        "text": "Si puedes elegir en qué lado montar una única maleta, ponla preferiblemente en el lado izquierdo (el mismo de la pata de cabra) si no llevas escape ahí, o recuerda vigilar el apoyo al aparcar: si pones 10 kg en el lado derecho, la moto quedará más vertical sobre la pata lateral y podría volcar con una racha de viento."
+      }
+    },
+    {
+      "id": "diferencia-aerodinamica-frenada",
+      "heading": "Comportamiento en curvas, frenada y viento lateral",
+      "level": 2,
+      "paragraphs": [
+        "En conducción fluida por puertos de montaña, una maleta compacta de 15 a 22 litros con 3 o 4 kilos dentro pasa casi inadvertida. Al inclinar hacia el lado cargado, la moto entra un ápice más rápido en la curva; al inclinar hacia el lado opuesto, pide un toque mínimo adicional en el manillar.",
+        "Donde debes extremar el tacto es en frenadas de emergencia sobre asfalto mojado o al pasar adelantando camiones con viento lateral racheado, ya que la superficie plana de una sola maleta grande genera un rebufo asimétrico que sacude brevemente el tren trasero."
+      ]
+    },
+    {
+      "id": "alternativas-si-no-quieres-peso-lateral",
+      "heading": "Alternativas más equilibradas para el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un juego de dos maletas grandes de aluminio (37L + 37L) para viajes largos y entre semana solo necesitas espacio para una mochila o el ordenador, puedes montar una sola maleta respetando un límite de 4-5 kilos, o bien optar por una bolsa de sillín centrada de 15-20 litros.",
+        "Centrar la carga sobre el eje longitudinal de la moto siempre ofrece una conducción más neutra y evita que la anchura de la maleta te limite al pasar entre retrovisores en atascos urbanos."
+      ],
+      "table": {
+        "caption": "Comparativa de opciones para llevar poco equipaje diario",
+        "headers": [
+          "Opción",
+          "Equilibrio de pesos",
+          "Anchura en tráfico",
+          "Seguridad con llave"
+        ],
+        "rows": [
+          [
+            "Una maleta lateral estrecha (13L-22L)",
+            "Muy bueno hasta 5 kg",
+            "Baja/Media (sobresale solo un lado)",
+            "Alta en modelos rígidos"
+          ],
+          [
+            "Bolsa de sillín centrada (20L)",
+            "Óptimo (simétrico en el eje)",
+            "Nula (dentro del ancho de la moto)",
+            "Baja (textil)"
+          ],
+          [
+            "Baúl trasero pequeño (30L-37L)",
+            "Simétrico pero alto y atrás",
+            "Nula (centrado)",
+            "Alta (caben cascos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-carga-una-maleta",
+      "heading": "Tres reglas si decides viajar con una sola maleta lateral",
+      "level": 3,
+      "paragraphs": [
+        "Primera: mantén la carga por debajo de 5-6 kilos y coloca los objetos más densos en el fondo pegados al soporte de la moto. Segunda: si tu moto tiene otra opción para objetos pesados (como una pequeña bolsa sobredepósito), mueve allí el candado o las herramientas. Tercera: comprueba siempre la presión de los neumáticos y evita circular con una maleta lateral enorme vacía o muy pesada a velocidades elevadas de autopista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden multar por llevar una sola maleta lateral en la moto?",
+      "answer": "No, siempre que la maleta esté bien sujeta, no tape la matrícula ni los intermitentes y no sobresalga más de 0,50 metros desde el eje longitudinal de la moto."
+    },
+    {
+      "question": "¿Se desgasta el neumático de forma desigual si viajo con una sola maleta?",
+      "answer": "Con cargas normales de 3 a 6 kilos en una maleta compacta el efecto sobre el desgaste del neumático es despreciable, ya que el piloto compensa la inclinación de forma imperceptible."
+    },
+    {
+      "question": "¿Es mejor poner la única maleta en el lado izquierdo o en el derecho?",
+      "answer": "Depende de dónde esté el escape y de la ergonomía al aparcar. Si tu moto tiene escape derecho, la maleta suele ir en el izquierdo, lo cual además ayuda a que la moto apoye firme sobre la pata de cabra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

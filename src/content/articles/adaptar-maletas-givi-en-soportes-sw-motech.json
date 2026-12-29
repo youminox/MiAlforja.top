@@ -1,0 +1,247 @@
+{
+  "id": 310,
+  "slug": "adaptar-maletas-givi-en-soportes-sw-motech",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Cómo Montar Maletas Givi o SHAD en Soportes SW-Motech con Kits Adaptadores",
+  "metaDescription": "Guía práctica sobre poner maletas givi en soportes sw motech: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "poner maletas givi en soportes sw motech",
+  "secondaryKeywords": [
+    "poner maletas givi en soportes sw motech",
+    "sw-motech pro side carrier",
+    "givi trekker outback evo",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre poner maletas givi en soportes sw motech",
+  "amazonBrandsModels": [
+    "SW-Motech PRO Side Carrier",
+    "Givi Trekker Outback EVO"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "36L - 48L por maleta",
+    "material": "Acero pintado al polvo 2,5 mm + kits de fijación metálicos",
+    "mountSystem": "SW-Motech PRO / EVO + Kits adaptadores Monokey o Cam-Side",
+    "waterproofRating": "Junta de estanqueidad en maleta",
+    "maxLoadKg": "10 kg por lado habituales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí es posible montar maletas Givi o SHAD en soportes laterales SW-Motech PRO y EVO utilizando los kits adaptadores oficiales de SW-Motech. Estos kits atornillan los tetones o pestillos específicos (Monokey, Monokey Cam-Side o SHAD 3P/SH) sobre el marco desmontable del herraje alemán, permitiéndote aprovechar maletas que ya tenías sin renunciar a la extracción rápida Quick-Lock.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de adaptadores SW-Motech según el tipo de maleta",
+    "headers": [
+      "Sistema de maleta",
+      "Ejemplos de maletas",
+      "Soporte SW-Motech compatible",
+      "Kit adaptador necesario",
+      "Observaciones"
+    ],
+    "rows": [
+      [
+        "Givi / Kappa Monokey",
+        "Trekker Dolomiti, V35/V37 (no), E41, TRK33/46",
+        "PRO Side Carrier / EVO",
+        "Kit adaptador Monokey para PRO/EVO",
+        "Válido para Monokey clásico (no Monokey Side curvo)"
+      ],
+      [
+        "Givi Monokey Cam-Side",
+        "Trekker Outback / Outback EVO",
+        "PRO Side Carrier / EVO",
+        "Kit adaptador Givi Cam-Side para PRO",
+        "Tetones específicos de aluminio con enganche inferior"
+      ],
+      [
+        "SHAD SH35 / SH36 / SH23",
+        "Maletas SHAD 3P System",
+        "PRO Side Carrier / EVO",
+        "Kit adaptador SHAD para PRO",
+        "Incluye barra adaptadora con los 3 puntos de apoyo"
+      ],
+      [
+        "SHAD Terra TR36 / TR47",
+        "Aluminio SHAD Terra",
+        "PRO Side Carrier (verificar 4P)",
+        "Kit adaptador específico o 4P",
+        "Comprobar referencia exacta según versión del herraje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO Side Carrier",
+      "badge": "El herraje modular más versátil",
+      "bestFor": "Motoristas que quieren desmontar los herrajes laterales en 30 segundos para el día a día y usar maletas SW-Motech, Givi o SHAD",
+      "category": "Soporte lateral desmontable Quick-Lock",
+      "capacitySpec": "Soporta maletas de hasta 45-48 litros por lado",
+      "materialSpec": "Acero de 2,5 mm con recubrimiento en polvo negro",
+      "mountSpec": "Cierres rápidos Quick-Lock de cuarto de vuelta + adaptadores intercambiables",
+      "waterproofSpec": "Tratamiento anticorrosión",
+      "priceRange": "240€ - 290€",
+      "keySpecs": [
+        "Sistema de extracción rápida que deja la moto limpia sin hierros entre semana",
+        "Superficie plana perforada compatible con múltiples kits adaptadores",
+        "Opcional cerradura antirrobo para bloquear el soporte al chasis"
+      ],
+      "pros": [
+        "Acero muy robusto diseñado para soportar vibraciones off-road",
+        "Te permite cambiar de marca de maletas en el futuro cambiando solo el kit adaptador"
+      ],
+      "cons": [
+        "El kit adaptador para Givi o SHAD se compra por separado (unos 25€-45€)",
+        "Para uso antirrobo permanente requiere añadir el kit de cerraduras Quick-Lock"
+      ],
+      "analysis": "El SW-Motech PRO Side Carrier es el favorito de quienes no quieren llevar un andamio metálico fijo todo el año. Gracias a sus pletinas perforadas y los tornillos de cuarto de vuelta, puedes montar el soporte en un minuto antes del viaje y adaptarlo mediante kits oficiales a maletas Givi Monokey, Outback o SHAD.",
+      "queryES": "SW-Motech PRO Side Carrier soporte",
+      "queryUS": "SW-Motech PRO Side Carrier"
+    },
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Maleta de aluminio de referencia",
+      "bestFor": "Viajeros trail que ya poseen maletas Givi Outback y cambian de moto instalando herrajes desmontables SW-Motech PRO",
+      "category": "Maleta lateral de aluminio (Monokey Cam-Side)",
+      "capacitySpec": "37 L o 48 L (versión normal y rebajada para escape)",
+      "materialSpec": "Aluminio anodizado o negro de 1,5 mm",
+      "mountSpec": "Sistema Monokey Cam-Side (compatible con kit adaptador SW-Motech)",
+      "waterproofSpec": "Junta perimetral en tapa desmontable",
+      "priceRange": "360€ - 420€ (unidad)",
+      "keySpecs": [
+        "Tapa desmontable por completo desde cualquier lado",
+        "Sistema de fijación antivibración reforzado en aluminio fundido",
+        "Asas integradas y pasacorreas superiores de acero"
+      ],
+      "pros": [
+        "Muy resistente a caídas en pistas de tierra",
+        "Reutilizable entre motos distintas usando adaptadores Cam-Side"
+      ],
+      "cons": [
+        "Requiere kit adaptador específico Cam-Side (no vale el Monokey estándar)",
+        "Peso elevado en vacío frente a maletas de plástico"
+      ],
+      "analysis": "Las Givi Trekker Outback EVO emplean el anclaje Monokey Cam-Side, distinto al Monokey tradicional de plástico. Si decides combinarlas con un soporte SW-Motech PRO Side Carrier, solo necesitas adquirir el kit de adaptadores Cam-Side de SW-Motech para lograr un encaje sin holguras ni ruidos metálicos.",
+      "queryES": "Givi Trekker Outback EVO maleta lateral",
+      "queryUS": "Givi Trekker Outback EVO side case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mezclar-herraje-y-maletas",
+      "heading": "Por qué muchos motoristas combinan soportes SW-Motech con maletas Givi o SHAD",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal es aprovechar la inversión previa. Un juego de maletas laterales de aluminio o de plástico de buena calidad supera fácilmente los 500 o 700 euros, mientras que al cambiar de moto solo necesitas renovar los herrajes específicos del nuevo chasis.",
+        "Además, los soportes fijos de Givi (PL o PL_CAM) suelen quedar atornillados de forma permanente a la moto. Si usas la moto a diario para ir a trabajar o hacer curvas de domingo sin equipaje, el sistema Quick-Lock de SW-Motech (gamas EVO y PRO) permite desmontar ambos marcos laterales en treinta segundos dejando apenas unos discretos puntos de anclaje."
+      ],
+      "bullets": [
+        "Ahorras tener que comprar un juego nuevo de maletas al cambiar de moto.",
+        "Disfrutas de la estética limpia de unos soportes desmontables entre semana.",
+        "Puedes montar alforjas blandas en el mismo soporte PRO quitando los tetones."
+      ]
+    },
+    {
+      "id": "diferencia-monokey-vs-cam-side",
+      "heading": "Error crítico: no confundir Givi Monokey estándar con Monokey Cam-Side",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir el kit adaptador en Amazon o en tienda, identifica exactamente qué sistema llevan tus maletas Givi. La marca italiana utiliza tres sistemas laterales distintos que no son intercambiables entre sí.",
+        "Las maletas Trekker (TRK33, TRK46), Dolomiti (DLM36) y los modelos clásicos de plástico emplean Monokey estándar (dos tetones inferiores y un gancho central superior). En cambio, las Trekker Outback de aluminio usan Monokey Cam-Side (más grueso, con gancho de aluminio y tetones específicos). Por último, las V35 y V37 utilizan Monokey Side curvo, que requiere un marco curvado y NO es compatible con el soporte plano SW-Motech PRO."
+      ],
+      "callout": {
+        "label": "Verifica la generación del soporte (PRO vs EVO)",
+        "text": "SW-Motech sustituyó la gama EVO por la actual gama PRO (con placa perforada más ancha). Aunque existen adaptadores para ambos, comprueba en la referencia del kit que coincide con tu versión de herraje, ya que el patrón de tornillos cambia."
+      }
+    },
+    {
+      "id": "adaptar-maletas-shad-en-sw-motech",
+      "heading": "Cómo montar maletas SHAD (3P System y Terra) en herrajes SW-Motech",
+      "level": 2,
+      "paragraphs": [
+        "Las maletas SHAD SH35, SH36 y SH23 utilizan el sistema 3P (tres puntos de fijación sin marco trasero completo), lo que a primera vista parece incompatible con un marco rectangular como el de SW-Motech. Sin embargo, SW-Motech comercializa un kit adaptador específico que añade la barra lateral inferior y el anclaje trasero para que la maleta SHAD encaje con total firmeza.",
+        "En el caso de las maletas de aluminio SHAD Terra (TR36 y TR47), que utilizan el sistema 4P con marco completo, verifica la compatibilidad exacta con el soporte PRO: al ser maletas con perfil plano y cuatro puntos de apoyo, en muchos modelos requieren el adaptador específico o directamente el herraje 4P de SHAD si el escape obliga a un recorte asimétrico."
+      ],
+      "table": {
+        "caption": "Checklist de montaje para evitar holguras y vibraciones",
+        "headers": [
+          "Paso de montaje",
+          "Par / Ajuste recomendado",
+          "Qué comprobar"
+        ],
+        "rows": [
+          [
+            "Fijatornillos en adaptadores",
+            "Loctite 243 (resistencia media)",
+            "Que los tetones no se aflojen con las vibraciones del monocilíndrico/bicilíndrico"
+          ],
+          [
+            "Ajuste del gancho de cierre",
+            "Sin juego lateral al tirar",
+            "Si la maleta baila, añade arandela fina o ajusta el tope de goma"
+          ],
+          [
+            "Distancia al silencioso de escape",
+            "Mínimo 3-4 cm libres",
+            "Especial atención si adaptas maletas simétricas en motos con escape elevado"
+          ],
+          [
+            "Tornillos Quick-Lock",
+            "Giro de 90 grados hasta tope",
+            "Comprobar que el pasador queda bloqueado en su ranura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anchura-total-y-escape-asimetrico",
+      "heading": "Cuidado con la anchura total y la asimetría del escape",
+      "level": 2,
+      "paragraphs": [
+        "Al adaptar maletas de otra marca sobre un soporte SW-Motech, ten en cuenta que los adaptadores añaden entre 1 y 2 centímetros extra de separación lateral respecto al montaje directo. En motos estrechas no supone problema, pero en maxitrails con escape lateral alto (como la BMW R1250GS, Africa Twin o Tenere 700), la maleta derecha puede quedar más separada si no usas una versión con recorte para el escape.",
+        "Mide la anchura total una vez montadas ambas maletas: en la mayoría de países europeos la carga lateral no debe sobresalir más de 50 cm a cada lado desde el eje longitudinal de la moto (1 metro de anchura total máxima orientativa según homologación estándar, aunque conviene revisar la ficha técnica)."
+      ],
+      "bullets": [
+        "Usa goma de recambio en los topes de apoyo si notas golpeteo metálico en baches.",
+        "Coloca el kit de cerradura antirrobo en al menos un tornillo Quick-Lock por lado para evitar que alguien suelte el soporte completo con las maletas puestas."
+      ]
+    },
+    {
+      "id": "conclusion-practica-adaptacion",
+      "heading": "Cuándo compensa adaptar y cuándo comprar el herraje de la misma marca",
+      "level": 3,
+      "paragraphs": [
+        "Compensa adaptar siempre que ya tengas unas buenas maletas Givi o SHAD en casa o quieras la ventaja desmontable de los soportes SW-Motech PRO. Si compras todo el conjunto desde cero y no necesitas quitar los herrajes entre semana, los soportes originales de la propia marca de la maleta suelen resultar algo más económicos y estrechos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Valen los adaptadores SW-Motech para las maletas Givi V35 o V37?",
+      "answer": "No. Las Givi V35 y V37 utilizan el sistema Monokey Side con perfil curvado hacia el colín de la moto, por lo que necesitan soportes curvos específicos PLX/PLXR de Givi y no encajan en los marcos planos SW-Motech PRO."
+    },
+    {
+      "question": "¿Se pierde capacidad de carga al usar kits adaptadores?",
+      "answer": "No, los kits adaptadores metálicos de SW-Motech mantienen la capacidad de carga nominal del soporte PRO Side Carrier (habitualmente 10 kg por lado), siempre respetando el límite máximo del subchasis de tu moto."
+    },
+    {
+      "question": "¿Necesito taladrar las maletas Givi para ponerlas en soportes SW-Motech?",
+      "answer": "No hace falta taladrar nada en las maletas. Los kits adaptadores se atornillan directamente en los agujeros ya mecanizados del soporte lateral SW-Motech para replicar los tetones originales de Givi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

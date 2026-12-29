@@ -1,0 +1,229 @@
+{
+  "id": 321,
+  "slug": "alforjas-simetricas-vs-asimetricas-moto-escape-unico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alforjas-blandas-impermeables",
+  "title": "Alforjas Simétricas vs Asimétricas en Motos con Escape Lateral Único",
+  "metaDescription": "Guía práctica sobre alforjas asimetricas escape unico moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "alforjas asimetricas escape unico moto",
+  "secondaryKeywords": [
+    "alforjas asimetricas escape unico moto",
+    "sw-motech legend gear lc2",
+    "givi grt720 canyon",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre alforjas asimetricas escape unico moto",
+  "amazonBrandsModels": [
+    "SW-Motech Legend Gear LC2",
+    "Givi GRT720 Canyon"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "23 L - 50 L (configuración lateral)",
+    "material": "Lona encerada / Napalon o Cordura 1200D con Hypalon",
+    "mountSystem": "Soporte SLC asimétrico o Monokey Cam-Side",
+    "waterproofRating": "IPX5 con bolsa interior estanca",
+    "maxLoadKg": "5 - 10 kg por lado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En motos con escape lateral único elevado (como Triumph Scrambler, Ducati Scrambler o muchas trail monocilíndricas y bicilíndricas), montar alforjas simétricas suele dejar un lado sobresaliendo demasiado o peligroso por el calor. Un conjunto asimétrico (por ejemplo 13,5 L + 9,8 L, o herraje más separado con bolsa igual) mantiene la anchura centrada respecto al eje trasero, evita quemar la bolsa y cumple con el límite legal de 100 cm.",
+  "comparisonTable": {
+    "caption": "Alforjas simétricas vs asimétricas en motos con silenciador único lateral",
+    "headers": [
+      "Factor técnico",
+      "Conjunto simétrico",
+      "Conjunto asimétrico"
+    ],
+    "rows": [
+      [
+        "Anchura total de la moto",
+        "Más ancha en el lado del escape",
+        "Equilibrada respecto al eje central"
+      ],
+      [
+        "Capacidad útil total",
+        "Mayor (ej. 25 L + 25 L)",
+        "Ligeramente menor (ej. 13,5 L + 9,8 L)"
+      ],
+      [
+        "Distancia al silenciador",
+        "Requiere separador largo o escudo",
+        "Integrada por diseño en la bolsa corta"
+      ],
+      [
+        "Estabilidad con viento lateral",
+        "Centro aerodinámico desplazado",
+        "Más simétrica en autovía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech Legend Gear LC2",
+      "badge": "Referencia asimétrica para scrambler y naked",
+      "bestFor": "Motos retro, scrambler y roadster con escape lateral alto en un solo costado",
+      "category": "Alforjas laterales con soporte SLC",
+      "capacitySpec": "13,5 L (lado libre) + 9,8 L (LC1 lado escape)",
+      "materialSpec": "Lona encerada resistente al agua y piel sintética Napalon",
+      "mountSpec": "Soportes laterales específicos SW-Motech SLC con cierre rápido",
+      "waterproofSpec": "Incluye bolsas interiores impermeables",
+      "priceRange": "320€ - 390€ (con soportes)",
+      "keySpecs": [
+        "Permite combinar una LC2 grande de 13,5 L y una LC1 de 9,8 L sobre el escape",
+        "Anclaje en tres puntos con bloqueo automático en un segundo",
+        "Mantiene la simetría visual trasera sin ensanchar el lado derecho"
+      ],
+      "pros": [
+        "Estética clásica muy limpia con anchura mínima al pasar entre coches",
+        "Cero riesgo de contacto con el silenciador elevado"
+      ],
+      "cons": [
+        "Capacidad pensada para fines de semana, justa para viajes largos en pareja",
+        "Requiere comprar los herrajes SLC específicos para cada moto"
+      ],
+      "analysis": "La serie Legend Gear de SW-Motech demuestra por qué la asimetría inteligente funciona mejor en motos con escape alto. Al montar la bolsa LC1 más compacta sobre el silenciador y la LC2 de 13,5 litros en el lado despejado, la moto conserva exactamente la misma distancia desde el eje de la rueda hasta el borde exterior en ambos costados.",
+      "queryES": "SW-Motech Legend Gear LC2 LC1",
+      "queryUS": "SW-Motech Legend Gear LC2 saddlebag"
+    },
+    {
+      "name": "Givi GRT720 Canyon",
+      "badge": "Solución simétrica con bastidor desplazado",
+      "bestFor": "Motos trail con escape lateral único que priorizan tener 25 L + 25 L idénticos",
+      "category": "Alforjas trail de 50 litros",
+      "capacitySpec": "50 litros (25 L + 25 L)",
+      "materialSpec": "Cordura 1200D + Hypalon + base rígida interna",
+      "mountSpec": "Bastidores Monokey Cam-Side específicos para cada moto",
+      "waterproofSpec": "Bolsa interior IPX5 amarilla extraíble",
+      "priceRange": "450€ - 520€",
+      "keySpecs": [
+        "Bolsas de idéntico volumen montadas sobre herrajes con distinto desplazamiento",
+        "Aislamiento físico completo frente al calor del tubo de escape",
+        "Sistema de cierre rápido con llave al bastidor"
+      ],
+      "pros": [
+        "Misma capacidad en ambos lados para repartir la ropa fácilmente",
+        "Resistencia estructural alta en rutas mixtas y pistas"
+      ],
+      "cons": [
+        "El lado del escape sobresale entre 4 y 6 cm más que el lado opuesto",
+        "Mayor anchura total al circular por tráfico urbano denso"
+      ],
+      "analysis": "Cuando una moto trail lleva un solo escape lateral, los fabricantes de herrajes como Givi suelen mantener dos alforjas iguales (como las GRT720 de 25 litros) y compensar el espacio desplazando el bastidor derecho hacia afuera. Es una solución muy práctica por volumen, aunque conviene tener presente esa asimetría de anchura al pasar por pasos estrechos.",
+      "queryES": "Givi GRT720 Canyon alforjas",
+      "queryUS": "Givi GRT720 Canyon saddlebags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-escape-lateral-unico",
+      "heading": "El problema geométrico de las motos con escape lateral único",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de motos actuales montan un único silenciador en el lado derecho, dejando el lado izquierdo completamente despejado junto al basculante. Si colocas dos alforjas blandas universales sin soportes, la bolsa izquierda cae recta y pegada al subchasis, mientras que la derecha choca contra el protector del escape o queda peligrosamente cerca del calor.",
+        "Incluso con herrajes metálicos, existen dos filosofías opuestas para resolver este diseño: usar bolsas de distinto tamaño sobre soportes pegados a la moto, o montar dos bolsas idénticas separando más el bastidor del lado del escape."
+      ],
+      "bullets": [
+        "Escape bajo (naked o sport-turismo): permite alforjas simétricas con muy poca separación extra.",
+        "Escape alto tipo scrambler o trail: obliga a reducir la altura de la bolsa derecha o alejar el herraje.",
+        "Límite legal de anchura en Europa: 100 cm totales (50 cm desde el eje central hacia cada lado)."
+      ]
+    },
+    {
+      "id": "como-afecta-la-asimetria-a-la-conduccion",
+      "heading": "Cómo afecta la asimetría al reparto de pesos y a la aerodinámica",
+      "level": 2,
+      "paragraphs": [
+        "A velocidades de crucero en autovía, una diferencia de cinco centímetros de anchura entre el lado izquierdo y el derecho apenas se percibe si el peso está bien repartido. Sin embargo, si además de llevar el herraje más separado cargas la alforja grande hasta los topes mientras la pequeña va medio vacía, la moto tenderá a tirar ligeramente hacia un lado al soltar la presión del manillar.",
+        "El truco de mototurismo para compensar cualquier conjunto asimétrico es concentrar los elementos más densos (herramientas, candado de disco, botellas de agua, neceser) en la alforja más pegada al chasis, y dejar las prendas voluminosas pero ligeras (forro polar, saco de dormir, chubasquero) en el lado más separado o de mayor palanca."
+      ],
+      "table": {
+        "caption": "Guía de reparto de carga en conjuntos asimétricos",
+        "headers": [
+          "Lado de la moto",
+          "Tipo de carga ideal",
+          "Peso objetivo"
+        ],
+        "rows": [
+          [
+            "Lado pegado al chasis (sin escape)",
+            "Herramientas, agua, calzado, candado",
+            "55% - 60% del peso lateral"
+          ],
+          [
+            "Lado del escape (más separado)",
+            "Ropa, toalla, saco ligero, impermeable",
+            "40% - 45% del peso lateral"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-sin-herrajes-para-escape-alto",
+      "heading": "Soluciones para alforjas sin herrajes cuando hay un silenciador elevado",
+      "level": 3,
+      "paragraphs": [
+        "Si viajas sin bastidores metálicos en una moto con escape único alto, nunca apoyes una alforja blanda directamente sobre el embellecedor metálico del silenciador. Con las vibraciones y el calor continuo a ralentí en ciudad, incluso los tejidos con base ignífuga acaban deformando las hebillas o derritiendo el contenido plástico interior.",
+        "En estos casos conviene combinar una alforja lateral normal en el lado izquierdo con una bolsa más corta o elevada en el derecho, o instalar un separador térmico atornillado al propio tubo de escape que deje al menos 3 centímetros de cámara de aire ventilada."
+      ],
+      "callout": {
+        "label": "Control visual de anchura",
+        "text": "Si llevas alforjas simétricas con herraje asimétrico, recuerda al filtrar entre coches que el lado del escape sobresale más que el espejo o que tu rodilla izquierda."
+      }
+    },
+    {
+      "id": "normativa-anchura-y-visibilidad",
+      "heading": "Normativa de anchura máxima y visibilidad de intermitentes",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Reglamento General de Vehículos en España como las normativas técnicas equivalentes establecen que la anchura máxima de una motocicleta con equipaje no debe superar los 100 centímetros (1 metro), salvo casos muy concretos homologados de fábrica.",
+        "En motos estrechas con herrajes asimétricos, es frecuente que el lado izquierdo mida 42 cm desde el centro y el derecho alcance 48 cm. Aunque el conjunto sume 90 cm y sea legal, mide siempre desde el centro del neumático trasero hacia ambos bordes exteriores para evitar sorpresas en controles o al embarcar en ferris."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-sistema",
+      "heading": "Conclusión práctica: cuándo elegir simetría y cuándo asimetría",
+      "level": 2,
+      "paragraphs": [
+        "Elige un conjunto de alforjas asimétricas (bolsa pequeña en el lado del escape y grande en el contrario) si conduces una scrambler, una naked o una trail ligera, ruedas mucho por ciudad y valoras mantener la moto estrecha y visualmente equilibrada.",
+        "Opta por alforjas simétricas sobre bastidor desplazado si haces viajes largos de más de diez días, necesitas superar los 45 litros de capacidad lateral y no te importa que el costado derecho sobresalga unos centímetros adicionales."
+      ],
+      "bullets": [
+        "Rutas cortas y uso diario urbano: asimétricas de 10 L + 14 L.",
+        "Grandes viajes y mototurismo: simétricas de 25 L + 25 L con bastidor separado.",
+        "Comprueba siempre la simetría respecto al eje central de la rueda trasera antes de emprender viaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se nota al conducir que una alforja sea de 10 litros y la otra de 14 litros?",
+      "answer": "En marcha apenas se nota si repartes el peso equilibrado en báscula antes de montarlas. De hecho, al quedar más pegadas al centro de gravedad que unas maletas anchas, la moto suele sentirse más ágil en curvas enlazadas."
+    },
+    {
+      "question": "¿Puedo montar una sola alforja lateral en el lado sin escape?",
+      "answer": "Sí, muchos usuarios de motos scrambler o urbanas montan únicamente la alforja del lado izquierdo para el día a día. Con cargas moderadas de 3 a 5 kg no afecta a la estabilidad y mantiene el lado del escape limpio."
+    },
+    {
+      "question": "¿Qué distancia mínima debe haber entre la alforja y el tubo de escape?",
+      "answer": "Lo recomendable es mantener al menos 4 o 5 centímetros de aire libre entre el punto más caliente del silenciador y la base de la alforja, o bien usar un deflector térmico metálico si la distancia es menor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alforjas-moto-calidad-precio",
+    "mejores-alforjas-impermeables-moto-trail",
+    "rhinowalk-alforjas-impermeables-48l-analisis",
+    "givi-grt720-canyon-alforjas-trail-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

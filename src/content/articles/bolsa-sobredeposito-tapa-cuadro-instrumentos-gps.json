@@ -1,0 +1,229 @@
+{
+  "id": 196,
+  "slug": "bolsa-sobredeposito-tapa-cuadro-instrumentos-gps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Cómo Elegir la Altura de Bolsa Sobredepósito para No Tapar el Cuadro TFT",
+  "metaDescription": "Guía práctica sobre bolsa deposito tapa pantalla velocimetro: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "bolsa deposito tapa pantalla velocimetro",
+  "secondaryKeywords": [
+    "bolsa deposito tapa pantalla velocimetro",
+    "sw-motech pro micro",
+    "shad e03cl click system",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre bolsa deposito tapa pantalla velocimetro",
+  "amazonBrandsModels": [
+    "SW-Motech PRO Micro",
+    "Shad E03CL Click System"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "3L a 15L (perfil bajo / medio)",
+    "material": "Nailon balístico / Poliéster EVA",
+    "mountSystem": "PRO Tank Ring / Click System",
+    "waterproofRating": "Funda impermeable / IPX4",
+    "maxLoadKg": "3 - 5 kg recomendados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "5 min",
+  "wordCount": 1265,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que una bolsa sobredepósito no tape la pantalla TFT, el velocímetro ni el GPS situado sobre la tija, su altura máxima no debe superar los 12 a 15 cm en motos naked y sport-touring (o los 18 cm en trail con cuadro elevado). Además de la altura, es clave elegir un sistema de anillo rápido con riel deslizante (como SW-Motech PRO Micro o Shad E03CL) que permita retrasar la bolsa hacia el piloto.",
+  "comparisonTable": {
+    "caption": "Altura máxima recomendada de bolsa sobredepósito según arquitectura de moto",
+    "headers": [
+      "Tipo de moto",
+      "Posición del cuadro TFT / relojes",
+      "Altura máx. recomendada",
+      "Capacidad ideal sin tapar"
+    ],
+    "rows": [
+      [
+        "Deportiva / Naked compacta",
+        "Muy baja, pegada a la tija",
+        "10 - 13 cm",
+        "3L - 5L (perfil plano)"
+      ],
+      [
+        "Sport-Touring / Crossover",
+        "Media, inclinada hacia el piloto",
+        "14 - 17 cm",
+        "5L - 9L"
+      ],
+      [
+        "Trail / Maxi-Trail",
+        "Alta, tras cúpula vertical",
+        "18 - 22 cm",
+        "8L - 15L (base curva)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO Micro",
+      "badge": "Perfil ultrabajo ajustable",
+      "bestFor": "Naked, deportivas y motos con pantalla TFT baja o GPS montado en el manillar",
+      "category": "Bolsa sobredepósito de anillo magnético",
+      "capacitySpec": "3 litros (expansible a 5 litros)",
+      "materialSpec": "Nailon balístico 1680D con tapa y base en EVA laminado",
+      "mountSpec": "Anillo magnético SW-Motech PRO con guía deslizante",
+      "waterproofSpec": "Incluye funda impermeable",
+      "priceRange": "125€ - 145€ (sin anillo)",
+      "keySpecs": [
+        "Altura muy contenida de solo 11 cm cerrada para visión total del cuadro",
+        "Carril inferior con guía que permite ajustar la posición longitudinal al milímetro",
+        "Guía magnética Fidlock que alinea el enganche sin mirar",
+        "Pasacables frontal y trasero para cargar el móvil o GPS"
+      ],
+      "pros": [
+        "No oculta la parte inferior de las pantallas TFT ni choca con el manillar al girar",
+        "Acabado rígido que mantiene la forma aunque vaya vacía"
+      ],
+      "cons": [
+        "Capacidad limitada a objetos pequeños (cartera, móvil, llaves, gafas y powerbank)",
+        "Requiere comprar por separado el anillo PRO específico del modelo de moto"
+      ],
+      "analysis": "La SW-Motech PRO Micro es la solución definitiva cuando descubres que una bolsa de 12 litros tapa por completo los testigos de reserva e intermitentes de tu naked o deportiva. Sus 11 cm de altura y el riel inferior ajustable hacia atrás garantizan visibilidad limpia del velocímetro y total libertad de giro del manillar.",
+      "queryES": "SW-Motech PRO Micro bolsa deposito",
+      "queryUS": "SW-Motech PRO Micro tank bag"
+    },
+    {
+      "name": "Shad E03CL Click System",
+      "badge": "Compacta con llave",
+      "bestFor": "Motos con tapón de depósito adelantado donde se necesita una bolsa estrecha y bloqueable",
+      "category": "Bolsa sobredepósito Click System",
+      "capacitySpec": "3 litros (hasta 2 kg de carga)",
+      "materialSpec": "ABS termoformado resistente UV (1000 horas)",
+      "mountSpec": "Anillo Shad Click System con pulsador y cerradura",
+      "waterproofSpec": "Funda de lluvia incluida",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Diseño compacto y bajo pensado para no interferir con la instrumentación",
+        "Cerradura con llave integrada que fija la bolsa al depósito en paradas",
+        "Cremalleras bloqueables con candado y tiradores aptos para guantes",
+        "Asa de transporte y correa bandolera incluidas"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a otros sistemas de anillo rápido",
+        "Carcasa semirrígida que no se hunde ni toca la pintura del depósito"
+      ],
+      "cons": [
+        "No tiene carril deslizante longitudinal (posición fija sobre el tapón)",
+        "Con 3 litros justos, no cabe una botella de agua de medio litro grande"
+      ],
+      "analysis": "La Shad E03CL Click System apuesta por un tamaño minimalista que respeta la línea de visión hacia el cuadro TFT incluso en motos de ergonomía deportiva. Además, añade el plus de seguridad de bloquear el enganche con llave cuando paras a pagar en la gasolinera.",
+      "queryES": "Shad E03CL Click System",
+      "queryUS": "Shad E03CL tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tapa-el-cuadro-tft",
+      "heading": "Por qué una bolsa aparentemente normal tapa el cuadro o el GPS",
+      "level": 2,
+      "paragraphs": [
+        "El problema rara vez es solo la altura de la bolsa; casi siempre es una combinación entre la posición del tapón de gasolina y tu estatura sobre el asiento. En muchas motos modernas, el tapón de llenado está situado muy adelante, casi pegado a la tija de dirección.",
+        "Cuando anclas ahí una bolsa de 15 o 18 litros, su pared delantera queda justo en la línea diagonal que va desde tu casco hasta el tercio inferior de la pantalla TFT. Además, si montas el móvil o el navegador sobre las torretas del manillar, la bolsa puede ocultar la pantalla o incluso pulsar botones al girar en maniobras cerradas."
+      ],
+      "bullets": [
+        "Los pilotos de menos de 1,75 m tienen un ángulo de visión más rasante y sufren antes este bloqueo visual.",
+        "Las bolsas expansibles abiertas al máximo suelen tapar los testigos inferiores de intermitentes, neutro y temperatura."
+      ]
+    },
+    {
+      "id": "como-medir-antes-de-comprar",
+      "heading": "Cómo medir tu moto en 60 segundos antes de pedir la bolsa",
+      "level": 2,
+      "paragraphs": [
+        "No compres por capacidad en litros a ciegas; mide en centímetros sobre tu moto real. Siéntate en tu postura habitual de conducción con el casco puesto y pide a alguien que sujete una caja de cartón o un libro sobre el tapón del depósito.",
+        "Comprueba tres puntos críticos: que veas entera la línea inferior del cuadro TFT, que el manillar gire de tope a tope sin que la piña de luces o la maneta de freno golpeen la bolsa, y que el botón de arranque o la llave de contacto queden accesibles."
+      ],
+      "callout": {
+        "label": "Atención al giro completo del manillar",
+        "text": "Un fallo peligroso es montar una bolsa ancha que toca el botón del claxon o el cortacorrientes al girar el manillar a tope en un cambio de sentido lento. Verifica siempre ambos topes de dirección antes de salir a carretera."
+      }
+    },
+    {
+      "id": "ventaja-del-riel-deslizante",
+      "heading": "La importancia del anclaje desplazado o con riel ajustable",
+      "level": 2,
+      "paragraphs": [
+        "Los sistemas de anillo rápido de nueva generación (como el anillo PRO de SW-Motech o Givi TanklockED con placa ajustable) permiten taladrar o deslizar la base inferior de la bolsa varios centímetros hacia adelante o hacia atrás antes de fijarla.",
+        "Desplazar la bolsa 4 o 5 centímetros hacia tu cuerpo despeja por completo la zona de la tija, libera la visión del cuadro de instrumentos y deja espacio libre para usar un soporte de móvil en las torretas del manillar."
+      ],
+      "table": {
+        "caption": "Soluciones según la posición de tu navegador o pantalla",
+        "headers": [
+          "Ubicación del GPS / Cuadro",
+          "Tipo de bolsa recomendada",
+          "Ajuste necesario"
+        ],
+        "rows": [
+          [
+            "Cuadro TFT bajo + móvil en manillar",
+            "Perfil micro (3L - 5L, máx. 12 cm alto)",
+            "Retrasar base 3-4 cm hacia el piloto"
+          ],
+          [
+            "GPS en barra sobre cúpula (trail)",
+            "Bolsa media (8L - 12L, base inclinada)",
+            "Vigilar solo que no tape testigos bajos"
+          ],
+          [
+            "Semimanillares deportivos",
+            "Bolsa estrecha de 3L - 4L",
+            "Comprobar que no choque con depósitos de líquido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-al-sobredeposito-alto",
+      "heading": "Alternativas si necesitas más litros sin perder visibilidad",
+      "level": 3,
+      "paragraphs": [
+        "Si necesitas llevar 12 o 15 litros a mano pero tu moto no admite una bolsa alta sobre el depósito sin tapar el cuadro, la solución más limpia es combinar una bolsa micro de 3 a 5 litros delante con una bolsa de sillín trasera o una pernera de 2 litros.",
+        "También puedes elevar el soporte del GPS colocándolo en una barra auxiliar por encima del cuadro TFT (habitual en motos trail), dejando el espacio inferior libre para una bolsa de mayor volumen."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-bolsa-sobredeposito",
+      "heading": "Tres errores habituales que empeoran la visibilidad en ruta",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar el fuelle de expansión abierto por comodidad aunque la bolsa vaya medio vacía: esos 5 cm extra de altura bastan para ocultar la marcha engranada o el aviso de reserva.",
+        "El segundo es elegir bolsas con porta-mapas transparente muy inclinado hacia arriba que genera reflejos directos del sol hacia la visera del casco, y el tercero es sobrecargar el bolsillo superior con objetos duros que abomban la tapa hacia arriba."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una bolsa sobredepósito de 15 litros tapa siempre el cuadro en una moto naked?",
+      "answer": "En la inmensa mayoría de naked deportivas sí tapa al menos la parte inferior de la pantalla TFT y el acceso cómodo a la llave de contacto, salvo que midas más de 1,85 m o que la bolsa sea muy ancha y plana."
+    },
+    {
+      "question": "¿El anillo rápido del tapón puede rayar el depósito al girar la bolsa?",
+      "answer": "No. Tanto el sistema SW-Motech PRO como el Shad Click System y el Givi Tanklock mantienen la base de la bolsa suspendida varios milímetros por encima de la pintura del depósito, evitando cualquier rozamiento."
+    },
+    {
+      "question": "¿Es mejor una bolsa con imanes o con anillo rápido para ajustar la posición?",
+      "answer": "Las bolsas de imanes permiten moverlas atrás y adelante libremente sobre depósitos metálicos, pero muchas motos modernas tienen tapas plásticas sobre el depósito donde los imanes no agarran. En ese caso, un anillo rápido con riel deslizante ofrece la mejor sujeción sin rayar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

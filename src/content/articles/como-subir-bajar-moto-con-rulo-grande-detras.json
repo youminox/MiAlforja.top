@@ -1,0 +1,259 @@
+{
+  "id": 101,
+  "slug": "como-subir-bajar-moto-con-rulo-grande-detras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "Técnica Segura para Subir y Bajar de la Moto con un Petate Alto Atrás",
+  "metaDescription": "Guía práctica sobre como subir moto con rulo trasero alto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "como subir moto con rulo trasero alto",
+  "secondaryKeywords": [
+    "como subir moto con rulo trasero alto",
+    "givi ea115bk 40l",
+    "sw-motech drybag 600",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como subir moto con rulo trasero alto",
+  "amazonBrandsModels": [
+    "Givi EA115BK 40L",
+    "SW-Motech Drybag 600"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "30 a 60 litros",
+    "material": "PVC Tarpaulin 500D / TPU termosoldado",
+    "mountSystem": "Correas de tensión constante al subchasis",
+    "waterproofRating": "IPX5 - IPX6 (cierre roll-top)",
+    "maxLoadKg": "8 a 12 kg según subchasis"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para subir y bajar de la moto con un rulo trasero alto sin perder el equilibrio, deja el caballete lateral extendido, pisa con el pie izquierdo en la estribera del piloto mientras sujetas el freno delantero y pasa la pierna derecha flexionada por encima del asiento delantero, no por detrás del petate. Al bajar, repite el apoyo en la estribera o desliza la pierna hacia delante antes de retirar la pata de cabra.",
+  "comparisonTable": {
+    "caption": "Comparativa de maniobra según el volumen y la altura del rulo trasero",
+    "headers": [
+      "Tipo de petate",
+      "Altura extra sobre el sillín",
+      "Técnica recomendada",
+      "Riesgo principal",
+      "Modelo de referencia"
+    ],
+    "rows": [
+      [
+        "Rulo compacto (20L - 30L)",
+        "18 a 24 cm",
+        "Paso lateral con rodilla flexionada",
+        "Enganchar la bota con el borde del rulo",
+        "Givi EA115BK 40L (poco cargado)"
+      ],
+      [
+        "Petate medio (40L)",
+        "25 a 30 cm",
+        "Apoyo en estribera izquierda + freno",
+        "Desequilibrio si el suelo tiene pendiente",
+        "Givi EA115BK 40L"
+      ],
+      [
+        "Petate expedición (60L)",
+        "32 a 38 cm",
+        "Subida por estribera y paso frontal de pierna",
+        "Vuelco hacia la derecha por exceso de inercia",
+        "SW-Motech Drybag 600"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Equilibrio en altura y volumen",
+      "bestFor": "Viajes de 3 a 7 días en motos naked, sport-touring o trail medias sin perder maniobrabilidad",
+      "category": "Rulo estanco de sillín",
+      "capacitySpec": "40 litros",
+      "materialSpec": "PVC Tarpaulin 500D termosoldado de alta frecuencia",
+      "mountSpec": "Trabillas laterales integradas y correas elásticas de serie",
+      "waterproofSpec": "100% impermeable con cierre superior enrollable",
+      "priceRange": "55€ - 75€",
+      "keySpecs": [
+        "Diámetro contenido de 30 cm que limita la altura tras la espalda",
+        "Válvula de purga de aire ausente, pero compresión fácil al enrollar",
+        "Asa lateral acolchada y correa bandolera desmontable",
+        "Refuerzos reflectantes para visibilidad nocturna"
+      ],
+      "pros": [
+        "Mantiene un perfil más bajo que los petates de 60L al ir bien comprimido",
+        "No raya el colín y resiste lluvia intensa sin funda externa"
+      ],
+      "cons": [
+        "Las correas incluidas conviene sustituirlas por cintas rígidas o ROK Straps",
+        "Si se carga de forma irregular tiende a abultar en el centro"
+      ],
+      "analysis": "El Givi EA115BK de 40 litros marca el punto dulce para viajar solo sin convertir la parte trasera en un muro imposible de sortear. Su diámetro de unos 30 cm permite pasar la pierna con comodidad usando la técnica de estribera incluso en motos trail altas, siempre que expulses el aire sobrante antes de cerrar las hebillas laterales.",
+      "queryES": "Givi EA115BK 40L",
+      "queryUS": "Givi EA115BK 40L waterproof roll bag"
+    },
+    {
+      "name": "SW-Motech Drybag 600",
+      "badge": "Gran capacidad 60L",
+      "bestFor": "Expediciones largas con tienda de campaña, saco de dormir y equipo de acampada",
+      "category": "Petate trasero de gran volumen",
+      "capacitySpec": "60 litros",
+      "materialSpec": "Poliéster 500D con recubrimiento PVC de doble cara",
+      "mountSpec": "4 correas de lazo incluidas + anillas D de acero",
+      "waterproofSpec": "Soldadura estanca IPX6 con cierre roll-top",
+      "priceRange": "85€ - 110€",
+      "keySpecs": [
+        "Apertura longitudinal superior amplia para acceder sin deshacer todo el bulto",
+        "Base estable pensada para apoyar sobre asiento trasero y parrilla",
+        "Sistema modular con hebillas compatibles con otras bolsas Drybag",
+        "Bolsillo exterior lateral soldado con cremallera resistente al agua"
+      ],
+      "pros": [
+        "Traga equipo voluminoso con facilidad gracias a su boca ancha",
+        "Las anillas y correas incluidas ofrecen un anclaje muy sólido"
+      ],
+      "cons": [
+        "Su altura lleno supera los 34 cm, exigiendo técnica de subida por estribera",
+        "En motos deportivas o colines estrechos sobresale demasiado por los lados"
+      ],
+      "analysis": "El SW-Motech Drybag 600 es un referente cuando necesitas 60 litros reales de carga estanca. Precisamente por su envergadura, obliga a dominar el montaje desde la estribera izquierda: intentar lanzar la pierna por encima como en una moto vacía termina casi siempre golpeando el lateral del petate.",
+      "queryES": "SW-Motech Drybag 600",
+      "queryUS": "SW-Motech Drybag 600 tail bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-geometria",
+      "heading": "Por qué un rulo trasero bloquea el gesto habitual de montar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la moto está descargada, el movimiento natural consiste en elevar la pierna derecha estirada en arco por encima del colín. Al instalar un petate de 40 o 60 litros sobre el asiento del pasajero, elevas la barrera trasera entre 25 y 38 centímetros.",
+        "Intentar forzar el mismo barrido circular con botas rígidas de mototurismo o pantalón de cordura con protecciones en cadera y rodilla reduce la movilidad articular. El talón acaba golpeando la bolsa, empujando la moto hacia el lado contrario al caballete."
+      ],
+      "bullets": [
+        "Con cordura gruesa y forro térmico, la flexión de cadera cae cerca de un 25 %.",
+        "Un petate blando mal tensado cede al recibir un golpe de bota y desestabiliza el centro de gravedad.",
+        "En motos trail con asiento a 850 mm, un rulo alto sitúa el obstáculo por encima de 1,15 metros del suelo."
+      ]
+    },
+    {
+      "id": "tecnica-estribera-paso-a-paso",
+      "heading": "La técnica de la estribera: paso a paso sin riesgo de vuelco",
+      "level": 2,
+      "paragraphs": [
+        "Subir usando la estribera izquierda es el método estándar en escuelas de conducción trail y viajes con maletas altas. Aunque parezca que vas a forzar la pata de cabra, los caballetes laterales de motos de turismo y trail están diseñados para soportar el peso del conjunto más el impulso vertical si el suelo es firme.",
+        "Antes de apoyar el pie, gira el manillar ligeramente a la izquierda, engrana primera marcha para bloquear la rueda trasera y presiona la maneta del freno delantero con la mano derecha. Así evitas que la moto avance medio centímetro y se pliegue el caballete."
+      ],
+      "bullets": [
+        "Paso 1: Con la moto en primera y pata de cabra firme, sujeta ambos puños y frena delante.",
+        "Paso 2: Sube el pie izquierdo sobre la estribera del piloto manteniendo el peso centrado sobre la moto, nunca tirando hacia fuera.",
+        "Paso 3: Pasa la pierna derecha flexionada por el hueco entre el depósito y el rulo, deslizando la bota sobre el asiento del piloto.",
+        "Paso 4: Siéntate con suavidad, endereza la moto haciendo fuerza con el muslo derecho y recoge la pata de cabra."
+      ],
+      "callout": {
+        "label": "Regla de oro en terrenos blandos",
+        "text": "Si has aparcado sobre grava suelta, tierra húmeda o asfalto blando por el calor, coloca una base ensanchadora o una piedra plana bajo la pata de cabra antes de cargar peso en la estribera izquierda."
+      }
+    },
+    {
+      "id": "alternativa-paso-frontal",
+      "heading": "Cómo subir sin usar la estribera si el terreno es inestable",
+      "level": 2,
+      "paragraphs": [
+        "Si mides menos de 1,70 m o desconfías de la firmeza del suelo, existe una alternativa igual de limpia sin cargar el caballete. Consiste en situarte junto al lado izquierdo, sujetar el manillar y flexionar la rodilla derecha al máximo hacia el pecho.",
+        "En lugar de barrer hacia atrás, introduce la puntera de la bota derecha por encima del asiento delantero rozando casi el depósito. Puedes ayudarte agarrando brevemente tu propio tobillo derecho con la mano derecha si el pantalón de moto opone resistencia."
+      ],
+      "table": {
+        "caption": "Elección de maniobra según estatura, moto y firmeza del suelo",
+        "headers": [
+          "Escenario",
+          "Método más seguro",
+          "Precaución clave",
+          "Error a evitar"
+        ],
+        "rows": [
+          [
+            "Asfalto plano + moto trail alta",
+            "Subida por estribera izquierda",
+            "Primera marcha metida y freno delantero",
+            "Colgarse hacia fuera del manillar"
+          ],
+          [
+            "Grava o barro + rulo 40L",
+            "Paso frontal con rodilla al pecho",
+            "Cargar todo el peso en la pierna izquierda",
+            "Apoyar la pata sin base en tierra blanda"
+          ],
+          [
+            "Garaje estrecho + bolsa depósito",
+            "Desmontar bolsa depósito o paso lateral",
+            "Cuidar que la bota no raye el depósito",
+            "Hacer giro brusco de manillar al subir"
+          ],
+          [
+            "Pendiente lateral pronunciada",
+            "Subir siempre desde el lado cuesta arriba",
+            "Freno delantero bloqueado al enderezar",
+            "Aparcar con la caída hacia la derecha"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bajar-de-la-moto-sin-enganchones",
+      "heading": "Cómo bajar de la moto con seguridad al llegar a destino",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de caídas en parado ocurren al desmontar tras horas de ruta, cuando las piernas llegan fatigadas. Antes de moverte, apaga el motor en primera, extiende la pata de cabra hasta el tope y verifica con un leve balanceo que ha apoyado bien.",
+        "Para bajar, invierte la maniobra: inclina el cuerpo ligeramente hacia delante sobre el depósito, saca la pierna derecha hacia el frente por encima del sillín delantero o apóyate en la estribera izquierda manteniendo el freno delantero apretado hasta que ambos pies toquen el suelo."
+      ],
+      "bullets": [
+        "Nunca recojas el pie izquierdo de golpe sin comprobar que la pata de cabra está totalmente desplegada.",
+        "Si llevas bolsa sobredepósito alta, quita primero un lado o usa la estribera para ganar altura libre.",
+        "Evita aparcar cuesta abajo de frente: la inercia puede cerrar el caballete lateral al bajar."
+      ]
+    },
+    {
+      "id": "colocacion-rulo-y-carga",
+      "heading": "Cómo colocar el rulo para ganar espacio en el asiento",
+      "level": 2,
+      "paragraphs": [
+        "Un montaje inteligente reduce la dificultad de subir y bajar a la mitad. Si tu moto tiene parrilla trasera o baúl desmontado, retrasa el petate lo máximo posible hacia el colín para liberar cinco o diez centímetros extra en el asiento del piloto.",
+        "Además, coloca los objetos blandos y voluminosos (saco de dormir, chaqueta térmica) en los extremos del rulo y deja el centro algo más compacto. Al comprimir bien el cierre roll-top, la altura total baja varios centímetros y mejora también la aerodinámica."
+      ],
+      "bullets": [
+        "Orienta la apertura hacia un lateral o arriba, nunca con hebillas sueltas hacia tu espalda.",
+        "Usa correas planas tipo ROK Straps para que el petate no se deslice hacia delante en la primera frenada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper la pata de cabra al subir pisando la estribera?",
+      "answer": "En motos de serie bien mantenidas sobre asfalto u hormigón, la pata de cabra soporta sin problema el peso del piloto al subir por la estribera. El riesgo aparece solo si el tornillo del caballete está flojo, si el terreno es blando y se hunde, o si tiras de la moto hacia el lado izquierdo en lugar de subir verticalmente."
+    },
+    {
+      "question": "¿Es mejor colocar el rulo transversal o longitudinal?",
+      "answer": "Colocarlo transversalmente (de lado a lado sobre el asiento trasero) permite retrasarlo más y deja libre la zona del piloto, aunque ensancha la moto. En posición longitudinal ocupa parte de la parrilla y suele dejar un perfil más estrecho, pero en motos cortas puede empujarte hacia el depósito si no tienes buen apoyo trasero."
+    },
+    {
+      "question": "¿Qué hago si llevo bolsa sobredepósito y rulo alto a la vez?",
+      "answer": "Cuando se combinan ambos bultos, el hueco central desaparece para el paso frontal de la pierna. En ese caso, la técnica de la estribera izquierda es la más limpia: te elevas sobre la estribera y pasas la pierna flexionada justo por encima del asiento del piloto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

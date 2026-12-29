@@ -1,0 +1,296 @@
+{
+  "id": 202,
+  "slug": "givi-trk33n-trk46n-trekker-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Givi Trekker TRK33N y TRK46N: Análisis de Doble Apertura Selectiva",
+  "metaDescription": "Análisis de Givi TRK33N: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Givi TRK46N en Amazon ES y USA.",
+  "primaryKeyword": "givi trk33n trk46n opiniones",
+  "secondaryKeywords": [
+    "givi trk33n",
+    "givi trk46n",
+    "kappa kgr33 garda",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en givi trk33n trk46n opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Givi TRK33N",
+    "Givi TRK46N",
+    "Kappa KGR33 Garda"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "33L (TRK33N) / 46L (TRK46N)",
+    "material": "Tecnopolímero reforzado + cubierta aluminio anodizado",
+    "mountSystem": "Givi Monokey (lateral o top case)",
+    "waterproofRating": "Estanca con junta perimetral (equivalente lluvia intensa)",
+    "maxLoadKg": "10 kg por maleta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Givi Trekker TRK33N y TRK46N destacan por su sistema de doble apertura selectiva: permiten abrir toda la tapa lateral para cargar o solo la trampilla superior para sacar objetos pequeños sin que caiga el equipaje. Al compartir anclaje Monokey, puedes usarlas indistintamente como maletas laterales asimétricas o como baúl trasero de hasta 46 litros con gran resistencia a la lluvia.",
+  "comparisonTable": {
+    "caption": "Givi TRK33N frente a Givi TRK46N y Kappa KGR33 Garda",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "¿Cabe casco integral?",
+      "Doble apertura superior",
+      "Anclaje",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Givi TRK33N",
+        "33 litros",
+        "No (solo jet compacto)",
+        "Sí, trampilla superior + tapa completa",
+        "Monokey",
+        "230€ - 270€ (unidad)"
+      ],
+      [
+        "Givi TRK46N",
+        "46 litros",
+        "Sí (1 integral + equipo, o 2 jet)",
+        "Sí, trampilla superior + tapa completa",
+        "Monokey",
+        "245€ - 285€ (unidad)"
+      ],
+      [
+        "Kappa KGR33 Garda",
+        "33 litros",
+        "No (solo jet compacto)",
+        "No (apertura única completa)",
+        "Monokey",
+        "175€ - 210€ (unidad)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi TRK33N",
+      "badge": "Mejor lateral estrecha y lado escape",
+      "bestFor": "Usar como pareja lateral equilibrada o en el lado del escape alto para no ensanchar la moto",
+      "category": "Maleta rígida Monokey dual",
+      "capacitySpec": "33 litros (526 x 411 x 230 mm)",
+      "materialSpec": "Tecnopolímero reforzado con fibra de vidrio + lámina de aluminio anodizado",
+      "mountSpec": "Sistema Givi Monokey (requiere herraje PL/PLR o parrilla Monokey)",
+      "waterproofSpec": "Sellado perimetral en tapa principal y trampilla superior",
+      "priceRange": "230€ - 270€",
+      "keySpecs": [
+        "Selector giratorio interno para elegir apertura total o solo ventanilla superior",
+        "Bombín Security Lock con llave de seguridad",
+        "Peso contenido de unos 4,3 kg frente a maletas 100% metálicas"
+      ],
+      "pros": [
+        "Solo 23 cm de fondo, ideal para filtrar en tráfico o compensar escapes altos",
+        "La trampilla superior evita que se desparrame la ropa al abrir en ruta",
+        "Compatible tanto con parrilla trasera como con soportes laterales Monokey"
+      ],
+      "cons": [
+        "No cabe un casco integral en su interior por sus 23 cm de anchura",
+        "La estética de aluminio es una cubierta decorativa sobre tecnopolímero"
+      ],
+      "analysis": "La Givi TRK33N es la pieza favorita de quienes buscan equipaje trail asfáltico sin convertir la moto en un camión. Al tener solo 230 mm de fondo, montada en el lado del silencioso junto a una TRK46N en el lado opuesto consigue una simetría visual y dinámica muy lograda. Además, la trampilla superior resulta adictiva en viajes: sacas la cámara, los guantes o el chubasquero sin soltar la cincha elástica interna.",
+      "queryES": "Givi TRK33N Trekker maleta",
+      "queryUS": "Givi TRK33N Trekker case"
+    },
+    {
+      "name": "Givi TRK46N",
+      "badge": "Más polivalente (baúl o lateral grande)",
+      "bestFor": "Quienes necesitan guardar un casco integral o buscan un baúl trasero robusto de 46 litros",
+      "category": "Maleta rígida Monokey dual",
+      "capacitySpec": "46 litros (526 x 411 x 310 mm)",
+      "materialSpec": "Tecnopolímero reforzado + acabado aluminio anodizado",
+      "mountSpec": "Sistema Givi Monokey (parrilla M5/M7/M8/E251 o herrajes laterales)",
+      "waterproofSpec": "Junta de goma continua resistente a aguaceros en autopista",
+      "priceRange": "245€ - 285€",
+      "keySpecs": [
+        "Aloja un casco integral o modular grande sin forzar la tapa",
+        "Mismo sistema de doble apertura selectiva que la TRK33N",
+        "Cintas elásticas interiores para sujetar el equipaje cuando se abre lateralmente"
+      ],
+      "pros": [
+        "Permite usarla como baúl diario entre semana y como maleta lateral en vacaciones",
+        "Por apenas 15-20 euros más que la 33L ganas 13 litros extra muy aprovechables"
+      ],
+      "cons": [
+        "Con 31 cm de fondo, una pareja de dos TRK46N ensancha demasiado la zaga",
+        "No caben dos cascos integrales (solo uno integral + accesorios o dos jet)"
+      ],
+      "analysis": "La TRK46N brilla por su polivalencia. Como baúl trasero sobre una moto trail media (V-Strom 650, CB500X, Tracer 7) ofrece capacidad de sobra para un casco integral y chaqueta plegada, manteniendo un aspecto aventurero sin el peso ni el coste de un baúl Outback de aluminio completo. Combinada con una TRK33N lateral es una de las configuraciones más equilibradas del catálogo Givi.",
+      "queryES": "Givi TRK46N Trekker maleta",
+      "queryUS": "Givi TRK46N Trekker case"
+    },
+    {
+      "name": "Kappa KGR33 Garda",
+      "badge": "Alternativa económica del mismo grupo",
+      "bestFor": "Motoristas que quieren exactamente la base Monokey de 33L gastando menos",
+      "category": "Maleta rígida Monokey",
+      "capacitySpec": "33 litros",
+      "materialSpec": "Polipropileno + inserto estético aluminio",
+      "mountSpec": "Monokey (100% compatible con herrajes Givi)",
+      "waterproofSpec": "Sellado perimetral para lluvia",
+      "priceRange": "175€ - 210€",
+      "keySpecs": [
+        "Fabricada por el mismo grupo industrial que Givi con compatibilidad total Monokey",
+        "Estética muy similar a la Trekker con cierre único",
+        "Ahorro medio de 50-60 euros por maleta"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en juegos de dos maletas",
+        "Encaja en cualquier soporte Givi PL/PLR o parrilla Monokey"
+      ],
+      "cons": [
+        "Prescinde de la doble apertura selectiva superior",
+        "Acabados y bombín algo más sencillos"
+      ],
+      "analysis": "Si no necesitas abrir solo la parte superior en ruta y prefieres usar bolsas interiores textiles para sacar el equipaje de una vez, la Kappa KGR33 Garda te ofrece el mismo volumen y la misma plataforma Monokey que la TRK33N por bastante menos dinero.",
+      "queryES": "Kappa KGR33 Garda maleta",
+      "queryUS": "Kappa KGR33 Garda case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-apertura-selectiva",
+      "heading": "Cómo funciona la doble apertura selectiva y por qué importa en viaje",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo técnico que diferencia a las Trekker TRK33N y TRK46N de la mayoría de maletas laterales convencionales es la leva interior roja situada junto a la cerradura. Al girarla hacia arriba, bloqueas los dos tercios inferiores de la tapa y permites que solo bascule la trampilla superior.",
+        "Cuando viajas con la maleta instalada en posición lateral, abrir la tapa completa suele provocar que los objetos sueltos resbalen hacia el suelo si no usas bolsa interior. Con la trampilla superior accedes directamente a la parte alta —como en una maleta top-loading de aluminio— manteniendo todo el resto contenido dentro."
+      ],
+      "bullets": [
+        "Apertura total: ideal en el hotel o para introducir bolsas interiores completas.",
+        "Apertura superior (ventanilla): perfecta en gasolineras o peajes para coger agua, guantes o traje de lluvia.",
+        "Tope de apertura con cinchas integradas para evitar que la tapa fuerce las bisagras."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si compras varias maletas Trekker (por ejemplo un juego lateral + top case), pide el kit de bombines Security Lock unificados (SL103) para abrir las tres con una sola llave."
+      }
+    },
+    {
+      "id": "configuracion-asimetrica-33-46",
+      "heading": "TRK33N vs TRK46N: cuándo combinarlas de forma asimétrica",
+      "level": 2,
+      "paragraphs": [
+        "En muchas trail y sport-touring actuales el tubo de escape sale elevado por el lado derecho, obligando a que el herraje lateral de ese costado quede más separado del subchasis. Si montas dos maletas de 46 litros, el lado derecho sobresaldrá varios centímetros más que el izquierdo y la anchura total superará con facilidad el metro.",
+        "La solución clásica en el catálogo Givi consiste en colocar la TRK33N (23 cm de fondo) en el lado del silencioso y la TRK46N (31 cm) en el lado contrario, o bien usar una pareja de TRK33N laterales junto a una TRK46N como baúl trasero."
+      ],
+      "table": {
+        "caption": "Combinaciones habituales de Givi Trekker y su uso recomendado",
+        "headers": [
+          "Configuración",
+          "Capacidad total",
+          "Equilibrio de anchura",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Solo TRK46N como baúl",
+            "46 litros",
+            "Sin anchura lateral extra",
+            "Uso diario + escapadas de fin de semana"
+          ],
+          [
+            "2x TRK33N laterales",
+            "66 litros",
+            "Muy compacta y simétrica",
+            "Viaje en solitario con tráfico denso o puertos"
+          ],
+          [
+            "TRK33N + TRK46N laterales",
+            "79 litros",
+            "Compensa escapes altos derechos",
+            "Viajes largos en pareja sin pasar de 100 cm"
+          ],
+          [
+            "2x TRK33N + TRK46N baúl",
+            "112 litros",
+            "Equilibrada en peso y volumen",
+            "Grandes viajes de dos semanas con pasajero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "materiales-resistencia-agua",
+      "heading": "Tecnopolímero con cubierta de aluminio: peso, golpes e impermeabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un detalle que a veces genera confusión: las TRK33N y TRK46N no son maletas de chapa de aluminio integral como las Trekker Outback. Su cuerpo está moldeado en tecnopolímero reforzado con fibra de vidrio, y el aluminio anodizado recubre únicamente la cara exterior de la tapa.",
+        "En la práctica esto aporta ventajas claras para uso asfáltico: pesan menos que el aluminio grueso, no oxidan ni manchan la ropa por dentro y absorben pequeños toques de aparcamiento sin abollarse de forma permanente. La junta perimetral de goma mantiene el interior seco bajo lluvia intensa de autopista."
+      ],
+      "bullets": [
+        "No manchan el equipaje con polvo de aluminio (aunque es recomendable usar bolsas interiores).",
+        "Resisten mejor pequeños roces urbanos gracias a la elasticidad del polímero.",
+        "En caídas fuertes off-road sobre roca son menos reparables a martillazos que una maleta 100% metálica."
+      ]
+    },
+    {
+      "id": "herrajes-monokey-compatibilidad",
+      "heading": "Qué herrajes y parrillas necesitas para montarlas",
+      "level": 2,
+      "paragraphs": [
+        "Todas las Trekker TRK utilizan el sistema estándar Monokey de Givi (no confundir con Monokey Cam-Side ni con Monolock). Esto significa que puedes encajar cualquiera de ellas tanto en una parrilla trasera Monokey (como las M5, M7, M8 o la universal E251) como en soportes laterales tubulares PL, PLR o PLO.",
+        "Ten en cuenta que las maletas se venden sin parrilla ni herraje lateral. Antes de comprarlas, verifica la referencia exacta del soporte específico para el año y modelo de tu motocicleta."
+      ],
+      "callout": {
+        "label": "Atención al estándar",
+        "text": "Las TRK33N y TRK46N usan anclaje Monokey clásico (dos tetones inferiores y un gancho central), distinto al Cam-Side de las Outback. Asegúrate de elegir el herraje PL/PLR compatible."
+      }
+    },
+    {
+      "id": "accesorios-mejoran-experiencia",
+      "heading": "Accesorios que realmente marcan la diferencia en la serie Trekker",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la estanqueidad es muy buena, añadir las bolsas interiores específicas T484B (o bolsas textiles genéricas de medidas equivalentes) agiliza muchísimo la llegada al hotel: abres las maletas en el garaje, sacas las bolsas por sus asas y dejas las carcasas puestas y limpias en la moto.",
+        "Si montas la TRK46N como baúl trasero y viajas con acompañante, el respaldo acolchado E118 mejora notablemente la comodidad lumbar del pasajero frente al plástico y aluminio de la tapa."
+      ],
+      "bullets": [
+        "Respaldo Givi E118 para la TRK46N si viajas habitualmente a dúo.",
+        "Parrilla superior metálica o portapaquetes E142B para amarrar un saco estanco ligero encima del baúl.",
+        "Kit de tres bombines iguales si combinas baúl y laterales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿TRK33N, TRK46N o Kappa Garda?",
+    "paragraphs": [
+      "Si buscas un baúl trasero único para el día a día y escapadas de fin de semana, compra directamente la Givi TRK46N: cuesta apenas un 10 % más que la 33N y te permite guardar un casco integral con guantes y sotocasco. La TRK33N como top case queda demasiado justa para cascos integrales modernos.",
+      "Para montar juego lateral en una trail o sport-touring, mide primero si tu escape es asimétrico. En motos con escape alto derecho, combinar una TRK33N en el lado del escape y una TRK46N en el izquierdo ofrece 79 litros totales con la zaga equilibrada; si valoras ir estrecho por encima de todo, opta por la pareja de TRK33N (o Kappa KGR33 Garda si no necesitas la trampilla superior)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un casco integral dentro de la Givi TRK33N?",
+      "answer": "No. Con 230 mm de profundidad exterior, la TRK33N no permite cerrar la tapa con un casco integral estándar. Para guardar un casco integral necesitas la Givi TRK46N de 46 litros."
+    },
+    {
+      "question": "¿Las Givi TRK33N y TRK46N sirven tanto de baúl trasero como de maleta lateral?",
+      "answer": "Sí. Ambas incorporan el anclaje universal Givi Monokey, por lo que pueden instalarse indistintamente en una parrilla trasera Monokey como top case o en herrajes laterales PL/PLR."
+    },
+    {
+      "question": "¿Incluyen parrilla de montaje en la caja?",
+      "answer": "No. Como ocurre en toda la gama Monokey de Givi, la maleta incluye únicamente sus llaves y bombín; la parrilla trasera o los soportes laterales específicos de cada moto se compran por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

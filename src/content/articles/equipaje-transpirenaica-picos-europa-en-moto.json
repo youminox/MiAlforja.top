@@ -1,0 +1,250 @@
+{
+  "id": 200,
+  "slug": "equipaje-transpirenaica-picos-europa-en-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Cómo Preparar el Equipaje para la Transpirenaica y Picos de Europa en Moto",
+  "metaDescription": "Guía práctica sobre equipaje ruta transpirenaica en moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "equipaje ruta transpirenaica en moto",
+  "secondaryKeywords": [
+    "equipaje ruta transpirenaica en moto",
+    "givi grt720 canyon",
+    "kriega us-20 drypack",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre equipaje ruta transpirenaica en moto",
+  "amazonBrandsModels": [
+    "Givi GRT720 Canyon",
+    "Kriega US-20 Drypack"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "45L - 65L recomendados",
+    "material": "Cordura / TPU impermeable sellado",
+    "mountSystem": "Herrajes trail o cinchas al subchasis",
+    "waterproofRating": "IPX5 - IPX6 (lluvia atlántica y montaña)",
+    "maxLoadKg": "10 - 14 kg totales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afrontar la Transpirenaica y los Picos de Europa en moto necesitas un conjunto estanco de entre 45 y 65 litros totales que no supere los 12-14 kg de carga. La clave en ambas rutas de alta montaña es priorizar equipaje blando o modular impermeable, concentrar el peso bajo y centrado para enlazar puertos con agilidad y llevar ropa por capas accesible sin desmontar media moto.",
+  "comparisonTable": {
+    "caption": "Configuración recomendada según enfoque de ruta por Pirineos y Picos de Europa",
+    "headers": [
+      "Perfil de viaje",
+      "Volumen ideal",
+      "Sistema recomendado",
+      "Peso límite equipaje",
+      "Ventaja en puertos"
+    ],
+    "rows": [
+      [
+        "Asfalto rápido (solo, hoteles)",
+        "35L - 45L",
+        "Bolsa de sillín modular + sobredepósito",
+        "8 - 10 kg",
+        "Sin anchura extra al adelantar en horquillas"
+      ],
+      [
+        "Mixto trail / pista (solo)",
+        "50L - 60L",
+        "Alforjas blandas IPX5 + petate 20L",
+        "12 - 14 kg",
+        "Centro de gravedad bajo y absorción ante caídas"
+      ],
+      [
+        "Gran turismo en pareja",
+        "80L - 95L",
+        "Maletas laterales rígidas + baúl",
+        "18 - 22 kg",
+        "Cierre con llave en paradas turísticas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi GRT720 Canyon",
+      "badge": "Referencia trail modular para puertos y pistas",
+      "bestFor": "Motoristas con trail media o grande que combinan puertos de asfalto roto con pistas pirenaicas",
+      "category": "Alforjas blandas con herraje",
+      "capacitySpec": "50 litros (25L + 25L)",
+      "materialSpec": "Cordura 1200D + Hypalon + refuerzo interior PE",
+      "mountSpec": "Monokey Cam-Side con llave",
+      "waterproofSpec": "Bolsa interna estanca IPX5 extraíble",
+      "priceRange": "450€ - 520€",
+      "keySpecs": [
+        "Anclaje rápido al bastidor lateral metálico sin correas colgantes",
+        "Bolsas interiores amarillas de alta visibilidad extraíbles en el hotel",
+        "Sistema M.O.L.L.E. exterior para fijar herramienta o botella de agua"
+      ],
+      "pros": [
+        "Resiste rozaduras contra muros o caídas en grava sin doblar el subchasis",
+        "Perfil más estrecho que unas maletas de aluminio de 37L"
+      ],
+      "cons": [
+        "Exige montar previamente herrajes laterales específicos para tu moto",
+        "El cierre superior por hebillas no sustituye a un bombín metálico"
+      ],
+      "analysis": "En rutas encadenadas como el Coll de Ares, la Bonaigua o el Desfiladero de la Hermida, llevar 50 litros repartidos a baja altura marca la diferencia frente a un baúl trasero alto y pesado. Las Givi GRT720 Canyon permiten desmontar solo la bolsa estanca interior al llegar al alojamiento mientras la estructura queda fijada con llave al bastidor Cam-Side.",
+      "queryES": "Givi GRT720 Canyon alforjas",
+      "queryUS": "Givi GRT720 Canyon saddlebags"
+    },
+    {
+      "name": "Kriega US-20 Drypack",
+      "badge": "Mejor bolsa trasera compacta sin herrajes",
+      "bestFor": "Rutas de 3 a 6 días en moto naked, sport-touring o trail ligera durmiendo en alojamientos",
+      "category": "Bolsa de sillín estanca",
+      "capacitySpec": "20 litros reales (ampliable acoplando US-10)",
+      "materialSpec": "Cordura 420D Lite + Hypalon",
+      "mountSpec": "4 correas con ganchos de aleación al subchasis",
+      "waterproofSpec": "100% impermeable con forro blanco lavable",
+      "priceRange": "135€ - 160€",
+      "keySpecs": [
+        "Cierre enrollable roll-top completamente estanco bajo lluvia intensa",
+        "Forro interior blanco extraíble para localizar piezas pequeñas",
+        "Sistema modular ampliable con otras bolsas de la serie US"
+      ],
+      "pros": [
+        "Cero vibraciones y cero necesidad de instalar parrillas o soportes",
+        "No penaliza la aerodinámica ni la agilidad en curvas cerradas"
+      ],
+      "cons": [
+        "Capacidad ajustada si llevas equipo de acampada",
+        "No dispone de cerradura física antirrobo"
+      ],
+      "analysis": "Para cruzar de Llançà a Hondarribia o recorrer los Picos de Europa en formato ligero, la Kriega US-20 Drypack evita cargar con herrajes pesados. Su forro interno impermeable aguanta sin problemas las tormentas repentinas de la vertiente cantábrica y su anclaje al subchasis mantiene la zaga estable incluso en asfalto bacheado.",
+      "queryES": "Kriega US-20 Drypack",
+      "queryUS": "Kriega US-20 Drypack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "exigencias-transpirenaica-picos",
+      "heading": "Qué exigen realmente la Transpirenaica y los Picos de Europa al equipaje",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la travesía pirenaica como el anillo de los Picos de Europa comparten dos enemigos técnicos para el equipaje: cambios térmicos bruscos en pocos kilómetros y sucesión constante de horquillas en primera y segunda marcha. Pasar de 30 °C en el valle del Segre o en Potes a 6 °C con niebla cerrada en el Tourmalet o en Pandetrave obliga a ponerse y quitarse capas térmicas e impermeables varias veces al día.",
+        "Si llevas el traje de agua enterrado en el fondo de una maleta sin bolsa organizadora, perderás tiempo y acabarás mojándote en el arcén. Además, en carreteras estrechas como el desfiladero de Los Beyos o el cañón de Añisclo, unas maletas sobredimensionadas de 105 cm de anchura complican el paso al cruzarte con autocaravanas o ganado suelto."
+      ],
+      "bullets": [
+        "Anchura total contenida: intenta no superar los 90-95 cm entre extremos exteriores.",
+        "Estanqueidad real IPX5 o superior: las fundas exteriores de lluvia acaban rasgándose con el viento en enlaces de autovía.",
+        "Acceso rápido superior: guarda guantes de repuesto, impermeable y braga térmica en la bolsa sobredepósito o en la parte alta del petate."
+      ],
+      "callout": {
+        "label": "Dato de ruta",
+        "text": "En Picos de Europa las lluvias orográficas aparecen sin apenas margen de aviso incluso en julio y agosto; confía siempre en cierres roll-top o juntas de goma, nunca en cremalleras textiles sin sellar."
+      }
+    },
+    {
+      "id": "reparto-pesos-geometria",
+      "heading": "Cómo repartir el peso para no arruinar el paso por curva",
+      "level": 2,
+      "paragraphs": [
+        "Una moto cargada en exceso detrás del eje posterior aligera la rueda delantera, vuelve imprecisa la dirección en plena trazada y provoca flaneo a partir de 110 km/h. Antes de salir, ajusta la precarga del amortiguador trasero según el manual de tu moto y revisa la presión de los neumáticos en frío.",
+        "Coloca los objetos más densos —herramienta, compresor compacto, candado de disco y powerbank— en la parte baja de las alforjas o en la bolsa sobredepósito, pegados al centro de masas. Reserva el espacio superior o la bolsa de sillín para prendas ligeras como forros polares y ropa interior."
+      ],
+      "table": {
+        "caption": "Distribución óptima de carga en moto para rutas de montaña de 4 a 7 días",
+        "headers": [
+          "Zona de la moto",
+          "Carga recomendada",
+          "Peso máximo orientativo",
+          "Objetivo dinámico"
+        ],
+        "rows": [
+          [
+            "Bolsa sobredepósito",
+            "Documentación, móvil, guantes secos, chubasquero ligero",
+            "2,5 - 3,5 kg",
+            "Acceso inmediato sin bajar de la moto"
+          ],
+          [
+            "Alforjas laterales (parte baja)",
+            "Kit antipinchazos, herramienta, calzado ligero, neceser",
+            "4 - 5 kg por lado",
+            "Mantener el centro de gravedad bajo"
+          ],
+          [
+            "Bolsa de sillín / baúl",
+            "Ropa de calle, capa térmica, bolsa de aseo",
+            "4 - 6 kg",
+            "Evitar palanca sobre el subchasis trasero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lista-equipaje-capas",
+      "heading": "Lista mínima de ropa y herramienta para cinco días de montaña",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al preparar una ruta de cinco o seis jornadas es doblar la ropa por si acaso. En hoteles, casas rurales o refugios puedes lavar camisetas técnicas de secado rápido cada noche y reutilizarlas al día siguiente, reduciendo el volumen necesario a la mitad.",
+        "Limítate a tres juegos de capas base transpirables, un forro cortavientos fino que sirva también para cenar por la tarde y un conjunto impermeable de dos piezas que puedas vestir sobre la cordura sin quitar las botas."
+      ],
+      "bullets": [
+        "Dos pares de guantes: unos ventilados de verano y otros impermeables con membrana para puertos fríos.",
+        "Kit de reparación tubeless con mechas, bombonas de CO2 o minicompresor USB-C y manómetro fiable.",
+        "Botiquín mínimo, cinta americana enrollada sobre un mechero, bridas de nylon y dos correas ROK Straps de reserva."
+      ]
+    },
+    {
+      "id": "normativa-carga-seguridad",
+      "heading": "Normativa de dimensiones, visibilidad y seguridad en Francia y España",
+      "level": 2,
+      "paragraphs": [
+        "La Transpirenaica cruza constantemente la frontera hacia puertos franceses míticos como el Col d'Aubisque, el Tourmalet o el Port de Pailhères. En Francia es obligatorio llevar guantes homologados CE para conductor y pasajero, chaleco reflectante accesible en caso de avería y respetar las bandas reflectantes en el casco si es obligatorio en el país de matriculación, aunque conviene llevar siempre elementos de alta visibilidad.",
+        "En cuanto a dimensiones en España, el Reglamento General de Circulación permite que la carga sobresalga lateralmente hasta 0,50 metros desde el eje longitudinal de la motocicleta, sin superar nunca 1 metro de anchura total ni tapar matrícula, intermitentes o piloto trasero."
+      ],
+      "callout": {
+        "label": "Control en puertos",
+        "text": "Comprueba que las cinchas de las bolsas de sillín no rocen el silencioso ni queden sueltas cerca de la corona o la rueda trasera; un extremo suelto puede engancharse en la transmisión."
+      }
+    },
+    {
+      "id": "errores-frecuentes-ruta",
+      "heading": "Errores frecuentes que conviene evitar antes de arrancar",
+      "level": 2,
+      "paragraphs": [
+        "Estrenar equipaje el mismo día de salida rumbo a Girona o Asturias suele traducirse en paradas constantes para reapretar correas. Haz una salida de prueba de al menos 100 kilómetros con la moto cargada tal y como viajarás, comprobando que el manillar gira hasta el tope sin tocar la bolsa sobredepósito ni pulsar el claxon.",
+        "Evita también los pulpos elásticos con ganchos metálicos abiertos para sujetar petates pesados: pierden tensión tras varias horas de baches y pueden soltarse con riesgo de golpear al piloto o bloquear la rueda."
+      ],
+      "bullets": [
+        "Protege la pintura del depósito y las tapas laterales con vinilo transparente antes de apoyar bolsas o cinchas.",
+        "Usa bolsas interiores estancas o bolsas de compresión por días para encontrar todo en segundos.",
+        "Deja siempre un 15 % de volumen libre para guardar la capa térmica cuando suba la temperatura al mediodía."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros necesito para hacer la Transpirenaica de 5 días en solitario?",
+      "answer": "Si duermes en hoteles o casas rurales, entre 35 y 50 litros totales son suficientes. Una bolsa trasera estanca de 20 a 30 litros combinada con una sobredepósito de 10-15 litros permite viajar ágil, sin herrajes anchos y con todo el equipo protegido frente a la lluvia."
+    },
+    {
+      "question": "¿Son mejores las alforjas blandas o las maletas de aluminio para Picos de Europa?",
+      "answer": "Para viajar solo por carreteras estrechas y puertos técnicos, las alforjas blandas como las Givi GRT720 pesan menos y absorben roces sin dañar el subchasis. Las maletas de aluminio compensan si viajas en pareja o si necesitas dejar cascos y chaquetas bajo llave al visitar miradores y pueblos."
+    },
+    {
+      "question": "¿Es obligatorio llevar chaleco reflectante y guantes CE al cruzar a los Pirineos franceses?",
+      "answer": "Sí. En Francia la normativa exige llevar guantes certificados CE puestos en todo momento y disponer de un chaleco reflectante a mano para ponértelo en caso de emergencia o detención en el arcén."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

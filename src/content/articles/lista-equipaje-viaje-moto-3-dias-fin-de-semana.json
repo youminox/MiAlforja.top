@@ -1,0 +1,254 @@
+{
+  "id": 104,
+  "slug": "lista-equipaje-viaje-moto-3-dias-fin-de-semana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Lista Completa de Equipaje para un Viaje en Moto de 3 Días (Fin de Semana)",
+  "metaDescription": "Guía práctica sobre que llevar viaje en moto 3 dias lista: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "que llevar viaje en moto 3 dias lista",
+  "secondaryKeywords": [
+    "que llevar viaje en moto 3 dias lista",
+    "kriega us-20 drypack",
+    "givi st611 tanklock",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre que llevar viaje en moto 3 dias lista",
+  "amazonBrandsModels": [
+    "Kriega US-20 Drypack",
+    "Givi ST611 Tanklock"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "26 a 35 litros totales",
+    "material": "Cordura 420D / EVA termoformado",
+    "mountSystem": "Bolsa de sillín 20L + Tanklock 6L",
+    "waterproofRating": "Estanca trasera + funda lluvia delantera",
+    "maxLoadKg": "5 a 7 kg repartidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min",
+  "wordCount": 946,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un viaje en moto de 3 días (fin de semana en hotel o casa rural) necesitas entre 25 y 35 litros de equipaje total, combinando una bolsa trasera estanca de 20 litros para ropa y calzado ligero con una bolsa sobredepósito de 6 litros para documentación, agua, cargadores y capa de lluvia. Evita llevar varios vaqueros o herramientas pesadas redundantes.",
+  "comparisonTable": {
+    "caption": "Combinación óptima de equipaje para 3 días sin maletas laterales rígidas",
+    "headers": [
+      "Ubicación",
+      "Capacidad ideal",
+      "Qué guardar dentro",
+      "Modelo recomendado"
+    ],
+    "rows": [
+      [
+        "Asiento trasero / parrilla",
+        "20 a 30 litros",
+        "Ropa de calle, calzado ligero, neceser y capa térmica",
+        "Kriega US-20 Drypack"
+      ],
+      [
+        "Depósito (anillo rápido)",
+        "4 a 6 litros",
+        "Móvil, cartera, llaves, agua, batería externa y guantes",
+        "Givi ST611 Tanklock"
+      ],
+      [
+        "Bajo el asiento",
+        "Espacio de serie",
+        "Kit repara-pinchazos, fusibles y chaleco reflectante",
+        "Herramienta OEM + mechas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kriega US-20 Drypack",
+      "badge": "Bolsa trasera ideal 3 días",
+      "bestFor": "Escapadas de fin de semana buscando estanqueidad total sin montar herrajes laterales",
+      "category": "Bolsa de sillín impermeable",
+      "capacitySpec": "20 litros",
+      "materialSpec": "Cordura 420D Lite con forro interior blanco extraíble y lavable",
+      "mountSpec": "4 ganchos de aluminio al subchasis incluidos + correas de compresión",
+      "waterproofSpec": "100% estanca IPX6 con cierre roll-top",
+      "priceRange": "135€ - 160€",
+      "keySpecs": [
+        "Forro interior blanco extraíble que facilita ver objetos pequeños",
+        "Bolsillo lateral con cremallera YKK resistente al agua",
+        "Se adapta a cualquier moto naked, deportiva o trail en minutos",
+        "Sistema modular ampliable si añades una US-10 encima"
+      ],
+      "pros": [
+        "Tamaño exacto para 3 días de ropa bien enrollada",
+        "No sobresale de la silueta de la moto ni afecta al paso entre tráfico"
+      ],
+      "cons": [
+        "Precio superior al de bolsas genéricas de PVC",
+        "Exige doblar la ropa en rollos para aprovechar bien los 20 litros"
+      ],
+      "analysis": "La Kriega US-20 Drypack obliga a viajar ligero, y esa es precisamente su mayor ventaja para un fin de semana. Sus 20 litros reales bastan para dos mudas completas, zapatillas plegables y neceser si organizas la ropa en bolsas de compresión.",
+      "queryES": "Kriega US-20 Drypack",
+      "queryUS": "Kriega US-20 Drypack"
+    },
+    {
+      "name": "Givi ST611 Tanklock",
+      "badge": "Acceso inmediato en marcha",
+      "bestFor": "Tener a mano peajes, documentación, gafas, powerbank y agua en paradas rápidas",
+      "category": "Bolsa sobredepósito semirrígida",
+      "capacitySpec": "6 litros",
+      "materialSpec": "EVA termoformado recubierto de poliéster 900D y PU",
+      "mountSpec": "Sistema rápido Tanklock sobre anillo específico del depósito",
+      "waterproofSpec": "Cremalleras selladas + funda de lluvia incluida",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Anclaje y desanclaje en 2 segundos sin imanes ni correas sobre pintura",
+        "Ventana superior transparente para smartphone o mapa",
+        "Puerto pasacables compatible con toma USB del manillar",
+        "Estructura semirrígida que protege cámara o gafas"
+      ],
+      "pros": [
+        "Mantiene el peso bajo y centrado junto al centro de gravedad",
+        "Te la llevas en la mano en cada parada a tomar café o repostar"
+      ],
+      "cons": [
+        "Requiere comprar aparte el aro metálico BF específico de tu moto",
+        "No cabe un chubasquero completo de dos piezas dentro"
+      ],
+      "analysis": "La Givi ST611 de 6 litros complementa a la perfección una bolsa trasera de 20L. Evita tener que desatar el petate del sillín cada vez que necesitas la cartera, unas toallitas para la visera o cargar el teléfono.",
+      "queryES": "Givi ST611 Tanklock",
+      "queryUS": "Givi ST611 Tanklock tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-25-litros",
+      "heading": "Por qué 25 a 35 litros bastan para tres días en moto",
+      "level": 2,
+      "paragraphs": [
+        "El error clásico en tu primera escapada de fin de semana es montar maletas de 80 litros o un petate gigante para tres días. Cuanto más espacio llevas disponible, más objetos inútiles metes por si acaso, empeorando la agilidad en curvas.",
+        "Para dormir dos noches en hotel, hostal o casa rural, la ropa técnica de moto ocupa la mayor parte del día puesta. Solo necesitas dos mudas limpias para las tardes y noches, un calzado cómodo y el equipo básico de emergencia."
+      ],
+      "bullets": [
+        "Un par de vaqueros extra ocupa el mismo volumen que cuatro camisetas enrolladas.",
+        "Reducir 5 kilos en el colín se nota de inmediato al enlazar puertos de montaña.",
+        "Con 20L atrás y 6L delante mantienes la moto estrecha y estable en autopista."
+      ]
+    },
+    {
+      "id": "checklist-ropa-y-aseo",
+      "heading": "Lista de ropa y aseo personal sin peso muerto",
+      "level": 2,
+      "paragraphs": [
+        "La clave para que todo quepa en 20 litros es vestir por capas y elegir prendas de secado rápido. Lleva un único pantalón de calle puesto o doblado en plano, y sustituye las sudaderas gruesas de algodón por un forro polar fino que también puedas usar bajo la chaqueta si refresca.",
+        "En el neceser, evita botes grandes de gel o champú: todos los alojamientos ofrecen lo básico, así que limita el aseo a cepillo de dientes, desodorante pequeño, tapones para los oídos y protector labial."
+      ],
+      "bullets": [
+        "3 mudas de ropa interior y 3 pares de calcetines técnicos (uno puesto, dos en bolsa).",
+        "2 camisetas transpirables + 1 camisa o polo ligero para cenar.",
+        "1 pantalón chino o vaquero ligero y 1 zapatillas urbanas flexibles de suela fina.",
+        "1 braga de cuello extra y 1 par de guantes de entretiempo o impermeables de repuesto."
+      ],
+      "callout": {
+        "label": "Truco de compresión",
+        "text": "Enrolla camisetas, calcetines y ropa interior formando cilindros apretados y guárdalos dentro de bolsas herméticas de viaje (tipo ziploc o estancas finas). Aprovechas cada rincón y separas la ropa sucia al volver."
+      }
+    },
+    {
+      "id": "herramientas-y-documentacion",
+      "heading": "Herramientas, botiquín y documentación imprescindible",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un taller portátil para una ruta de 600 a 1.000 kilómetros, pero sí autonomía ante los dos contratiempos más frecuentes: un pinchazo y un tornillo flojo en el equipaje o manetas.",
+        "Comprueba antes de salir que la moto lleva su dotación original bajo el asiento y añade únicamente un kit de mechas con bombonas de CO2 o un minicompresor USB, además de bridas de nylon y cinta americana enrollada en un mechero."
+      ],
+      "table": {
+        "caption": "Distribución exacta de la carga por compartimentos para 3 días",
+        "headers": [
+          "Categoría",
+          "Elementos exactos",
+          "Dónde guardarlo",
+          "Peso aprox."
+        ],
+        "rows": [
+          [
+            "Ropa de calle y calzado",
+            "2 camisetas, 1 pantalón, zapatillas, ropa interior, polar fino",
+            "Bolsa trasera 20L",
+            "2,4 kg"
+          ],
+          [
+            "Aseo y electrónica",
+            "Neceser mini, cargador doble USB, cables, powerbank 10.000 mAh",
+            "Bolsa trasera / Tankbag",
+            "0,8 kg"
+          ],
+          [
+            "Documentación y acceso rápido",
+            "DNI/pasaporte, permiso, seguro, tarjeta asistencia, gafas, agua",
+            "Bolsa sobredepósito 6L",
+            "1,1 kg"
+          ],
+          [
+            "Emergencia y lluvia",
+            "Traje de agua fino, kit mechas CO2, bridas, toallitas visera",
+            "Bajo asiento / fondo bolsa",
+            "1,2 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "electronica-y-agua",
+      "heading": "Electrónica, hidratación y protección contra la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con previsión soleada, en puertos de montaña el tiempo cambia en veinte minutos. Un chubasquero ligero compacto o un pantalón impermeable ocupa menos que una botella de medio litro y te salva de pasar tres horas empapado.",
+        "En electrónica, lleva un cargador de pared con dos puertos USB para recargar teléfono e intercomunicador a la vez durante la noche en el hotel, evitando llevar varios enchufes pesados."
+      ],
+      "bullets": [
+        "Lleva siempre una copia digital de la póliza y teléfono de grúa en el móvil sin conexión.",
+        "Guarda un paño de microfibra y un bote mini de limpiacristales para quitar insectos de la pantalla."
+      ]
+    },
+    {
+      "id": "revision-final-antes-salir",
+      "heading": "Comprobación mecánica y de equipaje el día previo",
+      "level": 2,
+      "paragraphs": [
+        "Dejar el equipaje montado la noche anterior te permite comprobar con calma que las correas no tapan la matrícula, los intermitentes ni la luz de freno, y que el manillar gira hasta ambos topes sin tocar la bolsa sobredepósito.",
+        "Por último, ajusta la presión de los neumáticos según el manual del fabricante y da dos o tres clics de precarga al amortiguador trasero si notas que la moto ha bajado de atrás con el peso. Un reparto equilibrado entre el depósito y el colín evita que la dirección flote al acelerar en salidas de curva o al adelantar camiones en autovía."
+      ],
+      "bullets": [
+        "Verifica tensión y engrase de la cadena antes de salir.",
+        "Haz una prueba de 5 minutos en tu calle para confirmar que nada vibra ni roza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor llevar mochila o bolsa en el asiento para 3 días?",
+      "answer": "Siempre es mejor sujetar la carga en el asiento trasero con una bolsa estanca tipo Kriega US-20 o un rulo pequeño. Llevar 5 kilos en la espalda durante tres jornadas seguidas castiga los hombros y resta comodidad al moverte sobre la moto."
+    },
+    {
+      "question": "¿Qué hago si viajo con acompañante en un fin de semana?",
+      "answer": "Con pasajero pierdes el asiento trasero, por lo que necesitarás al menos un baúl trasero de 45-48 litros o alforjas laterales de 20-25 litros por lado, más una bolsa sobredepósito de 6 litros para objetos personales."
+    },
+    {
+      "question": "¿Cuánta herramienta merece la pena llevar en una moto moderna?",
+      "answer": "Con el juego original de la moto, un kit repara-pinchazos de mechas con CO2, seis bridas de plástico y cinta aislante es suficiente para resolver el 90 % de los imprevistos sin cargar kilos innecesarios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

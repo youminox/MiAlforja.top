@@ -1,0 +1,243 @@
+{
+  "id": 358,
+  "slug": "como-transportar-bicicleta-o-equipaje-voluminoso-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Cómo Sujetar Trípodes, Cañas o Bastones de Trekking en Moto Legalmente",
+  "metaDescription": "Guía práctica sobre objetos largos moto normativa sujecion: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "objetos largos moto normativa sujecion",
+  "secondaryKeywords": [
+    "objetos largos moto normativa sujecion",
+    "rok straps 18-60\" heavy duty",
+    "givi s150",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre objetos largos moto normativa sujecion",
+  "amazonBrandsModels": [
+    "ROK Straps 18-60\" Heavy Duty",
+    "Givi S150"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Carga longitudinal externa (trípodes, tiendas, cañas)",
+    "material": "Nylon trenzado con núcleo de goma / Poliamida reforzada",
+    "mountSystem": "Cinchas de doble lazo + parrilla superior portabultos",
+    "waterproofRating": "Funda estanca exterior recomendada para equipo",
+    "maxLoadKg": "5 kg - 10 kg (según herraje y subchasis)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "5 min",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transportar objetos largos como trípodes, varillas de tienda o bastones de trekking en moto de forma legal, la carga nunca puede sobresalir por delante, no debe superar 0,50 metros a cada lado del eje longitudinal ni más de 0,25 metros por detrás de la moto. Sujétalos siempre en sentido longitudinal o sobre una parrilla trasera usando cinchas de tensión firme con hebilla, evitando pulpos elásticos simples con ganchos metálicos.",
+  "comparisonTable": {
+    "caption": "Límites legales de carga sobresaliente en motocicletas (Reglamento General de Circulación)",
+    "headers": [
+      "Dirección de la carga",
+      "Límite máximo permitido",
+      "Señalización (placa V-20)",
+      "Riesgo habitual"
+    ],
+    "rows": [
+      [
+        "Hacia delante (manillar/horquilla)",
+        "0 metros (estrictamente prohibido)",
+        "No aplicable",
+        "Bloqueo de dirección o interferencia con el faro"
+      ],
+      [
+        "Lateral (izquierda / derecha)",
+        "Hasta 0,50 m desde el eje longitudinal",
+        "No requiere V-20 dentro de cota",
+        "Enganche con vehículos o guardarraíles si supera el manillar"
+      ],
+      [
+        "Trasera (detrás del punto más posterior)",
+        "Hasta 0,25 m por detrás",
+        "Obligatoria si la carga sobresale",
+        "Pérdida de visibilidad del piloto trasero y matrícula"
+      ],
+      [
+        "Altura máxima total",
+        "Hasta 2,50 m (según vehículo)",
+        "No requiere",
+        "Desestabilización por centro de gravedad muy elevado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ROK Straps 18-60\" Heavy Duty",
+      "badge": "Estándar más seguro de fijación",
+      "bestFor": "Amarrar trípodes, tubos de cañas telescópicas, tiendas de campaña o rulos sobre el asiento y las maletas",
+      "category": "Cinchas híbridas de sujeción",
+      "capacitySpec": "Longitud regulable de 45 cm a 152 cm (25 mm de ancho)",
+      "materialSpec": "Poliéster trenzado de alta tenacidad + sección elástica protegida + hebilla acetal",
+      "mountSpec": "Bucle cerrado en ambos extremos (sin ganchos metálicos que rayen o salten)",
+      "waterproofSpec": "Resistente a UV, lluvia y suciedad",
+      "priceRange": "22€ - 30€ (el par)",
+      "keySpecs": [
+        "Sistema de doble lazo que se abraza al subchasis o asideros sin necesidad de puntos de gancho",
+        "Tramo elástico firme que mantiene la tensión constante aunque la carga se asiente",
+        "Capacidad de carga de hasta 45 kg por correa"
+      ],
+      "pros": [
+        "No tienen ganchos metálicos que puedan soltarse en un bache y golpearte",
+        "Permiten apretar firmemente objetos cilíndricos rígidos como trípodes o tubos"
+      ],
+      "cons": [
+        "No deben colocarse en contacto directo con colectores o escapes calientes",
+        "Conviene atar el sobrante para que no ondee con el viento"
+      ],
+      "analysis": "Las ROK Straps Heavy Duty superan a los pulpos elásticos convencionales. Su diseño en dos partes —cinta rígida regulable y tramo corto elástico— abraza tubos de trípodes o fundas con tensión constante durante cientos de kilómetros.",
+      "queryES": "ROK Straps Heavy Duty moto",
+      "queryUS": "ROK Straps motorcycle adjustable stretch straps"
+    },
+    {
+      "name": "Givi S150",
+      "badge": "Mejor soporte extra sobre baúl",
+      "bestFor": "Motos con baúl rígido que necesitan una base plana superior con ojales para atar objetos ligeros o esterillas",
+      "category": "Parrilla portabultos universal para baúl",
+      "capacitySpec": "Superficie superior de apoyo para bultos ligeros de hasta 3-4 kg",
+      "materialSpec": "Nylon reforzado ligero con 6 puntos de anclaje para correas",
+      "mountSpec": "Atornillado sobre la tapa de baúles Monokey / Monolock (incluye plantilla y juntas de goma)",
+      "waterproofSpec": "Juntas tóricas incluidas para sellar los taladros en la tapa",
+      "priceRange": "55€ - 75€",
+      "keySpecs": [
+        "Seis pasadores integrados específicamente pensados para correas planas",
+        "Compatible con la mayoría de tapas curvas de baúles Givi y Kappa",
+        "Peso propio muy reducido para no sobrecargar las bisagras de la tapa"
+      ],
+      "pros": [
+        "Crea una plataforma horizontal perfecta para amarrar un trípode plegado o bastones",
+        "No oxida ni marca la pintura como las parrillas tubulares cromadas"
+      ],
+      "cons": [
+        "Requiere perforar cuatro agujeros en la tapa del baúl",
+        "No se debe cargar peso excesivo encima (máximo 2-3 kg) para no elevar el centro de gravedad"
+      ],
+      "analysis": "La parrilla Givi S150 ofrece un punto de amarre limpio cuando tu asiento trasero va ocupado y solo te queda espacio libre sobre el baúl. Permite sujetar bastones plegables o un trípode compacto en sentido longitudinal o transversal dentro de las cotas legales.",
+      "queryES": "Givi S150 parrilla portaobjetos baul",
+      "queryUS": "Givi S150 universal nylon rack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-carga-sobresaliente-moto",
+      "heading": "Qué dice exactamente la ley sobre llevar objetos que sobresalen en moto",
+      "level": 2,
+      "paragraphs": [
+        "En España, el artículo 15 del Reglamento General de Circulación fija los límites de carga en vehículos de menos de un metro de anchura: máximo 0,50 m a cada lado del eje longitudinal y 0,25 m por detrás.",
+        "Por delante está prohibido que sobresalga cualquier bulto. La carga tampoco puede tapar la matrícula, la luz de freno ni los intermitentes, ni comprometer la estabilidad."
+      ],
+      "bullets": [
+        "Mide el ancho total con el objeto montado: si tu manillar mide 85 cm y llevas un trípode transversal de 110 cm, estás fuera de la ley y te expones a engancharte al filtrar tráfico.",
+        "En países de Latinoamérica las normativas locales suelen exigir que la carga no supere la anchura del manillar o de los espejos retrovisores.",
+        "Si transportas una bicicleta desmontada o un objeto voluminoso rígido que supere esas cotas, la motocicleta no es el vehículo autorizado para llevarlo."
+      ]
+    },
+    {
+      "id": "orientacion-longitudinal-vs-transversal",
+      "heading": "Orientación ideal: por qué colocar los objetos largos a lo largo y no atravesados",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que el objeto plegado lo permita (trípodes de 40-50 cm, bastones de tres tramos o cañas telescópicas), colócalo en sentido longitudinal sobre el asiento trasero, una maleta lateral o una parrilla Givi S150.",
+        "Atar un tubo atravesado solo es seguro si mide menos que la anchura del manillar; de lo contrario, corres riesgo de engancharte en peajes o entre vehículos."
+      ],
+      "callout": {
+        "label": "Cuidado con el efecto palanca y el escape",
+        "text": "Si atas un trípode o funda de tienda en sentido longitudinal sobre el colín, comprueba que la parte trasera no tape la luz de freno vista desde un ángulo superior (desde la cabina de un coche o furgoneta) y que la punta delantera no golpee tus riñones en una frenada."
+      }
+    },
+    {
+      "id": "tecnica-amarre-objetos-cilindricos",
+      "heading": "Cómo evitar que un tubo liso se deslice hacia atrás con las vibraciones",
+      "level": 2,
+      "paragraphs": [
+        "Los trípodes de carbono o aluminio y los tubos portacañas son muy lisos: si solo pasas una cincha por encima, las vibraciones los deslizan hacia atrás.",
+        "Para bloquear el desplazamiento axial, da una vuelta completa con cada cincha ROK Straps alrededor del objeto antes de anclarla al subchasis, o pásala por el asa de la funda."
+      ],
+      "table": {
+        "caption": "Configuración recomendada según el tipo de objeto largo",
+        "headers": [
+          "Objeto a transportar",
+          "Ubicación óptima",
+          "Fijación recomendada",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Trípode de fotografía (45-55 cm)",
+            "Diagonal sobre asiento trasero o encima de maleta lateral",
+            "2 ROK Straps con vuelta de bloqueo + funda acolchada",
+            "Proteger la rótula de golpes y evitar roce con la pintura"
+          ],
+          [
+            "Bastones de trekking plegables",
+            "Dentro de alforja o longitudinal sobre rulo estanco",
+            "Cinchas de compresión del propio rulo o ROK Straps",
+            "Cubrir las puntas metálicas con tapones de goma"
+          ],
+          [
+            "Caña de pescar telescópica",
+            "Tubo rígido de PVC paralelo al subchasis trasero",
+            "Abrazaderas al herraje lateral o cinchas dobles",
+            "Nunca llevarla suelta sin tubo protector rígido"
+          ],
+          [
+            "Varillas de tienda de campaña",
+            "Longitud longitudinal bajo las cinchas del petate trasero",
+            "Envueltas dentro del rulo o atadas al lateral superior",
+            "Verificar que no sobresalgan más de 25 cm detrás"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-descartar-pulpos-elasticos",
+      "heading": "Por qué debes jubilar los pulpos elásticos con gancho metálico",
+      "level": 2,
+      "paragraphs": [
+        "Los pulpos elásticos baratos pierden tensión con el sol y sus ganchos abiertos pueden soltarse en un bache.",
+        "Sustituirlos por cinchas con hebilla como las ROK Straps ofrece tensión constante sin riesgo de rebote ni arañazos."
+      ]
+    },
+    {
+      "id": "revision-en-paradas-de-ruta",
+      "heading": "Revisión obligatoria tras los primeros kilómetros",
+      "level": 3,
+      "paragraphs": [
+        "Cualquier objeto largo atado fuera se asienta durante los primeros veinte minutos de vibración y viento. Detente en la primera gasolinera, comprueba que no tenga juego y vuelve a tensar las hebillas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede llevar una bicicleta montada en una moto?",
+      "answer": "En vía pública ordinaria no es legal ni seguro transportar una bicicleta convencional entera en una moto de dos ruedas, porque excede las cotas máximas de anchura y longitud sobresaliente permitidas y compromete gravemente la estabilidad y visibilidad."
+    },
+    {
+      "question": "¿Necesito llevar la placa V-20 en la moto si un bulto sobresale por detrás?",
+      "answer": "Sí, si la carga sobresale por la parte posterior dentro de los 25 cm legales permitidos, la normativa exige señalizarla con el panel V-20, aunque en la práctica en moto resulta muy difícil de fijar sin tapar la luz trasera, por lo que lo recomendable es no superar la vertical del portamatrículas."
+    },
+    {
+      "question": "¿Es mejor llevar el trípode dentro del baúl o atado por fuera?",
+      "answer": "Siempre que quepa en diagonal dentro del baúl o maleta, irá más protegido frente al polvo, lluvia y robos. Solo debes atarlo por fuera cuando su longitud supere la diagonal interna de tus maletas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

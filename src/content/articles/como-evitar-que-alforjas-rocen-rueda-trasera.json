@@ -1,0 +1,242 @@
+{
+  "id": 44,
+  "slug": "como-evitar-que-alforjas-rocen-rueda-trasera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alforjas-blandas-impermeables",
+  "title": "Cómo Evitar que las Alforjas Rocen la Rueda Trasera o el Basculante",
+  "metaDescription": "Guía práctica sobre como evitar alforjas rocen rueda moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "como evitar alforjas rocen rueda moto",
+  "secondaryKeywords": [
+    "como evitar alforjas rocen rueda moto",
+    "sw-motech pro blaze h",
+    "shad side bag holder",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como evitar alforjas rocen rueda moto",
+  "amazonBrandsModels": [
+    "SW-Motech PRO Blaze H",
+    "Shad Side Bag Holder"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "30L - 50L (alforjas blandas)",
+    "material": "Cordura / Poliéster 1680D + Acero",
+    "mountSystem": "Separadores laterales o brazos PRO",
+    "waterproofRating": "Bolsas interiores estancas",
+    "maxLoadKg": "5 - 10 kg por lado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que las alforjas rocen la rueda trasera o el basculante debes instalar separadores metálicos específicos o brazos distanciadores que creen un tope rígido lateral. Además, cruza las cinchas principales bajo el asiento del pasajero, tensa las correas de compresión inferior hacia las estriberas traseras y comprueba con el amortiguador comprimido que quede un margen mínimo de cuatro centímetros respecto al neumático y el escape.",
+  "comparisonTable": {
+    "caption": "Sistemas para mantener las alforjas alejadas de la rueda y el basculante",
+    "headers": [
+      "Sistema de sujeción",
+      "Seguridad frente al roce",
+      "Impacto estético sin equipaje",
+      "Peso añadido"
+    ],
+    "rows": [
+      [
+        "Separadores tubulares fijos (ej. Shad)",
+        "Muy alta (estructura cerrada de acero)",
+        "Medio (queda el arco visible)",
+        "1,8 - 2,5 kg"
+      ],
+      [
+        "Brazos desmontables (ej. SW-Motech Blaze)",
+        "Alta (brazos rígidos con clip rápido)",
+        "Nulo (se retiran en 10 segundos)",
+        "1,2 - 1,6 kg"
+      ],
+      [
+        "Alforjas sin soporte + cinchas tensadas",
+        "Media-baja (depende de la forma del colín)",
+        "Nulo",
+        "0 kg"
+      ],
+      [
+        "Placas de HDPE o refuerzo interno",
+        "Media (evita que la bolsa se doble hacia dentro)",
+        "Nulo",
+        "0,4 - 0,8 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO Blaze H",
+      "badge": "Mejor sistema desmontable",
+      "bestFor": "Motos deportivas, naked y sport-turismo con colín estrecho o escape alto",
+      "category": "Alforjas con brazos separadores",
+      "capacitySpec": "30L a 40L expandibles (15L-20L por lado)",
+      "materialSpec": "Nylon balístico 1680D con laterales de EVA laminado",
+      "mountSpec": "Brazos distanciadores desmontables específicos",
+      "waterproofSpec": "Bolsas interiores impermeables incluidas",
+      "priceRange": "340€ - 400€",
+      "keySpecs": [
+        "Brazos de soporte de acero que se insertan por la parte trasera",
+        "Desmontaje rápido mediante botón sin dejar hierros visibles",
+        "Laterales semirrígidos de EVA que no ceden hacia la rueda"
+      ],
+      "pros": [
+        "Impide físicamente cualquier balanceo hacia el neumático o la cadena",
+        "Mantiene la estética limpia de la moto cuando viajas sin equipaje"
+      ],
+      "cons": [
+        "Requiere comprar el kit específico para tu modelo exacto de moto",
+        "Capacidad más contenida que unas alforjas trail de expedición"
+      ],
+      "analysis": "El kit SW-Motech PRO Blaze H resuelve el problema clásico de las motos modernas de colín afilado, donde las alforjas universales caen hacia el paso de rueda en cuanto pasas un bache. Sus dos brazos distanciadores bloquean el movimiento lateral desde el interior de la bolsa y se desmontan con un clic al llegar al destino.",
+      "queryES": "SW-Motech PRO Blaze H alforjas",
+      "queryUS": "SW-Motech PRO Blaze H saddlebags"
+    },
+    {
+      "name": "Shad Side Bag Holder",
+      "badge": "Separador económico y robusto",
+      "bestFor": "Motoristas que ya tienen alforjas universales y buscan un tope metálico fiable",
+      "category": "Soportes separadores de alforjas",
+      "capacitySpec": "Compatible con bolsas de 20L a 58L",
+      "materialSpec": "Tubo de acero soldado con pintura electrostática negra",
+      "mountSpec": "Atornillado al subchasis y soporte de estribera",
+      "waterproofSpec": "N/A (herraje metálico)",
+      "priceRange": "70€ - 115€",
+      "keySpecs": [
+        "Arco rígido lateral que separa la bolsa del basculante y el neumático",
+        "Compatible con alforjas Shad E48, SL58 y modelos universales",
+        "Instalación sencilla con tornillería incluida"
+      ],
+      "pros": [
+        "Precio muy inferior al de un bastidor completo para maletas rígidas",
+        "Permite fijar las correas inferiores directamente al arco metálico"
+      ],
+      "cons": [
+        "No soporta el peso de maletas rígidas pesadas, solo alforjas textiles",
+        "Permanece instalado en la moto aunque no lleves las bolsas"
+      ],
+      "analysis": "El Shad Side Bag Holder es la solución más directa cuando ya posees unas alforjas blandas y descubres que la inclinación del colín las empuja hacia la rueda trasera o el silencioso. Al crear una pared rígida de acero entre el chasis y la bolsa, puedes tensar las cinchas con fuerza sin miedo a que el equipaje invada el paso de rueda.",
+      "queryES": "Shad Side Bag Holder soporte alforjas",
+      "queryUS": "Shad Side Bag Holder motorcycle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-rocen-alforjas-rueda",
+      "heading": "Por qué terminan rozando las alforjas con la rueda o el basculante",
+      "level": 2,
+      "paragraphs": [
+        "En parado, unas alforjas universales sobre el asiento del pasajero parecen estables. El problema aparece en marcha por tres factores: el hundimiento de la suspensión trasera al pasar un bache, la succión aerodinámica que empuja el tejido hacia el centro y el aflojamiento progresivo de las correas por las vibraciones.",
+        "Cuando la rueda sube por el recorrido del amortiguador, el hueco entre el basculante y el subchasis se reduce varios centímetros. Si la base de la alforja cuelga sin tope rígido, el flanco del neumático o la cadena pueden enganchar la lona, perforar la bolsa o bloquear la rueda."
+      ],
+      "bullets": [
+        "Colines estrechos de motos naked y deportivas sin guardabarros laterales amplios.",
+        "Carga mal repartida con objetos pesados en el fondo que vencen las cinchas.",
+        "Correas inferiores sueltas o atadas a piezas móviles del basculante en lugar del subchasis."
+      ]
+    },
+    {
+      "id": "soluciones-mecanicas-separadores",
+      "heading": "Separadores metálicos, brazos rápidos y refuerzos internos",
+      "level": 2,
+      "paragraphs": [
+        "La medida más eficaz para eliminar el riesgo de roce de raíz es interponer una estructura rígida entre la alforja y la rueda. Existen dos arquitecturas principales: los soportes tubulares fijos atornillados al subchasis (como los Side Bag Holder de Shad o los herrajes SLC) y los brazos distanciadores desmontables que se anclan a las estriberas traseras.",
+        "Si tu moto no dispone de un herraje específico en el mercado, puedes aumentar la rigidez de las alforjas blandas insertando una lámina de polietileno de alta densidad (HDPE) de 3 mm en el bolsillo trasero de cada bolsa. Eso evita que la alforja se doble por la mitad hacia el interior cuando aprietas las cinchas."
+      ],
+      "callout": {
+        "label": "Regla de los 4 centímetros",
+        "text": "Con la moto cargada y tú sentado encima para comprimir el sag de la suspensión, debe existir un espacio libre mínimo de 4 cm entre la cara interna de la alforja y cualquier parte móvil (rueda, cadena, basculante) o caliente (escape)."
+      }
+    },
+    {
+      "id": "tecnica-correcta-tensado-cinchas",
+      "heading": "Cómo colocar y tensar las cinchas para que no cedan en ruta",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve buen material si las correas se montan mal. Las bandas de unión deben pasar bajo el asiento del pasajero cuando el cierre lo permita; así el sillín ejerce presión vertical, frena el desplazamiento y protege la pintura.",
+        "Las cinchas nunca deben quedar colgando. Cada alforja necesita dos puntos de anclaje inferiores hacia partes fijas del chasis: soporte de estriberas traseras y asidero o portamatrículas."
+      ],
+      "table": {
+        "caption": "Lista de verificación previa a salir de viaje con alforjas",
+        "headers": [
+          "Punto a revisar",
+          "Instalación correcta",
+          "Error peligroso habitual"
+        ],
+        "rows": [
+          [
+            "Anclaje inferior delantero",
+            "Soporte fijo de la estribera trasera",
+            "Atarlo al basculante (se mueve con la suspensión)"
+          ],
+          [
+            "Altura de las alforjas",
+            "Borde inferior por encima del eje de la rueda",
+            "Dejarlas colgar por debajo del colín"
+          ],
+          [
+            "Sobrante de correas",
+            "Enrollado y sujeto con velcro o brida",
+            "Cintas sueltas que pueden enredarse en la corona"
+          ],
+          [
+            "Distancia al tubo de escape",
+            "Mínimo 4-5 cm o protector térmico instalado",
+            "Apoyo directo sobre el silencioso caliente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-calor-escape-normativa",
+      "heading": "Protección frente al escape y normativa de seguridad en ruta",
+      "level": 3,
+      "paragraphs": [
+        "En motos trail o scrambler con escape elevado lateral, la alforja derecha queda a escasos milímetros del silencioso. Instalar un escudo térmico metálico abrazado al escape o añadir una lámina reflectante aluminizada en la base evita quemaduras.",
+        "Además, la normativa de tráfico prohíbe circular con carga que pueda desprenderse, ocultar la matrícula, tapar los intermitentes o superar el metro de anchura total."
+      ]
+    },
+    {
+      "id": "reparto-peso-y-proteccion-pintura",
+      "heading": "Reparto del equipaje y cuidado del colín",
+      "level": 3,
+      "paragraphs": [
+        "Coloca siempre los objetos pesados en la zona baja y pegada al centro de la moto, dejando la ropa ligera hacia fuera. Pega vinilo transparente en los plásticos del colín antes de apoyar las bolsas para que el polvo no raye la laca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar alforjas blandas sin herrajes en una moto naked?",
+      "answer": "Es posible en trayectos cortos si el colín es ancho y las bolsas llevan refuerzo rígido, pero en motos naked de colín muy afilado el riesgo de que se metan hacia la rueda al comprimir la suspensión es alto. Instalar unos brazos separadores es la opción más segura."
+    },
+    {
+      "question": "¿Qué pasa si una correa suelta se mete en la cadena o la rueda?",
+      "answer": "Puede enrollarse en el piñón, la corona o el buje trasero en milésimas de segundo, arrancando la alforja de cuajo o bloqueando la rueda trasera. Recoge siempre todos los cabos sobrantes con gomas elásticas o bridas reutilizables."
+    },
+    {
+      "question": "¿Sirve un protector térmico adhesivo si la alforja toca el tubo de escape?",
+      "answer": "No si hay contacto directo continuo. El vinilo aluminizado protege frente al calor radiante a 2 o 3 cm de distancia, pero si la bolsa apoya físicamente sobre el silencioso necesitas un separador metálico físico que mantenga un hueco de aire."
+    },
+    {
+      "question": "¿Cuántos kilos conviene cargar como máximo en cada alforja blanda?",
+      "answer": "La mayoría de fabricantes limita la carga entre 5 kg y 10 kg por lado según el soporte. Superar ese peso fatiga las costuras superiores, deforma la base de la bolsa y empuja el conjunto hacia abajo sobre la rueda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alforjas-moto-calidad-precio",
+    "mejores-alforjas-impermeables-moto-trail",
+    "rhinowalk-alforjas-impermeables-48l-analisis",
+    "givi-grt720-canyon-alforjas-trail-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

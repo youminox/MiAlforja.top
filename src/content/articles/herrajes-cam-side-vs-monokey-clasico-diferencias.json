@@ -1,0 +1,246 @@
+{
+  "id": 230,
+  "slug": "herrajes-cam-side-vs-monokey-clasico-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Givi Cam-Side vs Monokey Clásico: Qué Soporte Necesitan las Maletas Outback",
+  "metaDescription": "Guía práctica sobre diferencia soportes givi cam side vs monokey: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje.",
+  "primaryKeyword": "diferencia soportes givi cam side vs monokey",
+  "secondaryKeywords": [
+    "diferencia soportes givi cam side vs monokey",
+    "givi trekker outback evo",
+    "givi trekker alaska",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre diferencia soportes givi cam side vs monokey",
+  "amazonBrandsModels": [
+    "Givi Trekker Outback EVO",
+    "Givi Trekker Alaska"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "36L a 48L por maleta lateral",
+    "material": "Acero tubular 18 mm (Cam-Side) / Polímero y tubo (Monokey)",
+    "mountSystem": "Monokey Cam-Side (4 puntos) vs Monokey Side (3 puntos)",
+    "waterproofRating": "No aplica a herraje (maletas IPX5/IPX6)",
+    "maxLoadKg": "10 kg por lado en ambos sistemas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No son compatibles entre sí: las maletas Givi Trekker Outback y Outback EVO utilizan exclusivamente herrajes Monokey Cam-Side (tubo de 18 mm de diámetro y anclaje metálico en cuatro puntos), mientras que las maletas Trekker Alaska, Dolomiti o V35/V47 laterales usan soportes Monokey clásico (con dos tetones inferiores y un cierre superior de nailon). Si compras una maleta Outback, debes instalar un portamaletas con referencia PLO_CAM o PL_CAM.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre Givi Monokey Cam-Side y Monokey Clásico",
+    "headers": [
+      "Característica",
+      "Monokey Cam-Side (PLO_CAM / PL_CAM)",
+      "Monokey Clásico (PL / PLR / PLO)",
+      "Compatibilidad cruzada"
+    ],
+    "rows": [
+      [
+        "Puntos de anclaje por maleta",
+        "4 puntos (2 inferiores + 2 levas superiores metálicas)",
+        "3 puntos (2 tetones cónicos + 1 pestillo superior)",
+        "Incompatible"
+      ],
+      [
+        "Diámetro del marco tubular",
+        "18 mm reforzado para uso off-road",
+        "16 mm o perfil específico según moto",
+        "Incompatible"
+      ],
+      [
+        "Maletas compatibles",
+        "Givi Trekker Outback, Outback EVO, Kappa K-Venture",
+        "Givi Trekker Alaska, Dolomiti, Trekker II, E22, V35*",
+        "Cada familia exige su herraje"
+      ],
+      [
+        "Resistencia en pistas rotas",
+        "Máxima; cero holguras con vibraciones off-road",
+        "Alta en asfalto y pista fácil; algo más flexible",
+        "Cam-Side superior fuera de asfalto"
+      ],
+      [
+        "Sistema Smart / Desmontaje rápido",
+        "Sí en referencias PLO_MK / PLO_CAM con kit",
+        "Sí en referencias PLR y PLO_N",
+        "Modular en serie PLO One-Fit"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Requiere soporte Cam-Side 18 mm",
+      "bestFor": "Motos trail y maxi-trail que hacen viajes largos con pistas de tierra y necesitan anclaje metálico de 4 puntos",
+      "category": "Maletas laterales de aluminio",
+      "capacitySpec": "37L o 48L (disponible versión Smart sin bombin)",
+      "materialSpec": "Aluminio natural o negro de 1,5 mm con esquinas reforzadas",
+      "mountSpec": "Exclusivo Monokey Cam-Side (soportes PL_CAM o PLO_CAM)",
+      "waterproofSpec": "Sellado estanco de tapa con bisagra desmontable",
+      "priceRange": "750€ - 890€ (pareja)",
+      "keySpecs": [
+        "Sistema Detachable Lid System que permite abrir la tapa por ambos lados o quitarla",
+        "Cierre antivibración en fundición de aluminio acoplado a las 4 levas del marco de 18 mm",
+        "Disponible versión recortada (33L) para el lado del tubo de escape elevado",
+        "Pasadores en la tapa para sujetar bolsas estancas adicionales"
+      ],
+      "pros": [
+        "Fijación sólida sin ruidos metálicos aunque ruedes por pistas de piedra",
+        "Repuestos disponibles para esquinas, juntas y cierres en cualquier país"
+      ],
+      "cons": [
+        "Peso elevado del conjunto maletas más marco tubular de 18 mm",
+        "No encaja en herrajes Monokey estándar de tres puntos"
+      ],
+      "analysis": "Las Givi Trekker Outback EVO representan la evolución del estándar Cam-Side. Su razón de ser está en los cuatro puntos de apoyo sobre tubo de 18 mm, que reparten la fatiga estructural mucho mejor que un sistema de tres puntos cuando llevas 10 kg en cada lado fuera del asfalto.",
+      "queryES": "Givi Trekker Outback EVO maletas",
+      "queryUS": "Givi Trekker Outback EVO side cases"
+    },
+    {
+      "name": "Givi Trekker Alaska",
+      "badge": "Aluminio para soporte Monokey clásico",
+      "bestFor": "Viajeros de trail asfáltico y sport-touring que buscan maletas de aluminio más ligeras con sistema Monokey clásico",
+      "category": "Maletas laterales de aluminio",
+      "capacitySpec": "36 litros por maleta (72L pareja)",
+      "materialSpec": "Aluminio natural o negro con refuerzos de tecnopolímero",
+      "mountSpec": "Monokey clásico de 3 puntos (PL, PLR o PLO sin sufijo CAM)",
+      "waterproofSpec": "Estanqueidad perimetral probada en lluvia continua",
+      "priceRange": "540€ - 650€ (pareja)",
+      "keySpecs": [
+        "Sistema Wirelease que libera la maleta del soporte mediante un cable girando un dial",
+        "Bisagra Hold It Easy que inclina la maleta hacia fuera sin soltarla del todo",
+        "Compatibles con la inmensa mayoría de herrajes Monokey ya instalados en motos antiguas",
+        "Más estrechas y ligeras que unas Outback de 37L"
+      ],
+      "pros": [
+        "Aprovechas soportes Monokey PL/PLR existentes sin cambiar toda la tornillería",
+        "Carga superior muy cómoda incluso si llevas un baúl grande en el centro"
+      ],
+      "cons": [
+        "Capacidad limitada a 36L; no existe versión de 48L en esta gama",
+        "Menos indicadas para caídas duras en enduro que las Outback EVO"
+      ],
+      "analysis": "Las Givi Trekker Alaska resuelven la confusión de muchos compradores: ofrecen estética y resistencia de aluminio con la comodidad del anclaje Monokey clásico de 3 puntos. Si ya tienes un herraje Monokey en tu moto o buscas ahorrar peso y anchura, son la alternativa directa a las Outback.",
+      "queryES": "Givi Trekker Alaska 36L maletas",
+      "queryUS": "Givi Trekker Alaska 36L side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-visual-mecanica",
+      "heading": "Cómo distinguir un herraje Cam-Side de un Monokey clásico a simple vista",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al comprar maletas de segunda mano o por internet es confundir los soportes laterales de Givi y Kappa. Aunque ambos comparten la palabra Monokey en su nombre comercial, mecánicamente no encajan.",
+        "El soporte Monokey clásico tiene un rectángulo tubular con dos tetones metálicos abajo y una pletina superior donde muerde el pestillo de la maleta. El soporte Monokey Cam-Side está fabricado en tubo más grueso de 18 mm y presenta cuatro levas o abrazaderas de aluminio/nailon reforzado en las esquinas."
+      ],
+      "bullets": [
+        "Monokey clásico (3 puntos): dos apoyos cónicos abajo + un gancho superior central.",
+        "Monokey Cam-Side (4 puntos): cuatro alojamientos simétricos con levas metálicas de bloqueo.",
+        "Nota sobre V35/V37: aunque parecen similares, las V35 y V37 usan el sistema curvado Monokey Side (PLX/PLXR), que tampoco sirve para maletas cuadradas Monokey ni Cam-Side."
+      ]
+    },
+    {
+      "id": "sistema-one-fit-plo",
+      "heading": "La revolución de los soportes PLO One-Fit: cómo cambiar de sistema sin tirar el marco",
+      "level": 2,
+      "paragraphs": [
+        "En motos modernas, Givi ha unificado su catálogo con la serie de herrajes PLO (Parallel Lock One-Fit). La gran ventaja de estos marcos de 18 mm es que la estructura base atornillada al subchasis de la moto es la misma, pero las placas de acople vienen configuradas o se pueden convertir.",
+        "Si compras un marco PLO con terminación _MK, viene preparado para Monokey clásico (como las Trekker Alaska o Dolomiti). Si compras la referencia _CAM, incluye los cuatro puntos Cam-Side para las Trekker Outback."
+      ],
+      "callout": {
+        "label": "Conversión entre sistemas",
+        "text": "Si tu moto ya monta un soporte moderno Givi PLO_MK y decides pasarte a maletas Trekker Outback, no necesitas comprar otro herraje completo: existe el kit de conversión OFCAM de Givi para transformar el marco a Cam-Side."
+      }
+    },
+    {
+      "id": "equivalencias-kappa",
+      "heading": "Equivalencias exactas con la marca hermana Kappa",
+      "level": 2,
+      "paragraphs": [
+        "Givi y Kappa pertenecen al mismo grupo industrial italiano y comparten patentes de anclaje. Conocer las equivalencias de nombres evita pagar de más o duplicar piezas cuando buscas stock.",
+        "Los soportes Kappa KLO_CAM y KL_CAM son idénticos funcionalmente a los Givi PLO_CAM y PL_CAM, de modo que puedes montar unas maletas Kappa K-Venture sobre un herraje Givi Cam-Side y viceversa."
+      ],
+      "table": {
+        "caption": "Tabla de compatibilidad cruzada Givi / Kappa",
+        "headers": [
+          "Sistema de anclaje",
+          "Referencias Givi",
+          "Referencias Kappa",
+          "Maletas compatibles"
+        ],
+        "rows": [
+          [
+            "Cam-Side (4 puntos, 18 mm)",
+            "PL_CAM / PLO_CAM",
+            "KL_CAM / KLO_CAM",
+            "Givi Outback, Outback EVO, Kappa K-Venture"
+          ],
+          [
+            "Monokey Clásico (3 puntos)",
+            "PL / PLR / PLO_MK",
+            "KL / KLR / KLO_MK",
+            "Givi Alaska, Dolomiti, Trekker II, Kappa Garda"
+          ],
+          [
+            "Monokey Side (curvo)",
+            "PLX / PLXR",
+            "KLX / KLXR",
+            "Givi V35, V37, Kappa K33N"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "baul-trasero-no-usa-cam-side",
+      "heading": "Atención al baúl trasero: el top case nunca usa Cam-Side",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente es si el baúl superior Trekker Outback de 42 o 58 litros también necesita una parrilla especial Cam-Side. La respuesta es no.",
+        "Todos los baúles traseros de aluminio de Givi y Kappa (incluidos los Outback EVO 42 y 58) utilizan la parrilla estándar Monokey horizontal (como la M5, M7, M8A de aluminio o la universal E251). El sistema Cam-Side existe únicamente para soportar los esfuerzos laterales y verticales de las maletas colgadas a los lados."
+      ]
+    },
+    {
+      "id": "mantenimiento-holguras-gomas",
+      "heading": "Mantenimiento de los puntos de anclaje y eliminación de holguras",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los kilómetros y las vibraciones, tanto las gomas de apoyo del Monokey clásico como los casquillos del Cam-Side sufren compresión. Si notas que la maleta golpea ligeramente al pasar por baches, revisa los tacos de goma en el marco.",
+        "Reponer el juego de gomas antivibración (apenas unos euros en repuesto original) devuelve el ajuste firme de fábrica y evita que los cierres metálicos trabajen con juego."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar maletas Givi Trekker Outback en un soporte Monokey normal?",
+      "answer": "No. Las maletas Outback llevan un chasis trasero plano con cuatro alojamientos para levas Cam-Side y no tienen las hendiduras inferiores para los dos tetones cónicos del Monokey clásico."
+    },
+    {
+      "question": "¿Qué diferencia hay entre PL_CAM y PLO_CAM?",
+      "answer": "PL_CAM es el herraje específico tradicional para Cam-Side, mientras que PLO_CAM pertenece a la nueva generación modular One-Fit, que permite cambiar las placas de acople mediante un kit (OFMK u OFCAM) sin desmontar los tubos del subchasis."
+    },
+    {
+      "question": "¿El baúl trasero Trekker Outback 58 necesita parrilla Cam-Side?",
+      "answer": "No. El baúl trasero utiliza una parrilla Monokey convencional (como la M5, M7, M8A/B o M9A/B). Cam-Side es exclusivo para maletas laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

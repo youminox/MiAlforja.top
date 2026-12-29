@@ -1,0 +1,237 @@
+{
+  "id": 84,
+  "slug": "cargar-movil-powerbank-dentro-bolsa-sobredeposito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Cómo Pasar Cable USB y Cargar Móvil o Intercom en la Bolsa Sobredepósito",
+  "metaDescription": "Guía práctica sobre cargar movil en bolsa sobredeposito moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "cargar movil en bolsa sobredeposito moto",
+  "secondaryKeywords": [
+    "cargar movil en bolsa sobredeposito moto",
+    "sw-motech pro daypack",
+    "givi st611 tanklock",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre cargar movil en bolsa sobredeposito moto",
+  "amazonBrandsModels": [
+    "SW-Motech PRO Daypack",
+    "Givi ST611 Tanklock"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "5 a 9 litros",
+    "material": "Nailon balístico 1680D / EVA termoformada",
+    "mountSystem": "Anillo rápido PRO / Tanklock",
+    "waterproofRating": "Puerto pasacables sellado + funda de lluvia",
+    "maxLoadKg": "3 a 5 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cargar el móvil o el intercomunicador dentro de una bolsa sobredepósito sin dañar conectores ni filtrar agua, utiliza el puerto pasacables frontal sellado o una batería externa (powerbank) alojada en el interior sobre una base acolchada. Si conectas a la toma USB de la moto, deja holgura de cable suficiente para el giro completo del manillar y usa conectores en ángulo de 90 grados para evitar tirones.",
+  "comparisonTable": {
+    "caption": "Opciones de carga y gestión de cables en bolsas sobredepósito",
+    "headers": [
+      "Modelo / Método",
+      "Puerto pasacables",
+      "Ventilación y calor",
+      "Protección ante lluvia",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "SW-Motech PRO Daypack",
+        "Doble puerto frontal y trasero sellado",
+        "Buena (sin ventana plástica cerrada)",
+        "Funda lluvia + cremalleras estancas",
+        "145€ - 170€"
+      ],
+      [
+        "Givi ST611 Tanklock",
+        "Puerto frontal específico para cable USB",
+        "Media (ventana superior bajo sol directo)",
+        "Funda incluida + cuerpo EVA",
+        "95€ - 120€"
+      ],
+      [
+        "Powerbank interna 10.000 mAh",
+        "No requiere salida exterior",
+        "Requiere capa aislante en verano",
+        "Totalmente aislada dentro de la bolsa",
+        "20€ - 35€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO Daypack",
+      "badge": "Pasacables delantero y trasero",
+      "bestFor": "Viajeros que alimentan GPS, teléfono e intercomunicador desde la toma de la moto o desde powerbank interna",
+      "category": "Bolsa sobredepósito con anillo magnético",
+      "capacitySpec": "5 litros (expandible a 8 litros)",
+      "materialSpec": "Nailon balístico 1680D con tapa y base en EVA laminada",
+      "mountSpec": "Anillo magnético PRO con guía deslizante",
+      "waterproofSpec": "Funda impermeable con ventana incluida",
+      "priceRange": "145€ - 170€",
+      "keySpecs": [
+        "Dos pasos estancos para cables en parte frontal y trasera",
+        "Compartimento interior con malla organizadora para powerbank",
+        "Compatible con módulo de carga eléctrica opcional SW-Motech",
+        "Anclaje magnético Fidlock de colocación instantánea"
+      ],
+      "pros": [
+        "Permite entrar corriente por delante desde la moto y sacar cable hacia el casco por detrás",
+        "Tejido robusto que mantiene la forma aunque lleves baterías pesadas"
+      ],
+      "cons": [
+        "No incluye ventana transparente integrada para ver el móvil",
+        "El anillo PRO y el kit eléctrico se venden por separado"
+      ],
+      "analysis": "La SW-Motech PRO Daypack resuelve el tendido de cables con inteligencia: tiene goma pasacables tanto en la proa hacia la tija como en la parte trasera orientada al piloto. Eso te permite recargar el intercomunicador del casco o una cámara de acción mientras alimentas una batería externa desde el manillar sin dejar cremalleras entreabiertas.",
+      "queryES": "SW-Motech PRO Daypack",
+      "queryUS": "SW-Motech PRO Daypack tank bag"
+    },
+    {
+      "name": "Givi ST611 Tanklock",
+      "badge": "Ventana móvil + puerto USB",
+      "bestFor": "Rutas con navegación visual ocasional y carga rápida protegida en formato semirrígido",
+      "category": "Bolsa sobredepósito semirrígida",
+      "capacitySpec": "6 litros",
+      "materialSpec": "EVA termoformada revestida en Guzy 600D",
+      "mountSpec": "Sistema Tanklock con brida metálica BF",
+      "waterproofSpec": "Funda impermeable + cremalleras compatibles con candado",
+      "priceRange": "95€ - 120€",
+      "keySpecs": [
+        "Puerto lateral/frontal preparado para pasar cable de alimentación USB",
+        "Bolsillo superior transparente para smartphones de hasta 6,9 pulgadas",
+        "Estructura rígida que protege la electrónica ante vibraciones",
+        "Compatible con el kit Power Hub de Givi (S110 + S111)"
+      ],
+      "pros": [
+        "Precio contenido con ventana superior y paso de cable de serie",
+        "Desmontaje rápido al repostar sin desconectar toda la instalación si usas powerbank"
+      ],
+      "cons": [
+        "En verano el móvil bajo el plástico transparente puede recalentarse si carga al sol",
+        "Requiere comprar la brida específica Tanklock de tu moto"
+      ],
+      "analysis": "Si quieres ver mapas puntuales sin poner un soporte en el manillar y cargar el teléfono a la vez, la Givi ST611 ofrece una solución directa. Su paso de cable frontal evita pellizcar el USB con los dientes de la cremallera y su carcasa semirrígida absorbe bien los baches secos.",
+      "queryES": "Givi ST611 Tanklock",
+      "queryUS": "Givi ST611 Tanklock tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "powerbank-vs-toma-usb-moto",
+      "heading": "Powerbank interna frente a toma USB conectada a la moto",
+      "level": 2,
+      "paragraphs": [
+        "Tienes dos formas de alimentar tus dispositivos en marcha: meter una batería externa dentro de la bolsa o tirar un cable desde la toma USB/DIN del cuadro de instrumentos.",
+        "La powerbank interna gana en comodidad cada vez que paras a echar gasolina o a tomar un café: sueltas la bolsa de un clic y te la llevas entera sin desenchufar cables bajo la lluvia. Por el contrario, una toma directa a la batería de la moto ofrece autonomía ilimitada en viajes de varios días."
+      ],
+      "bullets": [
+        "Con powerbank de 10.000 mAh puedes cargar un móvil moderno dos veces y un intercomunicador cinco veces.",
+        "Si usas la toma de la moto, asegúrate de que corte corriente al quitar el contacto para no descargar la batería en paradas largas."
+      ]
+    },
+    {
+      "id": "como-pasar-cable-sin-filtraciones",
+      "heading": "Cómo pasar el cable USB sin romper cremalleras ni colar agua",
+      "level": 2,
+      "paragraphs": [
+        "El fallo clásico consiste en sacar el cable dejando un dedo de cremallera abierta. Con la vibración del motor, los carros de la cremallera terminan abriéndose solos y, en cuanto llueve, el agua entra por capilaridad siguiendo la funda del cable.",
+        "Utiliza siempre el puerto de goma ranurado (o apertura con solapa solapada) que traen las bolsas modernas. Pasa el cable haciendo una pequeña curva hacia abajo justo antes de entrar en la bolsa (gota de agua) para que la lluvia escurra antes de llegar a la goma."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en el manillar",
+        "text": "Si el cable sale desde la tija o el manillar hacia la bolsa sobredepósito, gira la dirección a tope izquierdo y derecho antes de arrancar. Un cable tenso puede arrancar el puerto USB-C de tu teléfono o frenar el retorno del manillar."
+      }
+    },
+    {
+      "id": "tabla-cables-conectores-recomendados",
+      "heading": "Conectores y precauciones térmicas dentro de la bolsa",
+      "level": 3,
+      "paragraphs": [
+        "Cargar un teléfono mientras ejecuta GPS y Bluetooth genera calor. Si además lo encierras bajo una funda plástica al sol de julio, la batería superará los 45 °C y el sistema cortará la carga por protección térmica."
+      ],
+      "table": {
+        "caption": "Buenas prácticas de conexión y control térmico en ruta",
+        "headers": [
+          "Elemento",
+          "Problema habitual",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Conector USB-C recto",
+            "Se dobla y rompe la soldadura interna contra la pared de la bolsa",
+            "Usar cable corto con codo de 90 grados trenzado en nailon"
+          ],
+          [
+            "Móvil en ventana superior al sol",
+            "Apagado por sobrecalentamiento a los 30 minutos",
+            "Cargar dentro del compartimento textil o bajar brillo al 60%"
+          ],
+          [
+            "Powerbank suelta entre llaves",
+            "Golpes contra herramientas y cortocircuito en puertos",
+            "Fijarla en bolsillo de malla o funda de neopreno"
+          ],
+          [
+            "Toma 12V bajo lluvia",
+            "Sulfatación de pines y cortes de carga",
+            "Usar adaptador con tapa de goma sellada y revisión periódica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cargar-intercomunicador-en-marcha",
+      "heading": "Cómo cargar el intercomunicador del casco mientras conduces",
+      "level": 2,
+      "paragraphs": [
+        "Muchos intercomunicadores actuales permiten carga en uso mediante USB-C. Si te quedas sin batería a mitad de jornada, pasa un cable largo desde la powerbank de la bolsa sobredepósito por el puerto trasero hacia el cuello de tu chaqueta.",
+        "Deja el cable holgado para poder girar la cabeza al comprobar ángulos muertos y sujétalo con una pinza pequeña al cuello de la cazadora para que el viento no lo haga latiguear contra el casco."
+      ]
+    },
+    {
+      "id": "mantenimiento-baterias-viaje",
+      "heading": "Cuidado de baterías y dispositivos en viajes largos",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes la powerbank ni el teléfono dentro de la bolsa sobredepósito cuando aparques la moto a pleno sol durante horas. Las temperaturas en el interior de una bolsa negra superan con facilidad los 60 °C y degradan las celdas de litio.",
+        "Al llegar al hotel, aprovecha para recargar la powerbank y comprobar que los conectores USB no acumulan humedad ni polvo metálico en los contactos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar carga rápida dentro de la bolsa sobredepósito?",
+      "answer": "Sí, pero con precaución en verano. La carga rápida (18W a 30W) calienta bastante la batería del móvil; si la bolsa está cerrada bajo sol directo, es mejor usar carga estándar de 10W-15W o evitar llevar la pantalla encendida dentro del plástico transparente."
+    },
+    {
+      "question": "¿Qué longitud de cable necesito para conectar la bolsa al manillar?",
+      "answer": "Entre 40 y 60 centímetros suele ser la medida ideal. Un cable demasiado corto queda tirante al girar el manillar hacia los topes, y uno de 1,5 metros forma bucles que pueden engancharse en la llave de contacto o las manetas."
+    },
+    {
+      "question": "¿Entra agua por el puerto pasacables cuando llueve fuerte?",
+      "answer": "Las gomas pasacables de marcas como SW-Motech o Givi frenan salpicaduras y lluvia ligera, pero bajo un aguacero sostenido en autovía es recomendable colocar la funda impermeable exterior por encima de la bolsa y desconectar cables externos si no están sellados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": 124,
+  "slug": "sw-motech-pro-gs-city-bolsa-deposito-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "SW-Motech PRO GS (16–20L) y PRO City: Análisis para Maxi-Trail",
+  "metaDescription": "Análisis de SW-Motech PRO GS: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a SW-Motech PRO City en Amazon ES y USA.",
+  "primaryKeyword": "sw motech pro gs opiniones",
+  "secondaryKeywords": [
+    "sw-motech pro gs",
+    "sw-motech pro city",
+    "givi xs308 tanklock",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en sw motech pro gs opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "SW-Motech PRO GS",
+    "SW-Motech PRO City",
+    "Givi XS308 Tanklock"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "16–20 L (PRO GS) / 11–14 L (PRO City)",
+    "material": "Nylon balístico 1680D + EVA moldeado",
+    "mountSystem": "Anillo magnético PRO Tank Ring",
+    "waterproofRating": "Tejido hidrofugado + funda impermeable incluida",
+    "maxLoadKg": "5 kg sobre depósito"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bolsas sobredepósito SW-Motech PRO GS (16 a 20 litros) y PRO City (11 a 14 litros) destacan por su anillo magnético Fidlock, su riel guía deslizante que evita tocar el manillar y su carcasa en nylon balístico 1680D. La PRO GS está pensada para depósitos con caída pronunciada como BMW R1250GS o Africa Twin, mientras que la PRO City encaja en motos trail medias y sport-turismo con menor espacio libre.",
+  "comparisonTable": {
+    "caption": "SW-Motech PRO GS frente a SW-Motech PRO City y Givi XS308 Tanklock",
+    "headers": [
+      "Modelo",
+      "Capacidad extensible",
+      "Sistema de anclaje",
+      "Base adaptable",
+      "Funda lluvia",
+      "Precio aprox. (sin anillo)"
+    ],
+    "rows": [
+      [
+        "SW-Motech PRO GS",
+        "16 - 20 litros",
+        "PRO Tank Ring magnético",
+        "Riel guía regulable",
+        "Incluida",
+        "235€ - 265€"
+      ],
+      [
+        "SW-Motech PRO City",
+        "11 - 14 litros",
+        "PRO Tank Ring magnético",
+        "Riel guía regulable",
+        "Incluida",
+        "210€ - 240€"
+      ],
+      [
+        "Givi XS308 Tanklock",
+        "20 litros",
+        "Givi Tanklock mecánico",
+        "Fija por placa",
+        "Incluida",
+        "125€ - 150€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO GS",
+      "badge": "Referencia absoluta en maxi-trail",
+      "bestFor": "Viajeros en BMW R1250GS/R1300GS, Honda Africa Twin, Ducati Multistrada o KTM 1290 Super Adventure que necesitan 20 litros delante",
+      "category": "Bolsa sobredepósito de gran capacidad",
+      "capacitySpec": "16 litros base, ampliable a 20 litros mediante cremallera perimetral",
+      "materialSpec": "Nylon balístico 1680D + tapa y base termoformadas en EVA rígido",
+      "mountSpec": "Anillo magnético PRO Tank Ring (guía Fidlock sin esfuerzo al encajar)",
+      "waterproofSpec": "Cremalleras selladas + funda impermeable con ventana transparente incluida",
+      "priceRange": "235€ - 265€",
+      "keySpecs": [
+        "Base inclinada diseñada específicamente para depósitos con fuerte pendiente delantera",
+        "Riel guía inferior preinstalado para ajustar la posición adelante/atrás sin taladrar",
+        "Sistema M.O.L.L.E. de Hypalon en la tapa superior para portamóviles o accesorios",
+        "Pasacables estanco delantero y trasero para cargar electrónica en marcha"
+      ],
+      "pros": [
+        "El encaje magnético del anillo PRO es el más rápido e intuitivo del mercado, incluso con guantes",
+        "No toca la pintura del depósito en ningún punto ni araña el barniz",
+        "Rigidez estructural impecable: no se hunde ni se deforma aunque vaya casi vacía"
+      ],
+      "cons": [
+        "Precio elevado al sumar la bolsa más el anillo específico de la moto",
+        "En motos de depósito corto o manillar bajo puede limitar el ángulo máximo de giro"
+      ],
+      "analysis": "Quien busca opiniones sobre la SW-Motech PRO GS coincide en que la calidad de construcción justifica la diferencia frente a bolsas genéricas. El nylon 1680D junto con la base y tapa en EVA mantienen una forma sólida incluso tras años de sol y lluvia. El detalle decisivo es el riel guía de fábrica: permite mover el anillo superior varios centímetros hasta encontrar el punto exacto donde el manillar gira a tope sin pulsar el claxon ni el botón de arranque.",
+      "queryES": "SW-Motech PRO GS bolsa deposito",
+      "queryUS": "SW-Motech PRO GS tank bag"
+    },
+    {
+      "name": "SW-Motech PRO City",
+      "badge": "Más compacta para trail medias y sport-touring",
+      "bestFor": "Motos con depósito inclinado pero espacio más contenido entre asiento y tija (Ténéré 700, Tracer 9, V-Strom 800, Tiger 900)",
+      "category": "Bolsa sobredepósito media curvada",
+      "capacitySpec": "11 litros base, ampliables a 14 litros",
+      "materialSpec": "Nylon balístico 1680D + estructura EVA moldeada",
+      "mountSpec": "Anillo magnético PRO Tank Ring con riel regulable",
+      "waterproofSpec": "Tejido hidrofugado + funda de lluvia incluida",
+      "priceRange": "210€ - 240€",
+      "keySpecs": [
+        "Perfil más estrecho y bajo que la PRO GS para no tapar la instrumentación TFT",
+        "Dos bolsillos exteriores laterales con cremallera para peajes o llaves",
+        "Mismo sistema M.O.L.L.E. superior y pasacables protegidos",
+        "Compatible con candado de cable o pin anti-apertura"
+      ],
+      "pros": [
+        "Permite conducir de pie en pistas trail con mucha mayor libertad de movimiento que la PRO GS",
+        "No interfiere con pantallas TFT inclinadas ni con cúpulas bajas",
+        "Mantiene toda la robustez y comodidad del sistema magnético PRO"
+      ],
+      "cons": [
+        "Con 14 litros máximos no cabe una cámara réflex grande con teleobjetivo",
+        "El precio es muy cercano al de la PRO GS pese a tener menos litros"
+      ],
+      "analysis": "La SW-Motech PRO City es la elección más inteligente si dudas porque tu moto no es una maxi-trail gigante o si haces pistas de pie con frecuencia. Esos 6 litros menos respecto a la PRO GS se traducen en menos altura frente al pecho y cero interferencias con el manillar.",
+      "queryES": "SW-Motech PRO City bolsa deposito",
+      "queryUS": "SW-Motech PRO City tank bag"
+    },
+    {
+      "name": "Givi XS308 Tanklock",
+      "badge": "Alternativa económica de 20 litros",
+      "bestFor": "Motoristas que buscan gran volumen delantero por casi la mitad de presupuesto",
+      "category": "Bolsa sobredepósito Tanklock",
+      "capacitySpec": "20 litros extensibles",
+      "materialSpec": "Poliéster 1200D Guzy con inserciones en PVC",
+      "mountSpec": "Anillo mecánico Givi Tanklock (BF específico)",
+      "waterproofSpec": "Funda de alta visibilidad incluida",
+      "priceRange": "125€ - 150€",
+      "keySpecs": [
+        "Tres bolsillos exteriores independientes + portamapas superior",
+        "Se convierte en riñonera o bandolera mediante correa",
+        "Anillo específico Givi BF mucho más económico y extendido",
+        "Cremalleras preparadas para candado"
+      ],
+      "pros": [
+        "Cuesta alrededor de 100€ menos que el conjunto SW-Motech PRO GS",
+        "Gran capacidad de organización gracias a sus bolsillos laterales desmontables",
+        "Muy fácil encontrar anillos BF para casi cualquier moto del mercado"
+      ],
+      "cons": [
+        "Requiere atornillar manualmente la brida inferior y el encaje no es magnético",
+        "Tejido menos rígido y acabado menos premium que el nylon 1680D de SW-Motech"
+      ],
+      "analysis": "La Givi XS308 es la alternativa racional si buscas 20 litros de capacidad y prefieres invertir la diferencia en otras piezas del equipaje. Frente a la SW-Motech PRO GS cede en rapidez de encaje magnético y rigidez estructural, pero cumple sobradamente en rutas largas de asfalto.",
+      "queryES": "Givi XS308 Tanklock bolsa deposito",
+      "queryUS": "Givi XS308 Tanklock tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anillo-magnetico-pro-fidlock",
+      "heading": "Cómo funciona el anillo magnético PRO frente al sistema EVO y Tanklock",
+      "level": 2,
+      "paragraphs": [
+        "El gran salto de SW-Motech con la serie PRO está en la guía magnética Fidlock integrada en el anillo del depósito. Al acercar la bolsa, los imanes alinean automáticamente la base sobre el aro metálico y el pestillo mecánico bloquea la fijación con un clic nítido.",
+        "Para soltarla al repostar, basta tirar de la correa delantera con dos dedos. La fuerza de sujeción en marcha es puramente mecánica, de modo que los imanes solo guían la colocación y nunca soportan la carga en baches o frenadas."
+      ],
+      "bullets": [
+        "Sin taladros en la bolsa: el anillo superior ya viene montado sobre un riel deslizante.",
+        "Desbloqueo instantáneo con guantes de invierno gruesos.",
+        "Incompatibilidad cruzada: las bolsas PRO solo funcionan con anillos PRO (no valen los antiguos anillos EVO)."
+      ]
+    },
+    {
+      "id": "pro-gs-vs-pro-city-eleccion",
+      "heading": "PRO GS (16–20L) frente a PRO City (11–14L): cuál encaja en tu moto",
+      "level": 2,
+      "paragraphs": [
+        "Ambas comparten la base curvada para depósitos con caída hacia el asiento, pero sus dimensiones exteriores cambian mucho la ergonomía sobre la moto.",
+        "La PRO GS mide unos 42 cm de largo y hasta 30 cm de alto extendida, por lo que necesita un depósito largo y ancho. La PRO City recorta longitud y altura para no estorbar al piloto ni tapar la pantalla."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas de ergonomía entre PRO GS y PRO City",
+        "headers": [
+          "Parámetro",
+          "SW-Motech PRO GS",
+          "SW-Motech PRO City"
+        ],
+        "rows": [
+          [
+            "Dimensiones aproximadas",
+            "42 x 34 x 30 cm",
+            "37 x 29 x 25 cm"
+          ],
+          [
+            "Motos ideales",
+            "R1250GS/1300GS, Africa Twin, Multistrada V4",
+            "Ténéré 700, V-Strom 650/800, Tiger 900, Tracer"
+          ],
+          [
+            "Conducción de pie off-road",
+            "Puede rozar el torso en pendientes",
+            "Muy cómoda, deja mover el cuerpo"
+          ],
+          [
+            "Visibilidad del cuadro TFT",
+            "Puede tapar parte inferior si va expandida",
+            "Visión limpia en la mayoría de motos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "riel-guia-sin-tocar-manillar",
+      "heading": "Ajuste milimétrico para que el manillar no pulse el claxon al girar",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los problemas clásicos al montar una bolsa sobredepósito grande es que, al hacer tope de dirección en un giro cerrado en parado, la piña izquierda toca la bolsa y hace sonar el claxon, o la derecha pulsa el corte de encendido.",
+        "Gracias al riel guía de SW-Motech, aflojas cuatro tornillos desde el interior de la bolsa, la desplazas hacia el asiento hasta dejar 2 centímetros libres respecto al manillar en ambos lados y vuelves a apretar."
+      ],
+      "callout": {
+        "label": "Regla de oro tras instalar el anillo",
+        "text": "Antes de salir a carretera, gira el manillar completamente a izquierda y derecha con la bolsa cargada y los bolsillos laterales llenos. Comprueba que las manetas, cables de acelerador y piñas mantienen holgura libre."
+      }
+    },
+    {
+      "id": "impermeabilidad-funda-lluvia",
+      "heading": "Impermeabilidad real: tejido 1680D, cremalleras y funda transparente",
+      "level": 2,
+      "paragraphs": [
+        "El nylon balístico 1680D con laminado interior de PU aguanta sin problemas un chaparrón corto o la niebla húmeda de montaña. Además, SW-Motech incluye de serie una funda impermeable de PVC con ventana superior transparente.",
+        "Si vas a conducir bajo lluvia continua durante más de media hora, coloca la funda por encima; el agua acaba filtrándose por los dientes de la cremallera de expansión si no la cubres."
+      ]
+    },
+    {
+      "id": "sistema-molle-interior",
+      "heading": "Organización interior, bolsillos laterales y panel M.O.L.L.E.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la PRO GS como la PRO City incorporan compartimentos interiores de malla con cremallera en la tapa, gomas elásticas para sujetar gafas o herramientas pequeñas y dos bolsillos laterales exteriores.",
+        "Sobre la tapa rígida de EVA llevan un panel M.O.L.L.E. de Hypalon donde puedes fijar una funda estanca para smartphone o navegador sin usar ventosas en la pantalla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: no olvides el anillo PRO Tank Ring específico",
+    "paragraphs": [
+      "La bolsa SW-Motech PRO GS o PRO City se vende siempre por separado del anillo del depósito (PRO Tank Ring). Busca en el catálogo de SW-Motech la referencia exacta para el tapón de gasolina de tu moto (según número de tornillos o sistema keyless).",
+      "Si estás entre la PRO GS y la PRO City porque dudas de las medidas de tu depósito, recorta una plantilla de cartón con los 42 x 34 cm de la GS y preséntala sobre el tapón girando el manillar; en cinco minutos sabrás cuál encaja sin molestias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El anillo SW-Motech PRO incluye la bolsa o se compra aparte?",
+      "answer": "Se compra siempre por separado. Necesitas adquirir la bolsa (PRO GS o PRO City) y el anillo PRO Tank Ring específico compatible con la tornillería del tapón de combustible de tu moto."
+    },
+    {
+      "question": "¿Sirve un anillo antiguo SW-Motech EVO para la bolsa PRO GS?",
+      "answer": "No. El sistema PRO utiliza un anclaje magnético Fidlock diferente al antiguo sistema EVO de herradura plástica, por lo que no son intercambiables entre sí."
+    },
+    {
+      "question": "¿Los imanes del anillo PRO pueden dañar tarjetas de crédito o el móvil?",
+      "answer": "Los imanes están alojados en el centro de la base con baja dispersión magnética, pero por precaución conviene guardar las tarjetas con banda magnética en la cartera dentro del bolsillo superior y no pegadas al fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

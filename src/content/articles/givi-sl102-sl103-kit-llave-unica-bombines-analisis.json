@@ -1,0 +1,286 @@
+{
+  "id": 126,
+  "slug": "givi-sl102-sl103-kit-llave-unica-bombines-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Givi Security Lock SL102 y SL103: Kit para Unificar 2 o 3 Maletas",
+  "metaDescription": "Análisis de Givi SL102: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Givi SL103 en Amazon ES y USA.",
+  "primaryKeyword": "givi sl102 sl103 bombines llave unica",
+  "secondaryKeywords": [
+    "givi sl102",
+    "givi sl103",
+    "shad kit bombines unificados",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en givi sl102 sl103 bombines llave unica con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Givi SL102",
+    "Givi SL103",
+    "Shad Kit Bombines Unificados"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "2 bombines (SL102) / 3 bombines (SL103)",
+    "material": "Acero tratado + casquillos de seguridad",
+    "mountSystem": "Sistema Givi Security Lock (llave código unificado)",
+    "waterproofRating": "Tapa antipolvo / resistente a corrosión",
+    "maxLoadKg": "N/A (accesorio de cerradura)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los kits de bombines Givi Security Lock SL102 (para 2 maletas) y SL103 (para 3 maletas) permiten abrir el baúl trasero y las maletas laterales con una única llave de seguridad, eliminando el llavero cargado de copias distintas. Incluyen los cilindros codificados, casquillos adaptadores y llaves nuevas. Antes de comprarlos debes verificar que tus maletas usen el estándar Security Lock (llave roja o gris plana) y no la cerradura antigua estándar.",
+  "comparisonTable": {
+    "caption": "Givi SL102 frente a Givi SL103 y Shad Kit Bombines Unificados",
+    "headers": [
+      "Modelo",
+      "Número de bombines",
+      "Llaves incluidas",
+      "Compatibilidad principal",
+      "Incluye casquillos",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Givi SL102",
+        "2 bombines",
+        "4 llaves iguales (2 principales + 2 repuesto)",
+        "Maletas Givi/Kappa con Security Lock",
+        "Sí (2 juegos)",
+        "32€ - 42€"
+      ],
+      [
+        "Givi SL103",
+        "3 bombines",
+        "6 llaves iguales (3 principales + 3 repuesto)",
+        "Trío de baúl + 2 laterales Givi/Kappa",
+        "Sí (3 juegos)",
+        "45€ - 58€"
+      ],
+      [
+        "Shad Kit Bombines Unificados",
+        "2 o 3 bombines",
+        "2 llaves principales",
+        "Maletas Shad SH36/SH23/Terra/SH58X",
+        "No requiere (diseño directo)",
+        "20€ - 30€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi SL102",
+      "badge": "Kit ideal para 2 maletas o baúl + caja de herramientas",
+      "bestFor": "Motoristas que compraron dos maletas sueltas o quieren unificar su baúl trasero con la caja de herramientas Givi S250",
+      "category": "Kit de 2 bombines llave única",
+      "capacitySpec": "2 cilindros Security Lock idénticos + 4 llaves",
+      "materialSpec": "Aleación metálica anticorrosión con casquillos de acero y tapas de goma",
+      "mountSpec": "Sustitución directa en cerraduras Givi Security Lock (Monokey y Monolock compatibles)",
+      "waterproofSpec": "Diseño con guardapolvo en la entrada de llave",
+      "priceRange": "32€ - 42€",
+      "keySpecs": [
+        "Unifica dos cerraduras bajo el mismo código de llave Security Lock",
+        "Incluye 2 llaves principales con empuñadura ergonómica y 2 llaves metálicas de repuesto",
+        "Viene con los casquillos negros/plateados necesarios para adaptar distintos modelos de maleta",
+        "Compatible también con maletas Kappa equivalentes con sistema Security Lock"
+      ],
+      "pros": [
+        "Comodidad inmediata en ruta: una sola llave para dos maletas o para baúl + caja S250",
+        "Incluye llaves de sobra para guardar copias en casa y en la cartera",
+        "Instalación sencilla en 15 minutos con destornillador de estrella y llave fija"
+      ],
+      "cons": [
+        "No incluye el bombín extra si más adelante añades un baúl (en ese caso conviene ir directo al SL103)",
+        "No es compatible con maletas antiguas Givi de llave roja simple sin casquillo ni con el nuevo Smart Security Lock (SLR)"
+      ],
+      "analysis": "El kit Givi SL102 es la compra más lógica cuando ya tienes dos maletas laterales compradas en momentos distintos o cuando añades la caja de herramientas Givi S250 al baúl trasero. La llave Security Lock tiene un mecanizado de seguridad mucho más resistente al forzado que los bombines clásicos antiguos, y disponer de cuatro copias de fábrica te evita tener que ir a una cerrajería especializada.",
+      "queryES": "Givi SL102 kit bombines",
+      "queryUS": "Givi SL102 security lock set"
+    },
+    {
+      "name": "Givi SL103",
+      "badge": "El estándar para trío completo de viaje",
+      "bestFor": "Viajeros con baúl trasero y pareja de maletas laterales Givi o Kappa que quieren abrir las tres con una sola llave",
+      "category": "Kit de 3 bombines llave única",
+      "capacitySpec": "3 cilindros Security Lock idénticos + 6 llaves",
+      "materialSpec": "Cilindros de seguridad mecanizados + casquillos adaptadores completos",
+      "mountSpec": "Instalación directa en trío de maletas Givi Security Lock",
+      "waterproofSpec": "Sellado estándar de cerradura con protección frente a humedad",
+      "priceRange": "45€ - 58€",
+      "keySpecs": [
+        "Tres bombines exactamente iguales para baúl + lateral izquierda + lateral derecha",
+        "Seis llaves en total (tres con cabezal plástico + tres de repuesto metálicas)",
+        "Incluye todos los muellecitos, bolas y casquillos de recambio por si alguno salta al desmontar",
+        "Permite guardar los bombines originales de las maletas como repuesto"
+      ],
+      "pros": [
+        "Resuelve de golpe el manejo de las tres maletas en hoteles, peajes y gasolineras",
+        "Diferencia de precio mínima frente al SL102 teniendo un tercer bombín y dos llaves más",
+        "Ideal incluso si hoy tienes dos maletas y planeas comprar el baúl el año que viene"
+      ],
+      "cons": [
+        "Si pierdes una llave, conviene tener bien anotado el número de código grabado en el metal",
+        "El montaje en maletas Outback o Trekker requiere prestar atención al pequeño muelle y la bola de retención"
+      ],
+      "analysis": "El Givi SL103 es casi siempre mejor inversión que el SL102. Por apenas 12 a 15 euros más obtienes el tercer cilindro. Incluso si actualmente solo llevas dos maletas laterales, puedes dejar el tercer bombín guardado en un cajón para cuando montes un baúl o una bolsa con cierre Security Lock en el futuro.",
+      "queryES": "Givi SL103 kit bombines",
+      "queryUS": "Givi SL103 security lock set"
+    },
+    {
+      "name": "Shad Kit Bombines Unificados",
+      "badge": "Alternativa para usuarios del ecosistema Shad",
+      "bestFor": "Motoristas con maletas y baúles Shad (SH36, SH23, Terra, SH58X) que quieren igualar llaves",
+      "category": "Kit de bombines Shad",
+      "capacitySpec": "Packs de 2 o 3 bombines",
+      "materialSpec": "Cilindros estándar Shad",
+      "mountSpec": "Sustitución en cerraduras Shad",
+      "waterproofSpec": "Estándar de fábrica",
+      "priceRange": "20€ - 30€",
+      "keySpecs": [
+        "Compatible con la mayoría de baúles y maletas laterales Shad modernos",
+        "Muchos juegos de maletas laterales Shad ya incluyen un bombín extra gratis para el baúl",
+        "Cambio rápido desde el interior de la tapa",
+        "Precio económico"
+      ],
+      "pros": [
+        "Muy barato y fácil de montar sin piezas diminutas sueltas",
+        "Si compras maletas laterales Shad nuevas suele venir ya incluido en la caja",
+        "Simplifica el llavero al instante"
+      ],
+      "cons": [
+        "No sirve en absoluto para maletas Givi o Kappa",
+        "Menor sensación de seguridad mecánica que el Security Lock de Givi"
+      ],
+      "analysis": "Si tu equipaje es Shad, no necesitas comprar nada de Givi: busca el kit de bombines Shad o revisa la bolsa de tornillería de tus maletas laterales porque muchas veces ya trae el tercer bombín para el baúl.",
+      "queryES": "Shad kit bombines unificados",
+      "queryUS": "Shad unified lock cylinder kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sl102-sl103-sl105",
+      "heading": "Diferencias entre Givi SL101, SL102, SL103 y SL105 (y el nuevo Smart Lock)",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura de Givi para sus bombines Security Lock sigue una lógica numérica muy sencilla: el último dígito indica cuántos cilindros vienen dentro de la caja. Así, el SL101 trae 1 bombín, el SL102 trae 2, el SL103 trae 3 y el SL105 trae 5 (pensado para tres maletas más caja de herramientas y depósito auxiliar).",
+        "Ojo con las maletas Givi más recientes (como los nuevos Outback EVO Smart): algunos modelos modernos estrenan el sistema Smart Security Lock (referencias SLR101, SLR102, SLR103), que no es compatible con los bombines SL102/SL103 clásicos."
+      ],
+      "table": {
+        "caption": "Guía rápida de referencias Givi Security Lock",
+        "headers": [
+          "Referencia",
+          "Bombines",
+          "Uso habitual",
+          "Tipo de sistema"
+        ],
+        "rows": [
+          [
+            "Givi SL102",
+            "2",
+            "Pareja lateral o baúl + caja herramientas",
+            "Security Lock clásico"
+          ],
+          [
+            "Givi SL103",
+            "3",
+            "Baúl trasero + 2 maletas laterales",
+            "Security Lock clásico"
+          ],
+          [
+            "Givi SL105",
+            "5",
+            "Trío + caja herramientas + bolsa tanque",
+            "Security Lock clásico"
+          ],
+          [
+            "Givi SLR102 / SLR103",
+            "2 / 3",
+            "Nuevas maletas EVO Smart Security Lock",
+            "Smart Security Lock (nuevo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-tu-maleta-es-compatible",
+      "heading": "Cómo saber si tus maletas Givi o Kappa admiten el SL102 o SL103",
+      "level": 2,
+      "paragraphs": [
+        "Mira la forma de la llave actual de tus maletas. Si es una llave plana con surco central tipo coche (y cabezal rojo o negro/gris con goma), llevas Security Lock y el SL102/SL103 es compatible.",
+        "Si tus maletas tienen más de 15 años y usan una llave pequeña dentada tradicional con cabezal rojo fino (cerradura estándar E149), necesitarás cambiar también el casquillo de plástico interior o comprobar si el modelo concreto permite la conversión a Security Lock."
+      ],
+      "bullets": [
+        "Maletas Trekker TRK33, TRK46, TRK52: 100% compatibles con SL102/SL103.",
+        "Maletas Trekker Outback clásicas (OBK37, OBK48, OBK42, OBK58): compatibles con SL102/SL103.",
+        "Maletas V35, V37, V47, B47, Dolomiti DLM30/36: compatibles usando los casquillos incluidos en el kit."
+      ]
+    },
+    {
+      "id": "como-cambiar-bombines-paso-a-paso",
+      "heading": "Cómo cambiar los bombines en 15 minutos sin perder el muelle",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir un bombín Givi es una operación mecánica limpia que puedes hacer en la mesa del salón, pero tiene un punto crítico: al extraer el cilindro viejo hacia arriba, hay una diminuta bola de acero y un muelle que presionan la pestaña de cierre.",
+        "Trabaja siempre sobre una bandeja o toalla blanca para que, si salta la bolita, no ruede debajo del sofá."
+      ],
+      "callout": {
+        "label": "Truco para no perder piezas al desmontar",
+        "text": "Mete la llave original dentro del bombín viejo antes de empujarlo fuera del casquillo. Mantener la llave puesta retiene las levas internas en su sitio y facilita muchísimo la extracción limpia."
+      }
+    },
+    {
+      "id": "mantenimiento-cerraduras-viaje",
+      "heading": "Mantenimiento de las cerraduras tras lluvia y polvo",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los kilómetros entre polvo de pista y sal de invierno, los bombines Security Lock pueden volverse duros al girar. Nunca uses grasa espesa ni aceite de cadena dentro del bombín, porque atrapa la tierra y bloquea las levas.",
+        "Utiliza exclusivamente polvo de grafito o spray seco de PTFE (teflón) una vez por temporada para que la llave entre y gire suave con una mano."
+      ]
+    },
+    {
+      "id": "ventajas-practicas-ruta",
+      "heading": "Por qué merece la pena unificar antes de un viaje largo",
+      "level": 2,
+      "paragraphs": [
+        "Llevar tres llaves diferentes en el contacto o en el bolsillo supone perder tiempo en cada parada de peaje, gasolinera o frontera y multiplicar el riesgo de doblar la llave equivocada dentro de una cerradura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: elige entre SL102 y SL103 sin equivocarte",
+    "paragraphs": [
+      "Cuenta cuántas cerraduras Givi o Kappa quieres unificar ahora y en el próximo año. Si tienes dos maletas pero sabes que acabarás montando un baúl o la caja de herramientas S250, compra directamente el SL103: la diferencia de precio es mínima y te aseguras tener un bombín idéntico guardado.",
+      "Antes de confirmar el pedido, comprueba el año y versión de tus maletas para no confundir el estándar SL clásico con el nuevo sistema SLR Smart Security Lock de las últimas ediciones EVO."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el kit Givi SL102 o SL103 para maletas de la marca Kappa?",
+      "answer": "Sí, en la mayoría de modelos modernos Kappa (gama K-Venture, Garda, Monokey con llave Security Lock) los bombines son idénticos a los de Givi y encajan perfectamente."
+    },
+    {
+      "question": "¿Puedo pedir un bombín Givi con el mismo número de llave que ya tengo?",
+      "answer": "No de forma directa en los kits estándar SL102/SL103 de Amazon, ya que vienen codificados aleatoriamente de fábrica. Al instalar el kit sustituyes todas las cerraduras para que compartan el código nuevo del paquete."
+    },
+    {
+      "question": "¿Es compatible el SL103 con las nuevas maletas Givi Outback EVO Smart?",
+      "answer": "Las versiones Outback EVO con sistema Smart Security Lock requieren la nueva gama de kits SLR (SLR101/SLR102/SLR103). Verifica en el manual de tu baúl si pide código SL o SLR."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

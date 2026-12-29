@@ -1,0 +1,228 @@
+{
+  "id": 69,
+  "slug": "normativa-dgt-itv-maletas-baul-alforjas-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Normativa DGT e ITV para Maletas, Baúles y Alforjas en España (50 cm y 25 cm)",
+  "metaDescription": "Guía práctica sobre normativa dgt maletas moto itv medidas: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "normativa dgt maletas moto itv medidas",
+  "secondaryKeywords": [
+    "normativa dgt maletas moto itv medidas",
+    "shad sh58x expandable",
+    "givi trekker outback evo",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre normativa dgt maletas moto itv medidas",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Givi Trekker Outback EVO"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "46–58 L / 37–48 L",
+    "material": "Polipropileno / Aluminio",
+    "mountSystem": "Parrilla / Monokey Cam-Side",
+    "waterproofRating": "Impermeable",
+    "maxLoadKg": "10 kg por unidad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1265,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, el Reglamento General de Circulación permite llevar maletas, baúles y alforjas en moto siempre que no sobresalgan más de 50 cm a cada lado del eje longitudinal ni más de 25 cm por detrás de la extremidad posterior. No pueden superar el ancho máximo homologado en ficha si son fijas ni ocultar matrícula, piloto trasero o intermitentes. En la ITV, los sistemas desmontables sin herramientas no requieren homologación.",
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Baúl Modular Legal",
+      "bestFor": "Viajeros que buscan capacidad sin exceder los 25 cm traseros",
+      "category": "Baúl trasero extensible",
+      "capacitySpec": "46 / 52 / 58 litros (3 posiciones)",
+      "materialSpec": "Polipropileno reforzado con tapa carbono",
+      "mountSpec": "Parrilla Shad D1B591PA incluida",
+      "waterproofSpec": "Sellado perimetral estanco",
+      "priceRange": "240–290 EUR",
+      "keySpecs": [
+        "Altura regulable en 3 posiciones (L, XL, XXL)",
+        "Anchura contenida de 61 cm que respeta el límite lateral",
+        "Capacidad para 2 cascos integrales o modulares",
+        "Carga máxima recomendada de 10 kg"
+      ],
+      "pros": [
+        "Permite reducir volumen y resistencia aerodinámica en ciudad",
+        "Desmontaje rápido con llave sin necesidad de herramientas",
+        "No interfiere con la visibilidad del piloto trasero"
+      ],
+      "cons": [
+        "Requiere kit de fijación específico Shad para cada moto",
+        "En posición XXL eleva ligeramente el centro de gravedad"
+      ],
+      "analysis": "El Shad SH58X Expandable resuelve el exceso de voladizo y anchura en baúles grandes. Al mantener una planta compacta y expandirse en altura solo cuando hace falta, facilita cumplir con las cotas DGT sin tapar los intermitentes.",
+      "queryES": "Shad SH58X Expandable baul moto",
+      "queryUS": "Shad SH58X Expandable motorcycle top case"
+    },
+    {
+      "name": "Givi Trekker Outback EVO",
+      "badge": "Referencia Aluminio",
+      "bestFor": "Rutas largas con maletas laterales de anclaje rápido",
+      "category": "Maletas laterales de aluminio",
+      "capacitySpec": "37 L / 48 L (configurable)",
+      "materialSpec": "Aluminio natural o negro anodizado de 1,5 mm",
+      "mountSpec": "Monokey Cam-Side (herraje PL_CAM)",
+      "waterproofSpec": "Junta estanca en tapa con cierre de acero",
+      "priceRange": "650–820 EUR (pareja)",
+      "keySpecs": [
+        "Sistema de desenganche rápido con llave sin herramientas",
+        "Esquinas reforzadas en tecnopolímero sin aristas cortantes",
+        "Carga máxima de 10 kg por maleta",
+        "Tapa desmontable y apertura bilateral"
+      ],
+      "pros": [
+        "Cumple con la exigencia ITV de equipaje desmontable",
+        "Cantos redondeados que evitan rechazos por aristas vivas",
+        "Rigidez estructural superior en asfalto y pista"
+      ],
+      "cons": [
+        "En motos estrechas, dos maletas de 48 L pueden acercarse al metro de ancho",
+        "Peso propio elevado frente a alforjas blandas"
+      ],
+      "analysis": "Las Givi Trekker Outback EVO combinan aluminio sólido con anclaje desmontable que evita problemas en la ITV. Con escape lateral alto, conviene combinar 37 L en el lado del silenciador y 48 L en el opuesto para no superar los 50 cm.",
+      "queryES": "Givi Trekker Outback EVO maletas laterales",
+      "queryUS": "Givi Trekker Outback EVO side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-50-25-dgt",
+      "heading": "Qué dice el Reglamento General de Circulación: las cotas de 50 cm y 25 cm",
+      "level": 2,
+      "paragraphs": [
+        "La norma de referencia en España es el artículo 14 del Reglamento General de Circulación (RGC), que regula la carga en vehículos de anchura inferior a un metro.",
+        "Establece dos límites respecto a la geometría de la moto: la carga no puede sobresalir más de 0,50 m por cada lado del eje longitudinal ni más de 0,25 m por detrás. Por delante, el saliente permitido es cero."
+      ],
+      "bullets": [
+        "Eje longitudinal: línea imaginaria que divide la moto por la mitad, no el borde del manillar.",
+        "Anchura máxima: 50 cm por lado suman 100 cm totales para motos de dos ruedas.",
+        "Voladizo trasero: los 25 cm se miden desde el punto más atrasado homologado (portamatrículas o guardabarros).",
+        "Prohibición frontal: ninguna bolsa puede sobresalir por delante de la vertical del neumático delantero."
+      ]
+    },
+    {
+      "id": "diferencia-maletas-baul-alforjas",
+      "heading": "Diferencias prácticas entre baúl trasero, maletas rígidas y alforjas blandas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ley trata por igual cualquier equipaje considerado carga, en carretera y en la ITV existen matices según el sistema instalado.",
+        "Un baúl trasero rara vez supera los 50 cm laterales, pero puede acercarse a los 25 cm traseros en motos cortas. Las maletas de aluminio y alforjas voluminosas suelen comprometer la cota lateral cuando el escape separa el herraje derecho."
+      ],
+      "callout": {
+        "label": "Consejo de medición",
+        "text": "Mide tu moto con un nivel o plomada desde el centro del neumático trasero hasta el borde exterior de cada maleta. En motos con escape lateral, es frecuente medir 46 cm en un lado y 53 cm en el otro: en ese caso estarías fuera de norma aunque el ancho total no llegue a 100 cm."
+      }
+    },
+    {
+      "id": "tabla-normativa-medidas",
+      "heading": "Tabla técnica de límites legales DGT e ITV para equipaje en moto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de instalar herrajes nuevos o pasar la inspección periódica, conviene verificar cada parámetro frente al criterio que aplican la Guardia Civil de Tráfico y los inspectores de ITV."
+      ],
+      "table": {
+        "caption": "Resumen de cotas, requisitos y criterios de inspección en España",
+        "headers": [
+          "Parámetro",
+          "Límite legal RGC / ITV",
+          "Qué se mide exactamente",
+          "Riesgo habitual de sanción o rechazo"
+        ],
+        "rows": [
+          [
+            "Saliente lateral máximo",
+            "0,50 m por cada lado",
+            "Desde el eje longitudinal central de la moto",
+            "Maletas anchas de 45–48 L en lado del escape"
+          ],
+          [
+            "Saliente trasero máximo",
+            "0,25 m",
+            "Desde el punto más posterior homologado",
+            "Parrillas largas o bolsas de sillín muy retrasadas"
+          ],
+          [
+            "Saliente delantero",
+            "0,00 m",
+            "Desde el extremo frontal de la motocicleta",
+            "Bolsas de manillar o rulos sobre el guardabarros"
+          ],
+          [
+            "Visibilidad de matrícula y luces",
+            "100 % legible y visible",
+            "Ángulos reglamentarios traseros y laterales",
+            "Alforjas caídas que tapan intermitentes"
+          ],
+          [
+            "Fijación y aristas",
+            "Sujeción firme sin bordes cortantes",
+            "Tornillería de herrajes y tapas",
+            "Cinchas sueltas o maletas artesanales sin cantos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pasar-itv-con-equipaje",
+      "heading": "Cómo pasar la ITV sin problemas: desmontables frente a reforma de importancia",
+      "level": 2,
+      "paragraphs": [
+        "El Manual de Reformas de Vehículos considera que un portaequipajes o un juego de maletas no constituye reforma siempre que se fije a puntos de anclaje previstos por el fabricante, no altere la estructura del subchasis y las maletas puedan retirarse sin herramientas (mediante llave o cinchas).",
+        "Sin embargo, si acudes a la ITV con los herrajes montados o con el baúl puesto, el técnico comprobará que no existan aristas vivas, que la tercera luz de freno (si el baúl la incluye) esté homologada y correctamente conectada, y que los intermitentes traseros sigan siendo visibles desde un ángulo lateral de 80 grados."
+      ],
+      "bullets": [
+        "Retira las maletas laterales y el baúl antes de entrar a la línea si tienes dudas sobre la anchura total o el voladizo trasero.",
+        "Revisa que los herrajes tubulares vacíos no presenten extremos abiertos o sin tapones plásticos que puedan considerarse salientes peligrosos.",
+        "Si el baúl lleva luz de freno adicional, verifica que funcione al unísono con la luz original o desconéctala si no cuenta con marcado CE."
+      ]
+    },
+    {
+      "id": "multas-visibilidad-sujecion",
+      "heading": "Sanciones habituales, visibilidad de la placa y seguridad de la carga",
+      "level": 2,
+      "paragraphs": [
+        "Circular con equipaje mal sujeto o fuera de las cotas del artículo 14 conlleva multas de 80 a 200 euros, según se considere infracción leve por dimensiones o grave por riesgo de caída a la vía.",
+        "Con alforjas blandas, el fallo más común es prescindir de separadores laterales: con los baches ceden hacia dentro y terminan tapando los intermitentes o la matrícula. Un separador ligero y cinchas bien recogidas evitan roces y sanciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que homologar en ficha técnica los herrajes de las maletas o el soporte del baúl?",
+      "answer": "No, si se atornillan a puntos originales del chasis o subchasis sin cortar, soldar ni taladrar piezas estructurales, y si las maletas o el baúl son desmontables con llave o sin herramientas. Solo se considera reforma si modificas la estructura del vehículo o instalas un cofre fijo permanente."
+    },
+    {
+      "question": "¿Las maletas pueden ser más anchas que el manillar de la moto?",
+      "answer": "Legalmente el límite no es el ancho del manillar, sino 50 cm a cada lado del eje longitudinal central (100 cm en total). No obstante, como referencia práctica al filtrar tráfico o adelantar, mantener las maletas por dentro o al nivel del manillar aporta un margen de seguridad muy útil."
+    },
+    {
+      "question": "¿Puedo llevar una bolsa tipo rulo sobre el asiento del pasajero?",
+      "answer": "Sí, siempre que vaya firmemente sujeta con cinchas o red homologada, no impida tus movimientos al manillar, no tape la matrícula ni el piloto trasero y no sobresalga más de 25 cm por detrás de la moto."
+    },
+    {
+      "question": "¿Qué ocurre si mi baúl lleva luz de freno integrada al pasar la ITV?",
+      "answer": "Puede pasar la inspección si la luz adicional cuenta con homologación europea grabada en la tulipa y está conectada según la normativa de alumbrado. Si es una tira LED auxiliar sin homologación o falla en el encendido, te pedirán desconectarla o desmontar el baúl."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

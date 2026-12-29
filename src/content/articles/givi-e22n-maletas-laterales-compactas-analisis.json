@@ -1,0 +1,277 @@
+{
+  "id": 122,
+  "slug": "givi-e22n-maletas-laterales-compactas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Givi E22N Cruiser Monokey (22+22L): Análisis para Ciudad y Ruta",
+  "metaDescription": "Análisis de Givi E22N: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a Shad SH23 en Amazon ES y USA.",
+  "primaryKeyword": "givi e22n opiniones",
+  "secondaryKeywords": [
+    "givi e22n",
+    "shad sh23",
+    "givi trk33n",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en givi e22n opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Givi E22N",
+    "Shad SH23",
+    "Givi TRK33N"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "22 + 22 litros (44 L totales)",
+    "material": "Tecnopolímero ABS negro mate",
+    "mountSystem": "Givi Monokey lateral (PL / PLR / PLO)",
+    "waterproofRating": "Junta perimetral estanca contra lluvia",
+    "maxLoadKg": "5 kg por maleta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las maletas laterales Givi E22N Cruiser de 22 litros por lado son la opción rígida más estrecha y ligera para circular entre tráfico urbano y hacer rutas de fin de semana sin ensanchar la moto. Su apertura superior evita que la carga se caiga al suelo al abrirlas. Frente a las Shad SH23 destacan por usar el universal sistema Monokey; frente a unas Givi TRK33N sacrifican la capacidad para guardar un casco.",
+  "comparisonTable": {
+    "caption": "Givi E22N frente a Shad SH23 y Givi TRK33N Trekker",
+    "headers": [
+      "Modelo",
+      "Capacidad por lado",
+      "Sistema de anclaje",
+      "Apertura",
+      "Cabe casco integral",
+      "Precio aprox. (pareja)"
+    ],
+    "rows": [
+      [
+        "Givi E22N Cruiser",
+        "22 litros",
+        "Givi Monokey (PL/PLR)",
+        "Superior (tipo cofre)",
+        "No",
+        "145€ - 175€"
+      ],
+      [
+        "Shad SH23",
+        "23 litros",
+        "Shad 3P System",
+        "Superior",
+        "No",
+        "135€ - 165€"
+      ],
+      [
+        "Givi TRK33N Trekker",
+        "33 litros",
+        "Givi Monokey",
+        "Completa o ventanilla superior",
+        "Sí (1 casco)",
+        "390€ - 450€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi E22N",
+      "badge": "Más estrechas para ciudad y uso diario",
+      "bestFor": "Motos naked, trail asfálticas y custom/scrambler que necesitan maletas rígidas estrechas para filtrar entre coches y llevar traje de agua o compra",
+      "category": "Maletas laterales rígidas compactas",
+      "capacitySpec": "22 litros por maleta (44L la pareja; dimensiones 470 x 225 x 370 mm)",
+      "materialSpec": "Tecnopolímero negro mate de alta resistencia a impactos ligeros",
+      "mountSpec": "Anclaje clásico Givi Monokey lateral (soportes PL, PLX no compatible, PLR)",
+      "waterproofSpec": "Sellado superior con solapa y goma contra lluvia intensa en carretera",
+      "priceRange": "145€ - 175€",
+      "keySpecs": [
+        "Anchura de solo 22,5 cm por lado: apenas sobresalen del ancho del manillar",
+        "Tapa superior abatible hacia arriba que impide la caída de objetos al abrir",
+        "Peso muy reducido en vacío frente a maletas de 35-45 litros",
+        "Se venden en pareja con bombines emparejados (misma llave para ambas)"
+      ],
+      "pros": [
+        "Precio muy contenido para ser un juego de dos maletas rígidas con cerradura",
+        "Aerodinámica excelente: no generan efecto vela ni turbulencias a 120 km/h",
+        "Compatibles con la inmensa mayoría de herrajes Givi PL y Kappa KL del mercado"
+      ],
+      "cons": [
+        "No cabe ningún casco (ni siquiera un jet pequeño) por su perfil estrecho",
+        "La carga máxima oficial es de 5 kg por maleta, pensada para objetos ligeros o medios"
+      ],
+      "analysis": "Quien busca opiniones sobre las Givi E22N suele buscar una solución práctica para no llevar mochila al trabajo ni montar dos armarios de 95 cm de ancho en una moto ágil. Con sus 22 litros por lado caben perfectamente un ordenador de 14 pulgadas en funda fina, el traje de agua, guantes de repuesto, candado y la compra diaria. Su apertura superior es comodísima en el garaje o en el arcén porque nada rueda fuera.",
+      "queryES": "Givi E22N maletas laterales",
+      "queryUS": "Givi E22N Cruiser side cases"
+    },
+    {
+      "name": "Shad SH23",
+      "badge": "Rival directa con soporte 3P minimalista",
+      "bestFor": "Motoristas que prefieren un herraje discreto cuando las maletas no están puestas",
+      "category": "Maletas laterales compactas",
+      "capacitySpec": "23 litros por lado (46L totales)",
+      "materialSpec": "Polipropileno reforzado con tapa intercambiable en aluminio o negro",
+      "mountSpec": "Sistema Shad 3P System (soporte en L sin marco rectangular)",
+      "waterproofSpec": "Sellado estructural impermeable",
+      "priceRange": "135€ - 165€",
+      "keySpecs": [
+        "Un litro extra por lado respecto a las Givi E22N",
+        "Incluye bombín adicional de regalo para unificar con baúl Shad",
+        "Herraje 3P System muy discreto y ligero",
+        "Carga máxima de 5 kg por unidad"
+      ],
+      "pros": [
+        "El soporte 3P pasa mucho más desapercibido cuando circulas sin maletas",
+        "Estética ligeramente más moderna con tapas personalizables",
+        "Ligera ventaja de 1 litro adicional por lado"
+      ],
+      "cons": [
+        "No es compatible con herrajes Givi Monokey ni con el antiguo soporte tubular de Shad",
+        "Menor variedad de herrajes para motos clásicas o descatalogadas que Givi"
+      ],
+      "analysis": "La comparación entre Givi E22N y Shad SH23 se decide casi siempre por el herraje disponible para tu moto. Si tu moto ya tiene soportes Givi PL o buscas recambios para un modelo con años, Givi gana por compatibilidad. Si compras todo nuevo para una naked moderna y te importa la estética del soporte sin maletas, el 3P de Shad es más limpio.",
+      "queryES": "Shad SH23 maletas laterales",
+      "queryUS": "Shad SH23 side cases"
+    },
+    {
+      "name": "Givi TRK33N",
+      "badge": "Salto a 33L para viaje largo",
+      "bestFor": "Viajeros que necesitan meter un casco integral dentro o hacer rutas de más de 5 días",
+      "category": "Maletas mixtas asfalto/trail Monokey",
+      "capacitySpec": "33 litros por unidad",
+      "materialSpec": "Tecnopolímero reforzado con cubierta exterior de aluminio anodizado",
+      "mountSpec": "Givi Monokey estándar (mismos herrajes PL/PLR que la E22N)",
+      "waterproofSpec": "Sellado perimetral de alta estanqueidad",
+      "priceRange": "390€ - 450€ (pareja)",
+      "keySpecs": [
+        "Doble sistema de apertura: tapa completa o ventanilla superior rápida",
+        "Capacidad para un casco integral o modular en la mayoría de tallas",
+        "Carga máxima de 10 kg por maleta",
+        "Mismo anclaje Monokey que las E22N para intercambiar según el viaje"
+      ],
+      "pros": [
+        "Permiten dejar el casco bajo llave en las maletas laterales",
+        "Doble de carga útil autorizada (10 kg vs 5 kg)",
+        "Construcción mucho más robusta para viajes largos a dúo"
+      ],
+      "cons": [
+        "Cuestan casi el triple que las E22N",
+        "Ensanchan notablemente la moto en tráfico urbano denso"
+      ],
+      "analysis": "Las Givi TRK33N comparten el mismo lenguaje de anclaje Monokey que las E22N. Muchos usuarios montan las E22N de lunes a viernes para ir a trabajar sin ensanchar la moto y guardan unas TRK33N o TRK46N para las vacaciones de verano.",
+      "queryES": "Givi TRK33N Trekker maleta",
+      "queryUS": "Givi TRK33N Trekker side case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dimensiones-anchura-real",
+      "heading": "Anchura real en la moto: por qué los 22,5 cm cambian el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "El mayor inconveniente de las maletas laterales tradicionales de 36 a 45 litros es que convierten una moto ágil de 82 cm de manillar en un vehículo de más de 100 cm de cola. Eso impide pasar con soltura entre coches detenidos en ciudad o en los accesos a peajes.",
+        "Con las Givi E22N cada maleta mide apenas 22,5 cm de profundidad. Montadas sobre soportes pegados al subchasis, la anchura total trasera suele quedar por debajo o al mismo nivel que los retrovisores, manteniendo intacta la capacidad de maniobra."
+      ],
+      "bullets": [
+        "Perfil superior en cuña: facilita pasar la pierna al subir y bajar de la moto.",
+        "Peso contenido: alrededor de 1,8 a 2 kg por maleta vacía, lo que apenas penaliza el comportamiento en curvas.",
+        "Estética discreta: en motos negras o grises pasan casi desapercibidas frente a baúles voluminosos."
+      ]
+    },
+    {
+      "id": "que-cabe-dentro-e22n",
+      "heading": "Qué cabe exactamente dentro de 22 litros sin deformar la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Veintidós litros por lado dan más juego del que parece cuando la forma es rectangular y aprovechable, pero conviene ser realista: no están hechas para meter un casco ni una tienda de campaña de cuatro plazas.",
+        "En cambio, son perfectas para organizar el equipaje de fin de semana de una persona o para repartir las cosas del día a día sin tener que cargar un baúl trasero alto."
+      ],
+      "table": {
+        "caption": "Guía realista de carga por maleta Givi E22N (22 litros)",
+        "headers": [
+          "Uso",
+          "Contenido que entra cómodo",
+          "Lo que NO entra"
+        ],
+        "rows": [
+          [
+            "Trabajo / Ciudad",
+            "Portátil 14\" en funda fina + fiambrera + traje de agua + guantes",
+            "Casco integral o jet; mochilas rígidas grandes"
+          ],
+          [
+            "Escapada 2-3 días",
+            "Bolsa de ropa de 3 mudas + zapatillas ligeras + neceser compacto",
+            "Botas altas de moto o chaqueta con protecciones"
+          ],
+          [
+            "Ruta off-road / Mixta",
+            "Herramienta, compresor, botiquín, cámaras de repuesto y agua",
+            "Garrafas altas de 5 litros sin tumbar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anclaje-monokey-compatibilidad",
+      "heading": "Compatibilidad con herrajes Monokey PL, PLR y escape alto",
+      "level": 2,
+      "paragraphs": [
+        "Las Givi E22N utilizan el sistema estándar Givi Monokey de tres puntos de apoyo (dos tetones inferiores y un pestillo superior con cerradura). Esto significa que encajan en herrajes tubulares Givi PL, PLR (desmontaje rápido) y los equivalentes de Kappa KL/KLR.",
+        "Atención importante: NO son compatibles con herrajes curvos Givi PLX / Monokey Side (V35/V37) ni con soportes específicos Monokey Cam-Side (PL_CAM) diseñados exclusivamente para las maletas de aluminio Trekker Outback."
+      ],
+      "callout": {
+        "label": "Comprueba la referencia de tu soporte",
+        "text": "Si tu moto lleva herrajes Givi PLO_CAM para aluminio Outback, las E22N no encajarán directamente a menos que compres el kit adaptador OFMK o cambies a soportes PL/PLR."
+      }
+    },
+    {
+      "id": "apertura-superior-estanqueidad",
+      "heading": "Ventajas de la apertura superior y comportamiento bajo lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya tenido maletas de apertura lateral tipo almeja conoce la escena: abres la cerradura en un parking en cuesta y la bolsa de aseo o el candado salen rodando por el asfalto. En las E22N la tapa bisagra está arriba y el cuerpo inferior actúa como cubeta cerrada.",
+        "Esa misma arquitectura mejora la estanqueidad frente a la lluvia, ya que la tapa solapa por encima del labio de la base y evita que el agua salpicada por la rueda trasera se cuele hacia el interior."
+      ]
+    },
+    {
+      "id": "conviene-comprar-bolsas-interiores",
+      "heading": "¿Necesitas bolsas interiores o llave unificada?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las E22N se sueltan en cinco segundos pulsando el botón rojo interior, es muy práctico usar dos mochilas flexibles o bolsas textiles blandas dentro para subir al hotel sin cargar las carcasas mojadas o sucias de mosquitos.",
+        "Si además montas un baúl trasero Givi Monokey o Monolock con bombín Security Lock, puedes valorar si te compensa unificar bombines más adelante para usar una única llave en las tres maletas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir las Givi E22N y qué verificar",
+    "paragraphs": [
+      "Las Givi E22N vienen sin herrajes metálicos incluidos en la caja. Antes de comprarlas en Amazon, busca la referencia exacta del soporte lateral PL o PLR compatible con la marca, modelo y año de tu motocicleta.",
+      "Si necesitas guardar el casco en las maletas laterales o viajas dos personas durante más de cuatro días sin baúl grande, te quedarás corto con 22 litros y deberías mirar modelos de 33 a 37 litros. En cambio, para uso urbano diario, motos de media cilindrada o estética cruiser ligera, son una de las compras más racionales del catálogo Givi."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un casco integral o jet en las maletas Givi E22N?",
+      "answer": "No. Con 22,5 cm de anchura máxima, las Givi E22N están diseñadas específicamente para mantener un perfil estrecho y no admiten ningún tipo de casco en su interior."
+    },
+    {
+      "question": "¿Las Givi E22N sirven como baúl trasero superior?",
+      "answer": "No, su diseño simétrico izquierdo/derecho y su cierre están pensados únicamente para montaje lateral sobre herrajes Monokey PL o PLR."
+    },
+    {
+      "question": "¿Vienen las dos maletas con la misma llave?",
+      "answer": "Sí, el juego de pareja Givi E22N incluye de fábrica dos maletas con bombines emparejados y copias de llave idénticas para abrir ambas sin cambiar de llavero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

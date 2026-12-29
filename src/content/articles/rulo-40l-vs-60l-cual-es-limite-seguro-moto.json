@@ -1,0 +1,231 @@
+{
+  "id": 181,
+  "slug": "rulo-40l-vs-60l-cual-es-limite-seguro-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "Petate de 40L vs 60L en Moto: Cuándo Sobresale Demasiado por los Lados",
+  "metaDescription": "Guía práctica sobre rulo moto 40l vs 60l cual elegir: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "rulo moto 40l vs 60l cual elegir",
+  "secondaryKeywords": [
+    "rulo moto 40l vs 60l cual elegir",
+    "givi ea115bk 40l",
+    "oxford aqua t-50",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre rulo moto 40l vs 60l cual elegir",
+  "amazonBrandsModels": [
+    "Givi EA115BK 40L",
+    "Oxford Aqua T-50"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "40L vs 50L-60L (rulo transversal/longitudinal)",
+    "material": "PVC Tarpaulin termosellado impermeable",
+    "mountSystem": "Cinchas elásticas ROK Straps / correas de compresión",
+    "waterproofRating": "Estanqueidad IPX6 roll-top sin funda",
+    "maxLoadKg": "7 - 12 kg según asiento o parrilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia crítica entre un rulo de 40 litros y uno de 60 litros colocado transversalmente sobre el asiento del pasajero es la longitud total: un petate de 40L mide alrededor de 50-55 cm de largo y queda dentro del ancho del manillar en casi cualquier moto, mientras que uno de 60L suele alcanzar 65-72 cm, doblando sus extremos por los lados si no lleva base rígida y acercándose peligrosamente al límite legal de anchura o a los intermitentes.",
+  "comparisonTable": {
+    "caption": "Dimensiones reales y comportamiento de rulos estancos de 40L frente a 50L-60L",
+    "headers": [
+      "Capacidad del rulo",
+      "Longitud típica (enrollado)",
+      "Diámetro aproximado",
+      "Moto recomendada",
+      "Riesgo de pandeo lateral"
+    ],
+    "rows": [
+      [
+        "40 litros (ej. Givi EA115BK)",
+        "52 - 55 cm",
+        "28 - 30 cm",
+        "Naked, sport-turismo, trail y scrambler",
+        "Muy bajo (apoya firme sobre asiento o parrilla)"
+      ],
+      [
+        "50 litros (ej. Oxford Aqua T-50)",
+        "58 - 62 cm",
+        "30 - 32 cm",
+        "Trail medias, touring y maxitrail",
+        "Bajo si se rellena bien o lleva base firme"
+      ],
+      [
+        "60 litros o más",
+        "66 - 74 cm",
+        "33 - 36 cm",
+        "Solo maxitrail anchas o montaje longitudinal",
+        "Alto si va medio vacío (los extremos cuelgan)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi EA115BK 40L",
+      "badge": "Medida universal más equilibrada",
+      "bestFor": "Viajes de 4 a 7 días en cualquier moto (incluida naked o sport-turismo de colín estrecho) sin sobresalir lateralmente",
+      "category": "Rulo estanco roll-top 40L",
+      "capacitySpec": "40 litros reales",
+      "materialSpec": "Lona de PVC Tarpaulin 500D sellada por alta frecuencia",
+      "mountSpec": "Incluye 2 elásticos con ganchos + asa y correa de hombro",
+      "waterproofSpec": "Impermeable 100% mediante cierre enrollable superior",
+      "priceRange": "50€ - 65€",
+      "keySpecs": [
+        "Longitud contenida (~54 cm) que no sobresale de los espejos en motos naked",
+        "Válvula de expulsión de aire para comprimir el volumen sobrante",
+        "Base firme que mantiene la forma cilíndrica sobre el asiento del pasajero"
+      ],
+      "pros": [
+        "Precio muy accesible para un petate totalmente estanco",
+        "Tamaño seguro que no tapa intermitentes ni roza al filtrar entre coches"
+      ],
+      "cons": [
+        "Los elásticos de serie son básicos (conviene combinarlos con correas tipo ROK Straps)",
+        "La boca superior estrecha obliga a sacar cosas de arriba para llegar al fondo"
+      ],
+      "analysis": "El Givi EA115BK de 40 litros es el punto dulce para la mayoría de motoristas que viajan solos. Sus 54 centímetros de largo permiten cruzarlo sobre el asiento trasero de una naked de 650 cc o una trail sin que los extremos cuelguen en el vacío, y su válvula de purga de aire permite aplastarlo cuando llevas poca ropa.",
+      "queryES": "Givi EA115BK 40L rulo moto",
+      "queryUS": "Givi EA115BK 40L waterproof bag"
+    },
+    {
+      "name": "Oxford Aqua T-50",
+      "badge": "Alternativa ancha con acceso superior cómodo",
+      "bestFor": "Motoristas en moto trail o touring que necesitan 50 litros reales con abertura tipo bolsa de deporte en lugar de tubo estrecho",
+      "category": "Bolsa rulo impermeable 50L",
+      "capacitySpec": "50 litros",
+      "materialSpec": "PVC Tarpaulin resistente con costuras termosoldadas",
+      "mountSpec": "Correas de compresión + cinchas de fijación bajo asiento incluidas",
+      "waterproofSpec": "Cierre roll-top superior impermeable sin necesidad de funda",
+      "priceRange": "60€ - 80€",
+      "keySpecs": [
+        "Abertura longitudinal ancha que permite ver todo el equipaje de un vistazo",
+        "Bolsillo exterior con cremallera resistente al agua para cosas rápidas",
+        "Correas de compresión laterales para reducir el ancho cuando va a media carga"
+      ],
+      "pros": [
+        "Mucho más fácil de organizar que un petate tubular tradicional de boca lateral",
+        "50 litros reales sin llegar al tamaño excesivo de los rulos de 60-70L"
+      ],
+      "cons": [
+        "En motos deportivas con colín muy estrecho sobresale ligeramente por los lados",
+        "Requiere tensar bien las correas para que no avance hacia la espalda del piloto en frenadas"
+      ],
+      "analysis": "La Oxford Aqua T-50 resuelve el eterno dilema entre 40 y 60 litros quedándose justo en el punto intermedio de los 50 litros y mejorando la ergonomía con una boca de carga superior ancha. Es la opción ideal si viajas con saco de dormir o chaqueta de recambio y quieres localizarlos sin vaciar todo el rulo en el arcén.",
+      "queryES": "Oxford Aqua T-50 bolsa moto",
+      "queryUS": "Oxford Aqua T-50 roll bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-sobresale-demasiado-rulo",
+      "heading": "El límite físico y legal: cuándo un rulo de 60L sobresale demasiado",
+      "level": 2,
+      "paragraphs": [
+        "Un manillar estándar de motocicleta naked o trail mide entre 76 y 86 centímetros de punta a punta (sin contar espejos). Un rulo de 40 litros mide unos 52-55 cm, por lo que queda holgadamente dentro de la silueta frontal de la moto. En cambio, un rulo de 60 litros lleno suele medir alrededor de 68-72 cm, y si sus extremos no están comprimidos, se acerca mucho a los 80 cm.",
+        "El problema no es solo aerodinámico o de tráfico entre coches: si tu moto tiene un colín estrecho de 25 cm de ancho y pones encima un cilindro blando de 70 cm, más de 20 centímetros de cada extremo quedan volando en el aire. Al pasar por baches, los extremos se doblan hacia abajo como un plátano, cargando toda la tensión en las cinchas centrales y pudiendo tapar los intermitentes traseros."
+      ],
+      "bullets": [
+        "Regla visual rápida: un rulo transversal nunca debe superar el ancho de las puntas del manillar ni el ancho exterior de tus maletas laterales si las llevas.",
+        "Límite legal en España: la carga no puede sobresalir más de 0,50 m desde el eje longitudinal hacia cada lado (1,00 m total) ni 0,25 m por detrás.",
+        "Colocación longitudinal: si necesitas 60 litros en una moto estrecha, coloca el rulo a lo largo (siguiendo el eje de la moto desde tu espalda hasta el portabultos) en lugar de cruzado."
+      ]
+    },
+    {
+      "id": "diferencia-real-capacidad-40-vs-60",
+      "heading": "¿Qué cabe en 40 litros frente a 60 litros en un viaje real?",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra un rulo de 60 litros 'por si acaso' y luego descubre que lo lleva medio vacío, lo que empeora la sujeción porque las correas no encuentran un cilindro firme que abrazar. En 40 litros reales (como el Givi EA115BK) cabe equipaje de sobra para una semana de hotel o apartamento: cuatro mudas completas en bolsas compresoras, un par de zapatillas, neceser, traje de agua y herramientas básicas.",
+        "Los 50 o 60 litros solo tienen sentido real si haces acampada en moto y necesitas meter dentro tienda de campaña ligera, saco de dormir y esterilla hinchable, o si viajas en invierno con ropa térmica muy voluminosa."
+      ],
+      "table": {
+        "caption": "Capacidad práctica según duración y tipo de viaje",
+        "headers": [
+          "Tipo de viaje",
+          "Volumen recomendado",
+          "Motivo"
+        ],
+        "rows": [
+          [
+            "Fin de semana o puente (2-4 días)",
+            "30L - 40L",
+            "Compacto, fácil de atar y cero flaneo en curvas"
+          ],
+          [
+            "Ruta de 1 semana en hotel (todo el año)",
+            "40L - 50L",
+            "Espacio justo para ropa de recambio y chubasquero"
+          ],
+          [
+            "Viaje de acampada (tienda + saco)",
+            "50L - 60L (o 40L + maletas)",
+            "Necesario por el volumen de tienda y aislante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-evitar-pandeo-rulo-grande",
+      "heading": "Cómo evitar que un rulo de 50L o 60L se doble por los lados",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un rulo de 50 o 60 litros y tu moto tiene un asiento trasero estrecho, hay tres trucos muy efectivos para que no cuelgue por los extremos ni se mueva hacia delante al frenar.",
+        "El primero es colocar la tienda de campaña (con sus varillas rígidas) o una tabla fina de polietileno en la parte inferior del petate para darle rigidez longitudinal. El segundo es cruzar las cinchas de sujeción formando una X por encima del rulo desde las estriberas del pasajero hasta los asideros traseros. El tercero es usar correas con tramo elástico como las ROK Straps en lugar de pulpos simples, ya que mantienen la tensión constante aunque la carga se asiente con los kilómetros."
+      ],
+      "callout": {
+        "label": "Precaución con el escape",
+        "text": "En motos con escape alto lateral (como muchas trail y scrambler), un rulo de 60L que cuelga demasiado por el lado derecho puede acercarse peligrosamente a los gases calientes del silencioso o derretir su base de PVC en un atasco."
+      }
+    },
+    {
+      "id": "acceso-lateral-vs-superior",
+      "heading": "Acceso lateral tipo tubo vs boca superior ancha",
+      "level": 2,
+      "paragraphs": [
+        "Otro factor clave al elegir entre rulos de 40L y 60L es por dónde se abren. Los petates de carga por un extremo (roll-top lateral) son más baratos y fáciles de comprimir, pero si necesitas coger el chubasquero del fondo bajo la lluvia tendrás que sacar media bolsa.",
+        "Las bolsas tipo duffel con abertura superior longitudinal (como la Oxford Aqua T-50 o la Kriega US-40) permiten abrir de extremo a extremo sin soltar siquiera las correas que las sujetan a la moto, una ventaja enorme cuando viajas varios días seguidos."
+      ]
+    },
+    {
+      "id": "veredicto-rapido-40-vs-60",
+      "heading": "Veredicto rápido: 40L para el 80% de los motoristas",
+      "level": 3,
+      "paragraphs": [
+        "Si viajas en moto de carretera, naked o trail sin acampar, elige un rulo de 40 litros como el Givi EA115BK o un 50 litros de boca superior como el Oxford Aqua T-50. Irás más estrecho, la moto se moverá mejor en puertos de montaña y el petate quedará siempre tenso y firme sobre el asiento. Reserva los 60 litros únicamente para viajes de acampada autosuficiente o colócalo a lo largo sobre asiento y parrilla trasera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar un rulo de 60 litros sobre un baúl trasero?",
+      "answer": "No es recomendable. Colocar un bulto grande de 60 litros encima de un baúl trasero eleva muchísimo el centro de gravedad, supera el límite de carga de la parrilla (normalmente 5-10 kg) y genera fuertes turbulencias en autopista."
+    },
+    {
+      "question": "¿Cómo se miden las correas para sujetar un rulo sin herrajes?",
+      "answer": "Ancla los extremos delanteros de las cinchas a los soportes de las estriberas del pasajero y los traseros al subchasis, asideros o portamatrículas robusto, nunca a los intermitentes de plástico ni al guardabarros flexible."
+    },
+    {
+      "question": "¿Es mejor un rulo de 40L o dos alforjas de 20L?",
+      "answer": "Si viajas solo, un rulo de 40L sobre el asiento es más barato, más estrecho en tráfico y 100% estanco sin fundas. Las dos alforjas de 20L son mejores si llevas pasajero o quieres bajar el centro de gravedad en rutas off-road."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": 256,
+  "slug": "mejores-maletas-baul-kawasaki-versys-650",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Mejores Maletas Laterales y Baúles para Kawasaki Versys 650",
+  "metaDescription": "Guía de maletas kawasaki versys 650: comparamos Shad SH58X Expandable, Shad SH36 3P y las mejores opciones en Amazon España y USA.",
+  "primaryKeyword": "maletas kawasaki versys 650",
+  "secondaryKeywords": [
+    "shad sh58x expandable",
+    "shad sh36 3p",
+    "givi v37 monokey side",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en maletas kawasaki versys 650 con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Shad SH36 3P",
+    "Givi V37 Monokey Side",
+    "Givi XS308 Tanklock"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "72L a 130L (combinando laterales + baúl)",
+    "material": "Polipropileno reforzado / ABS aerodinámico",
+    "mountSystem": "Shad 3P System / Givi PLX-PLXR Monokey Side",
+    "waterproofRating": "Junta perimetral estanca contra lluvia",
+    "maxLoadKg": "10 kg por maleta lateral / 6-10 kg en baúl"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kawasaki Versys 650 admite equipaje de turismo serio gracias a su escape bajo compacto que deja ambos lados simétricos. Para uso mixto diario y viaje, la combinación de baúl Shad SH58X Expandable (46L a 58L) con maletas laterales Shad SH36 sobre herrajes 3P ofrece la mejor integración estética y ligereza. Si prefieres el ecosistema italiano, las Givi V37 Monokey Side recortan anchura total y protegen mejor las esquinas en conducción rápida.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores maletas y baúles para Kawasaki Versys 650 en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Capacidad",
+      "Herraje compatible Versys 650",
+      "Cabe casco integral",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Shad SH58X Expandable",
+        "Baúl trasero expansible",
+        "46L / 52L / 58L",
+        "Shad Top Master específico + parrilla",
+        "Hasta 2 cascos trail/integrales",
+        "235€ - 285€"
+      ],
+      [
+        "Shad SH36 (3P System)",
+        "Maletas laterales rígidas",
+        "72L (36L + 36L)",
+        "Shad 3P System (K0VS65IF / K0VS62IF)",
+        "Sí, 1 casco integral XXL por lado",
+        "320€ - 375€"
+      ],
+      [
+        "Givi V37 Monokey Side",
+        "Maletas laterales rígidas",
+        "74L (37L + 37L)",
+        "Givi PLX4114 / PLXR4114 desmontable",
+        "Sí, 1 casco modular por lado",
+        "345€ - 410€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Mejor baúl versátil",
+      "bestFor": "Usuarios de Versys 650 que combinan trayectos diarios por ciudad con escapadas en pareja",
+      "category": "Baúl trasero (Top Case)",
+      "capacitySpec": "Regulable en 3 posiciones: 46L (L), 52L (XL) y 58L (XXL)",
+      "materialSpec": "Polipropileno de alto impacto con tapa acabado carbono",
+      "mountSpec": "Parrilla D1B591PA incluida sobre soporte Top Master de Versys 650",
+      "waterproofSpec": "Sellado de goma perimetral resistente a lluvia continua",
+      "priceRange": "235€ - 285€",
+      "keySpecs": [
+        "Volumen variable en segundos mediante palancas internas sin desmontar el baúl",
+        "En posición 58L guarda dos cascos trail con visera sin forzar la tapa",
+        "En posición 46L reduce turbulencias y resistencia al viento circulando solo",
+        "Cierre Smart Lock con asa retráctil integrada"
+      ],
+      "pros": [
+        "Evita ir siempre con un baúl gigante en desplazamientos urbanos diarios",
+        "Muy ligero en relación a su volumen máximo frente a baúles de aluminio",
+        "Compatible con respaldo acolchado para el pasajero"
+      ],
+      "cons": [
+        "El soporte específico Top Master para Versys 650 se compra aparte",
+        "A 58 litros conviene no superar los 8-10 kg reales para no descargar el tren delantero"
+      ],
+      "analysis": "La Versys 650 destaca por su agilidad de media cilindrada, por lo que cargar un baúl enorme vacío todo el año penaliza su carácter. El Shad SH58X resuelve ese dilema al comprimirse a 46 litros entre semana y expandirse hasta 58 litros el viernes por la tarde para guardar dos cascos integrales o el equipaje de fin de semana.",
+      "queryES": "Shad SH58X Expandable baul moto",
+      "queryUS": "Shad SH58X Expandable top case"
+    },
+    {
+      "name": "Shad SH36 3P",
+      "badge": "Mejor integración lateral",
+      "bestFor": "Rutas asfaltadas de varios días buscando herrajes discretos cuando desmontas las maletas",
+      "category": "Maletas laterales rígidas",
+      "capacitySpec": "72 litros totales (36L izquierda + 36L derecha)",
+      "materialSpec": "Polipropileno ligero reforzado (3,6 kg por maleta)",
+      "mountSpec": "Fijación lateral Shad 3P System específica para Kawasaki Versys 650",
+      "waterproofSpec": "Perfil de goma impermeable con cierre hermético",
+      "priceRange": "320€ - 375€",
+      "keySpecs": [
+        "El herraje 3P es una sola barra en L discreta sin marco rectangular trasero",
+        "Bandeja interna abatible con redes elásticas para que la ropa no caiga al abrir",
+        "Capacidad comprobada para un casco integral XXL en cada maleta",
+        "Tercer bombín incluido para unificar llave con un baúl Shad"
+      ],
+      "pros": [
+        "Estética muy limpia cuando circulas sin maletas",
+        "Excelente relación entre peso en vacío y capacidad interior",
+        "Fácil montaje y desmontaje en cinco segundos"
+      ],
+      "cons": [
+        "Los herrajes 3P específicos de tu año de Versys se adquieren por separado",
+        "El plástico brillante o carbono requiere cuidado si aparcas pegado a paredes"
+      ],
+      "analysis": "Las Shad SH36 son casi idénticas en filosofía a las maletas originales que Kawasaki ofrece como accesorio oficial, pero a un precio sensiblemente inferior en Amazon. Al aprovechar el escape bajo de la Versys 650, ambas maletas quedan simétricas y muy pegadas al colín, manteniendo la anchura total dentro de márgenes cómodos para filtrar tráfico.",
+      "queryES": "Shad SH36 maletas laterales 3P",
+      "queryUS": "Shad SH36 3P side cases"
+    },
+    {
+      "name": "Givi V37 Monokey Side",
+      "badge": "Perfil más aerodinámico",
+      "bestFor": "Viajeros de autopista que priorizan estabilidad a alta velocidad y desmontaje rápido del herraje",
+      "category": "Maletas laterales rígidas",
+      "capacitySpec": "74 litros totales (37L + 37L)",
+      "materialSpec": "Tecnopolímero ABS de alta resistencia con catadióptricos integrados",
+      "mountSpec": "Bastidor Givi PLX4114 o PLXR4114 (desmontaje rápido)",
+      "waterproofSpec": "Junta estanca testada bajo lluvia intensa",
+      "priceRange": "345€ - 410€",
+      "keySpecs": [
+        "Diseño inclinado que abraza el subchasis de la Versys 650",
+        "Sistema Monokey Side con cuatro puntos de anclaje firme",
+        "Capacidad para un casco modular en cada lado",
+        "Compatible con herrajes PLXR de liberación rápida con llave especial"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente con viento lateral en autovía",
+        "Mayor rigidez estructural del bastidor PLX frente a impactos leves",
+        "Gran disponibilidad de recambios y bolsas interiores a medida"
+      ],
+      "cons": [
+        "La boca de carga inclinada es algo menos cómoda que una maleta cuadrada",
+        "Con el herraje fijo PLX se ve el marco tubular cuando quitas las maletas"
+      ],
+      "analysis": "Si vas a cruzar autovías durante horas con pasajero, las Givi V37 Monokey Side destacan por su perfil estilizado y su anclaje de cuatro puntos que elimina cualquier vibración. Combinadas con el bastidor PLXR4114 de desmontaje rápido, puedes retirar no solo las maletas sino todo el hierro lateral en un minuto al llegar a destino.",
+      "queryES": "Givi V37 Monokey Side maletas",
+      "queryUS": "Givi V37 Monokey Side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventaja-escape-bajo-versys-650",
+      "heading": "La gran ventaja de la Kawasaki Versys 650: escape bajo y simetría",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de muchas trail de media cilindrada con silencioso alto lateral, la Kawasaki Versys 650 ubica el escape completamente debajo del motor y el basculante derecho. Esta arquitectura supone una bendición para el mototurismo: permite montar dos maletas laterales exactamente del mismo volumen (36L + 36L o 37L + 37L) sin sacrificar capacidad en el lado derecho ni añadir separadores asimétricos.",
+        "Además, al no existir foco de calor junto al colín, tanto las maletas rígidas de polipropileno como unas alforjas blandas quedan protegidas de quemaduras y mantienen el centro de gravedad bajo y equilibrado a ambos lados de la moto."
+      ],
+      "bullets": [
+        "No necesitas maletas asimétricas ni recortes para librar el silencioso.",
+        "La anchura total con Shad SH36 o Givi V37 suele rondar los 94-98 cm, dentro del límite legal de 100 cm.",
+        "El pasajero conserva espacio cómodo para las piernas sobre las estriberas traseras."
+      ]
+    },
+    {
+      "id": "compatibilidad-anos-herrajes-versys",
+      "heading": "Ojo con el año de tu Versys 650 al pedir los herrajes",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la base del motor bicilíndrico de 649 cc se mantiene, Kawasaki ha modificado los anclajes del subchasis y los plásticos del colín entre generaciones (2010-2014, 2015-2021 y 2022 en adelante). Antes de comprar un kit de maletas en Amazon, verifica la referencia exacta del soporte específico para tu año de matriculación.",
+        "En la generación 2015-2021 y posteriores, el subchasis incorpora puntos de fijación integrados junto a las asas del pasajero que permiten instalar las maletas originales de Kawasaki sin marco visible, aunque tanto el sistema Shad 3P como el Givi PLXR ofrecen una solución equivalente con mayor variedad de capacidades."
+      ],
+      "callout": {
+        "label": "Compatibilidad de intermitentes",
+        "text": "Si montas el soporte de baúl trasero junto con maletas laterales en modelos Versys 650 (2015+), revisa si el kit de herrajes incluye pletinas de reubicación de intermitentes o si permite usarlos en su posición de serie."
+      }
+    },
+    {
+      "id": "sistema-3p-vs-monokey-side",
+      "heading": "Shad 3P System vs Givi Monokey Side en la Versys 650",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre Shad y Givi suele reducirse a cómo usas la moto el 80% del tiempo que no estás de viaje. El sistema Shad 3P prescinde del marco rectangular trasero y se apoya en un brazo curvo con tres puntos de sujeción; cuando quitas las maletas SH36, la trasera de la Versys queda limpia y ligera.",
+        "Givi apuesta por un marco tubular completo (PLX) o desmontable (PLXR). Aunque es visualmente más aparatoso si dejas el hierro fijo, ofrece una rigidez torsional superior si cargas mucho peso o circulas por carreteras secundarias muy bacheadas, y permite acoplar otros accesorios como bolsas blandas o bidones."
+      ],
+      "table": {
+        "caption": "Configuraciones recomendadas para Kawasaki Versys 650 según duración del viaje",
+        "headers": [
+          "Tipo de ruta",
+          "Combinación ideal",
+          "Capacidad total",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Uso diario + fin de semana",
+            "Baúl Shad SH58X + bolsa depósito Givi XS308",
+            "66L - 78L",
+            "Cero anchura lateral para ciudad"
+          ],
+          [
+            "Viaje en solitario (5-10 días)",
+            "Maletas Shad SH36 + rulo estanco trasero",
+            "92L - 102L",
+            "Centro de gravedad bajo y gran agilidad"
+          ],
+          [
+            "Gran viaje en pareja (15+ días)",
+            "Shad SH58X + Shad SH36 (o Givi V37)",
+            "130L - 132L",
+            "Caben 2 cascos + equipaje completo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-suspension-trasera-versys",
+      "heading": "Ajustar la precarga remota de la Versys 650 con las maletas llenas",
+      "level": 3,
+      "paragraphs": [
+        "La Kawasaki Versys 650 incluye un pomo de ajuste hidráulico de precarga en el amortiguador trasero accesible sin herramientas. Cuando cargues baúl y maletas laterales (y más aún con pasajero), gira el pomo en sentido horario entre 6 y 10 clics para recuperar la geometría original del tren delantero y evitar que la moto flanee en curvas rápidas de autovía."
+      ]
+    },
+    {
+      "id": "bolsa-sobredeposito-anillo-versys",
+      "heading": "Complemento imprescindible: bolsa sobredepósito Tanklock",
+      "level": 3,
+      "paragraphs": [
+        "El depósito metálico de 21 litros de la Versys 650 tiene una caída pronunciada hacia delante. Una bolsa con anillo rápido en el tapón, como la Givi XS308 Tanklock (con aro BF04 o BF26 según año), evita rayar la pintura, deja libre el ángulo de giro del manillar y te da acceso inmediato a peajes, móvil y documentación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar maletas para tu Kawasaki Versys 650",
+    "paragraphs": [
+      "Recuerda que las maletas rígidas (tanto Shad como Givi) se venden casi siempre sin los herrajes específicos de la moto, salvo que el vendedor anuncie un pack completo para Versys 650. Antes de finalizar el pedido en Amazon, añade al carrito el baúl o pareja de maletas junto con el soporte Top Master o el kit lateral 3P/PLX correspondiente al año exacto de tu motocicleta.",
+      "Si viajas acompañado con frecuencia, prioriza un baúl de al menos 48-58 litros como el Shad SH58X para guardar ambos cascos al bajar de la moto y reserva las maletas laterales Shad SH36 o Givi V37 para la ropa y el calzado. Mantener los objetos más pesados (herramientas, candado, agua) en el fondo de las maletas laterales y no en el baúl superior conservará intacta la agilidad natural de la Versys 650."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo montar maletas laterales Shad SH36 y un baúl Givi en la misma Versys 650?",
+      "answer": "Es posible en algunos años usando kits de compatibilidad, pero no es lo más recomendable porque los soportes traseros de ambas marcas comparten puntos de anclaje en el subchasis. Elegir baúl y laterales de la misma marca garantiza encaje directo y una sola llave para todo."
+    },
+    {
+      "question": "¿Cuántos kilos reales aguanta el subchasis trasero de la Versys 650?",
+      "answer": "Los fabricantes de herrajes limitan la carga oficial a 10 kg por maleta lateral y entre 6 y 10 kg en el baúl trasero según la parrilla. Respetar esos límites evita vibraciones en el manillar y fatiga en los tornillos del subchasis."
+    },
+    {
+      "question": "¿Las maletas SH36 o V37 tocan las piernas del pasajero?",
+      "answer": "No. Gracias al diseño adelantado de la Versys 650 y al escape bajo, las estriberas del pasajero quedan por delante de la zona ancha de las maletas, permitiendo viajar cómodamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-alforjas-moto-calidad-precio"
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": 77,
+  "slug": "sw-motech-drybag-350-600-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bolsas-sillin-rulos-estancos",
+  "title": "SW-Motech Drybag 350 y 600: Análisis de Petates Estancos 35L y 60L",
+  "metaDescription": "Análisis de SW-Motech Drybag 350: capacidad, anclaje, impermeabilidad, pros, contras y comparativa frente a SW-Motech Drybag 600 en Amazon ES y USA.",
+  "primaryKeyword": "sw motech drybag 350 600 opiniones",
+  "secondaryKeywords": [
+    "sw-motech drybag 350",
+    "sw-motech drybag 600",
+    "oxford aqua t-50",
+    "equipaje moto amazon",
+    "alforjas y maletas moto"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en sw motech drybag 350 600 opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "SW-Motech Drybag 350",
+    "SW-Motech Drybag 600",
+    "Oxford Aqua T-50"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "35 litros (350) / 60 litros (600)",
+    "material": "PVC Ripstop 500D termosoldado",
+    "mountSystem": "4 correas de bucle rápidas incluidas",
+    "waterproofRating": "100 % estanco IPX6 roll-top",
+    "maxLoadKg": "10 a 15 kg según parrilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los petates SW-Motech Drybag 350 (35L) y Drybag 600 (60L) son bolsas traseras cilíndricas de PVC 500D termosoldado 100 % impermeables sin necesidad de fundas externas. El Drybag 350 resulta ideal para rutas en solitario de fin de semana sin sobresalir del colín, mientras que el Drybag 600 permite viajar una o dos semanas con tienda y saco de dormir. Ambos incluyen cuatro correas de fijación rápidas y bolsillos laterales estancos.",
+  "comparisonTable": {
+    "caption": "SW-Motech Drybag 350 vs Drybag 600 vs Oxford Aqua T-50",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Dimensiones aproximadas",
+      "Material e impermeabilidad",
+      "Modularidad",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "SW-Motech Drybag 350",
+        "35 litros",
+        "58 x 28 x 28 cm",
+        "PVC 500D termosoldado IPX6",
+        "Sí, hebillas apilables con otros Drybag",
+        "75€ - 95€"
+      ],
+      [
+        "SW-Motech Drybag 600",
+        "60 litros",
+        "71 x 33 x 33 cm",
+        "PVC 500D termosoldado IPX6",
+        "Sí, acople superior para Drybag 80/180/350",
+        "95€ - 120€"
+      ],
+      [
+        "Oxford Aqua T-50",
+        "50 litros",
+        "60 x 35 x 35 cm",
+        "Lona PVC sellada con correas",
+        "Bolsillo exterior + red elástica",
+        "65€ - 85€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech Drybag 350",
+      "badge": "Mejor rulo de 35L para rutas de 3 a 5 días",
+      "bestFor": "Motos naked, trail ligeras y sport-touring donde quieres llevar ropa para varios días sin sobresalir en exceso por los lados",
+      "category": "Rulo trasero estanco de sillín",
+      "capacitySpec": "35 litros (58 x 28 x 28 cm)",
+      "materialSpec": "Poliéster con recubrimiento PVC 500D altamente resistente a desgarros y UV",
+      "mountSpec": "4 correas de amarre con hebillas de clip + cincha bandolera",
+      "waterproofSpec": "Costuras termosoldadas + cierre enrollable roll-top superior",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Boca ancha superior enrollable mucho más cómoda que los rulos de apertura lateral",
+        "Bolsillo exterior soldado con cremallera resistente al agua para acceso rápido",
+        "Asa acolchada lateral y adaptadores de bucle integrados para apilar otros Drybag",
+        "Detalles reflectantes de alta visibilidad en ambos extremos"
+      ],
+      "pros": [
+        "Anchura contenida de 58 cm que no molesta al filtrar tráfico ni tapa los retrovisores",
+        "100 % estanco bajo lluvia torrencial sin fundas adicionales",
+        "Se lava con un manguerazo en segundos al llegar de ruta"
+      ],
+      "cons": [
+        "Al ser blando, si lo llenas poco requiere tensar bien las correas para que no se hunda",
+        "Sin cerradura con llave: depende de candados de cable si lo dejas en la moto"
+      ],
+      "analysis": "Quien busca opiniones sobre el SW-Motech Drybag 350 suele sorprenderse de lo bien aprovechados que están sus 35 litros gracias a la apertura longitudinal superior. Frente a los petates clásicos tipo tubo que se cargan por un extremo y obligan a vaciar todo para sacar unos calcetines del fondo, aquí abres toda la parte superior como una bolsa de deporte. Su longitud de 58 cm encaja transversalmente en casi cualquier asiento de pasajero sin invadir en exceso los laterales.",
+      "queryES": "SW-Motech Drybag 350 moto",
+      "queryUS": "SW-Motech Drybag 350 tail bag"
+    },
+    {
+      "name": "SW-Motech Drybag 600",
+      "badge": "Gran capacidad para camping y viajes largos",
+      "bestFor": "Viajeros de larga distancia que transportan tienda de campaña, saco, esterilla y ropa para más de una semana",
+      "category": "Petate estanco de gran volumen",
+      "capacitySpec": "60 litros (71 x 33 x 33 cm)",
+      "materialSpec": "PVC 500D termosoldado con base antideslizante",
+      "mountSpec": "4 correas de amarre incluidas + anillas para apilar Drybag menores",
+      "waterproofSpec": "100 % impermeable con cierre roll-top de 3 vueltas",
+      "priceRange": "95€ - 120€",
+      "keySpecs": [
+        "60 litros reales capaces de sustituir a un juego completo de maletas laterales",
+        "71 cm de largo: pensado para apoyarse sobre asiento de pasajero + parrilla",
+        "Válvula de compresión o evacuación de aire al enrollar la boca"
+      ],
+      "pros": [
+        "Enorme capacidad por menos de 120 euros, una fracción del precio de unas maletas rígidas",
+        "Permite acoplar encima un Drybag 350 o 180 mediante clips integrados"
+      ],
+      "cons": [
+        "Con 71 cm de largo sobresale claramente en colines estrechos de motos naked",
+        "Requiere un asiento amplio o parrilla trasera para apoyar bien los extremos"
+      ],
+      "analysis": "El SW-Motech Drybag 600 es la alternativa más económica y ligera a montar herrajes y maletas laterales en una moto trail. Si viajas solo, ocupa el asiento trasero con solvencia y guarda todo el material de acampada seco bajo cualquier tormenta. Eso sí, en motos naked cortas de colín conviene medir esos 71 cm de longitud para asegurarse de que no tape los intermitentes traseros ni quede colgando en los extremos.",
+      "queryES": "SW-Motech Drybag 600 moto",
+      "queryUS": "SW-Motech Drybag 600 tail bag"
+    },
+    {
+      "name": "Oxford Aqua T-50",
+      "badge": "Alternativa económica de 50 litros",
+      "bestFor": "Quienes buscan un punto intermedio exacto entre 35L y 60L con presupuesto ajustado",
+      "category": "Bolsa rulo estanca",
+      "capacitySpec": "50 litros",
+      "materialSpec": "Lona PVC impermeable con costuras soldadas",
+      "mountSpec": "Correas bajo el asiento + ganchos elásticos",
+      "waterproofSpec": "Estanca con cierre roll-top",
+      "priceRange": "65€ - 85€",
+      "keySpecs": [
+        "Capacidad intermedia de 50 litros con asas de carga",
+        "Red elástica exterior superior para guardar guantes mojados o chubasquero",
+        "Bolsillo frontal exterior con cremallera resistente al agua"
+      ],
+      "pros": [
+        "Algo más barata que las SW-Motech",
+        "La red superior resulta útil para llevar prendas húmedas fuera del compartimento seco"
+      ],
+      "cons": [
+        "Las hebillas y correas de fijación de serie son menos robustas que las de SW-Motech",
+        "No tiene sistema modular de apilado directo entre bolsas"
+      ],
+      "analysis": "La Oxford Aqua T-50 se sitúa justo a medio camino en volumen respecto a la Drybag 350 y la Drybag 600. Cumple sobradamente como petate estanco económico, pero el tacto del PVC 500D de SW-Motech, la calidad de sus hebillas de acetal y la posibilidad de unir varias bolsas de la gama Drybag en cascada justifican la pequeña diferencia de precio en viajes frecuentes.",
+      "queryES": "Oxford Aqua T-50 bolsa moto",
+      "queryUS": "Oxford Aqua T-50 roll bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-drybag-350-vs-600",
+      "heading": "Drybag 350 (35L) o Drybag 600 (60L): cuál elegir según tu moto y viaje",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre el Drybag 350 y el Drybag 600 no depende solo de cuánta ropa lleves, sino de la anchura de tu motocicleta. Con 58 cm de longitud, el Drybag 350 queda perfectamente alineado con el ancho del manillar de cualquier naked o trail media, manteniendo intacta la agilidad en carreteras de curvas.",
+        "El Drybag 600 salta a 71 cm de longitud y 33 cm de diámetro. En una maxitrail con estriberas anchas o parrilla trasera amplia se integra sin problemas, pero en una deportiva o naked pequeña puede flexar por los extremos si no apoyas debajo una base rígida o unas maletas laterales."
+      ],
+      "table": {
+        "caption": "Comparativa directa entre SW-Motech Drybag 350 y Drybag 600",
+        "headers": [
+          "Criterio de elección",
+          "SW-Motech Drybag 350",
+          "SW-Motech Drybag 600"
+        ],
+        "rows": [
+          [
+            "Capacidad real",
+            "35 litros",
+            "60 litros"
+          ],
+          [
+            "Longitud transversal",
+            "58 cm",
+            "71 cm"
+          ],
+          [
+            "Duración ideal del viaje",
+            "2 a 5 días (hotel/apartamento)",
+            "7 a 15 días o ruta con camping"
+          ],
+          [
+            "Motos recomendadas",
+            "Naked, sport, scrambler, trail",
+            "Trail, maxitrail, touring con parrilla"
+          ],
+          [
+            "Peso en vacío",
+            "Aprox. 1,2 kg",
+            "Aprox. 1,5 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fijacion-segura-sin-pulpos-elasticos",
+      "heading": "Cómo amarrar el Drybag al asiento con las 4 correas incluidas",
+      "level": 2,
+      "paragraphs": [
+        "SW-Motech incluye cuatro correas textiles no elásticas con lazo en un extremo y hebilla de clip macho/hembra en el otro. Olvídate de los pulpos elásticos de goma: ceden en los baches y pueden soltarse hacia la rueda trasera.",
+        "El método correcto consiste en pasar el lazo de cada correa alrededor de un punto sólido del subchasis (soportes de estriberas del pasajero y asas traseras o marco de la parrilla), hacer un nudo de alondra, enganchar los cuatro clips a las anillas en D del Drybag y tensar en cruz hasta que la bolsa forme un bloque sólido con el asiento."
+      ],
+      "callout": {
+        "label": "Truco antivibración",
+        "text": "Una vez tensadas las cuatro correas, enrolla los cabos sobrantes en las presillas elásticas incorporadas o haz un nudo simple junto a la hebilla para que los extremos no azoten el colín a 120 km/h."
+      }
+    },
+    {
+      "id": "estanqueidad-roll-top-3-vueltas",
+      "heading": "Cierre roll-top y termosoldado: por qué no cala ni en diluvios",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las bolsas textiles con cremallera que acaban filtrando agua por las costuras tras dos horas de lluvia en autopista, los Drybag están fabricados en PVC 500D unido mediante soldadura térmica de alta frecuencia. No hay agujeros de aguja por donde pueda entrar humedad.",
+        "Para garantizar el sellado IPX6, debes juntar las dos pletinas rígidas de la boca superior y dar al menos tres vueltas completas hacia atrás antes de abrochar las hebillas laterales y la cinta central de compresión."
+      ],
+      "bullets": [
+        "Tres vueltas completas = estanqueidad total frente a lluvia intensa y salpicaduras de rueda.",
+        "Bolsillo exterior lateral soldado: práctico para llaves, cartera o botiquín pequeño.",
+        "Base firme: coloca los objetos más pesados (herramientas, calzado) pegados al fondo y en el centro."
+      ]
+    },
+    {
+      "id": "sistema-modular-apilado-drybag",
+      "heading": "Modularidad: cómo combinar varios Drybag o colocarlos sobre maletas",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja poco comentada de la serie Drybag de SW-Motech es su compatibilidad modular. Si compras un Drybag 600 como base, puedes enganchar encima un Drybag 350 o un Drybag 180 usando los adaptadores de clip situados en los laterales, creando una torre estable sin añadir correas adicionales al chasis.",
+        "Asimismo, el Drybag 350 encaja muy bien colocado longitudinalmente encima de la tapa de una maleta de aluminio (como las TRAX ADV o Givi Outback) cuando necesitas ampliar capacidad para un viaje largo a dúo."
+      ]
+    },
+    {
+      "id": "mantenimiento-pvc-500d",
+      "heading": "Cuidado del PVC 500D y protección de la pintura del colín",
+      "level": 2,
+      "paragraphs": [
+        "El PVC 500D soporta barro, polvo y lavados frecuentes con agua y jabón neutro, pero al tener una textura ligeramente adherente conviene limpiar el asiento y la base del rulo antes de salir si has rodado por caminos polvorientos. La arena atrapada entre la bolsa y las tapas pintadas del colín actúa como lija.",
+        "Si tu moto tiene colín pintado muy estrecho y las correas tocan el barniz, coloca una lámina transparente de vinilo protector en los puntos de contacto antes del viaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir SW-Motech Drybag 350 frente al Drybag 600",
+    "paragraphs": [
+      "Elige el SW-Motech Drybag 350 (35L) si buscas un rulo práctico, compacto y estanco para salidas de 2 a 5 días en solitario en moto naked, deportiva o trail sin complicarte con herrajes ni alterar el comportamiento dinámico.",
+      "Da el salto al SW-Motech Drybag 600 (60L) solo si haces viajes largos con equipo de acampada o invierno y tu moto dispone de un asiento trasero amplio o parrilla metálica donde apoyar sus 71 cm de longitud con seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un casco integral dentro del SW-Motech Drybag 350?",
+      "answer": "Sí, en el Drybag 350 entra un casco integral estándar de forma justa si la bolsa va casi vacía, aunque su diámetro de 28 cm está pensado sobre todo para ropa en cubos de compresión, calzado y equipo de lluvia. En el Drybag 600 cabe sin problemas junto a más equipaje."
+    },
+    {
+      "question": "¿Vienen incluidas las correas para atarlo a la moto?",
+      "answer": "Sí, tanto el Drybag 350 como el Drybag 600 incluyen cuatro correas de fijación rápida con bucle y hebilla, además de una correa acolchada para llevar la bolsa al hombro."
+    },
+    {
+      "question": "¿Se puede montar el Drybag 350 encima de un baúl trasero?",
+      "answer": "No es recomendable atarlo directamente sobre la tapa plástica de un baúl sin un portaequipajes metálico superior (como el Givi S150), ya que el peso y el tensado de las correas podrían forzar las bisagras o exceder la carga máxima de la parrilla trasera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sillin-traseras-moto",
+    "mejores-rulos-petates-impermeables-moto",
+    "kriega-us-20-drypack-bolsa-sillin-analisis",
+    "kriega-us-30-us-40-rackpack-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 211,
+  "slug": "posicion-correcta-parrilla-baul-espacio-pasajero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baules-top-case-traseros",
+  "title": "Cómo Ajustar la Posición de la Parrilla del Baúl para No Agobiar al Pasajero",
+  "metaDescription": "Guía práctica sobre ajustar distancia baul moto pasajero: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "ajustar distancia baul moto pasajero",
+  "secondaryKeywords": [
+    "ajustar distancia baul moto pasajero",
+    "shad d0ri80",
+    "givi e251",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre ajustar distancia baul moto pasajero",
+  "amazonBrandsModels": [
+    "Shad D0RI80",
+    "Givi E251"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Baúles 45L - 58L con pasajero",
+    "material": "Polímero reforzado + respaldo poliuretano",
+    "mountSystem": "Parrilla ranurada multitaladro",
+    "waterproofRating": "Sellado en tornillería",
+    "maxLoadKg": "5 - 10 kg según soporte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la distancia del baúl sin agobiar al pasajero, utiliza las ranuras longitudinales de la parrilla para desplazar la base entre 2 y 4 cm hacia atrás, comprobando siempre en parado que el acompañante con chaqueta de cordura y protecciones de espalda pueda apoyar la zona lumbar sin quedar empujado hacia el piloto. Además, añadir un respaldo específico evita golpes secos contra las bisagras del top case.",
+  "comparisonTable": {
+    "caption": "Componentes clave para regular el confort del pasajero con baúl trasero",
+    "headers": [
+      "Componente",
+      "Función principal",
+      "Margen de ajuste habitual",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Givi E251 (parrilla universal)",
+        "Base multirranura Monokey para colín",
+        "Hasta 3,5 - 4 cm de desplazamiento longitudinal",
+        "42€ - 55€"
+      ],
+      [
+        "Shad D0RI80 (respaldo específico)",
+        "Acolchado lumbar para SH58X / SH59X",
+        "Reduce 2,5 cm de espacio útil al montarlo",
+        "35€ - 48€"
+      ],
+      [
+        "Soporte específico de moto (ej. SR / Top Master)",
+        "Define la inclinación y altura inicial",
+        "Fijo (algunos permiten suplementos)",
+        "75€ - 140€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad D0RI80",
+      "badge": "Respaldo ergonómico clave",
+      "bestFor": "Baúles Shad SH58X y SH59X en viajes en pareja para proteger la zona lumbar del pasajero",
+      "category": "Respaldo para top case",
+      "capacitySpec": "Compatible con baúles de 46L a 59L (SH58X / SH59X)",
+      "materialSpec": "Espuma de poliuretano de doble densidad con revestimiento impermeable",
+      "mountSpec": "Atornillado directo sobre la tapa y carcasa con plantilla incluida",
+      "waterproofSpec": "Sellado con arandelas de goma en los taladros",
+      "priceRange": "35€ - 48€",
+      "keySpecs": [
+        "Diseño en dos piezas que acompaña la apertura de baúles expandibles",
+        "Absorbe vibraciones y evita el contacto directo con el plástico duro",
+        "Instalación sencilla en 15 minutos con broca de 6 mm"
+      ],
+      "pros": [
+        "Aporta seguridad psicológica y descanso lumbar en tiradas largas de autovía",
+        "Acabado integrado que no interfiere con la apertura de la tapa"
+      ],
+      "cons": [
+        "Resta unos 2,5 cm de espacio longitudinal al asiento del pasajero",
+        "Exige taladrar el baúl siguiendo exactamente las marcas interiores"
+      ],
+      "analysis": "Muchos motoristas instalan el baúl pegado al asiento pensando que así dan apoyo al acompañante, pero sin un respaldo como el Shad D0RI80 el pasajero termina golpeando las bisagras o la moldura rígida en cada cambio de marcha. Eso sí, al sumar el grosor de la espuma debes compensar retrasando ligeramente la parrilla en el herraje.",
+      "queryES": "Shad D0RI80 respaldo baul",
+      "queryUS": "Shad D0RI80 backrest"
+    },
+    {
+      "name": "Givi E251",
+      "badge": "Parrilla con amplio juego de montaje",
+      "bestFor": "Motos con parrilla trasera de serie donde se necesita retrasar o centrar un baúl Monokey",
+      "category": "Parrilla de montaje universal",
+      "capacitySpec": "Apta para todos los baúles Givi / Kappa Monokey",
+      "materialSpec": "Nailon reforzado con fibra de vidrio y cubierta estética superior",
+      "mountSpec": "Kit universal con 4 pletinas en W y tornillería inoxidable",
+      "waterproofSpec": "Material inalterable frente a lluvia y rayos UV",
+      "priceRange": "42€ - 55€",
+      "keySpecs": [
+        "Múltiples carriles internos para elegir la posición de las 4 garras",
+        "Permite retrasar el baúl respecto a los puntos de anclaje de la moto",
+        "Tapa central que oculta los tornillos tras el ajuste definitivo"
+      ],
+      "pros": [
+        "Facilita ganar esos 3 centímetros decisivos para la espalda del acompañante",
+        "Muy rígida y resistente a la fatiga por vibraciones"
+      ],
+      "cons": [
+        "Retrasar en exceso el baúl aumenta el efecto palanca sobre el colín",
+        "Solo válida para sistema Monokey (no Monolock)"
+      ],
+      "analysis": "La parrilla universal Givi E251 destaca por su retícula inferior llena de ranuras longitudinales y transversales. Esa versatilidad permite adelantar o retrasar la base unos centímetros sobre la parrilla de la moto para encontrar el punto exacto donde el pasajero viaja cómodo sin dejar el top case colgando demasiado atrás.",
+      "queryES": "Givi E251 parrilla universal",
+      "queryUS": "Givi E251 universal plate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-de-medir-sin-equipacion",
+      "heading": "El error clásico: ajustar el baúl sin chaqueta ni espaldera",
+      "level": 2,
+      "paragraphs": [
+        "El espacio libre en el asiento trasero engañará siempre si lo compruebas en vaqueros y camiseta dentro del garaje. Una chaqueta touring de invierno con forro térmico y protector de espalda nivel 2 suma entre 4 y 6 centímetros de grosor en la zona dorsal y lumbar, sin contar el volumen de los hombros.",
+        "Si montas la parrilla del baúl ajustada al límite en ropa de calle, en cuanto tu acompañante se suba equipado quedará empujado hacia delante contra tu espalda. Eso provoca fatiga en los brazos del piloto en cada frenada y hace que el pasajero adopte una postura encorvada muy incómoda a partir de la primera hora de viaje."
+      ],
+      "bullets": [
+        "Haz la prueba sentado ambos en la moto con cascos, chaquetas y espalderas puestas.",
+        "Deja entre 2 y 3 cm de holgura entre la espalda equipada y el respaldo en posición relajada.",
+        "Comprueba que el pasajero puede subir y bajar la pierna sin golpear los laterales del baúl."
+      ]
+    },
+    {
+      "id": "como-desplazar-la-parrilla-paso-a-paso",
+      "heading": "Cómo desplazar la parrilla paso a paso sobre el soporte",
+      "level": 2,
+      "paragraphs": [
+        "Tanto las parrillas universales como la mayoría de bases específicas (Monokey M5, M7 o Shad D1B48PA) incorporan varios pares de ranuras longitudinales. Antes de apretar definitivamente los cuatro tornillos Allen, presenta la parrilla sobre los tirantes traseros, encaja el baúl vacío y pide al pasajero que se siente en su posición natural.",
+        "Desliza el conjunto hacia atrás hasta que el pasajero note el respaldo o la pared del baúl como un apoyo suave al acelerar, nunca como un tope que le obligue a adelantar la pelvis. Marca la posición con cinta de carrocero, retira el baúl y aprieta en cruz aplicando fijador de roscas de resistencia media."
+      ],
+      "callout": {
+        "label": "Cuidado con el límite trasero",
+        "text": "Nunca retrases la parrilla dejando más del 40% de su longitud volando por detrás de los tornillos traseros del soporte, o el peso del baúl creará vibraciones y fisuras en la placa."
+      }
+    },
+    {
+      "id": "impacto-aerodinamico-y-reparto-de-pesos",
+      "heading": "Equilibrio entre espacio del pasajero y estabilidad de la moto",
+      "level": 2,
+      "paragraphs": [
+        "Retrasar el baúl mejora la habitabilidad de la plaza trasera, pero tiene una contrapartida física: aleja la masa del centro de gravedad y la sitúa por detrás del eje de la rueda trasera. A velocidades de autopista, un hueco demasiado grande entre la espalda del pasajero y el frontal del baúl genera turbulencias que hacen vibrar el manillar.",
+        "El punto óptimo se alcanza cuando el pasajero queda a escasos centímetros del respaldo: así aprovecha el apoyo lumbar en aceleraciones y el propio cuerpo del acompañante corta el viento que golpearía contra la pared delantera del top case."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de la posición del baúl con pasajero",
+        "headers": [
+          "Síntoma en marcha",
+          "Causa probable",
+          "Ajuste necesario"
+        ],
+        "rows": [
+          [
+            "Pasajero empujado contra el piloto al frenar",
+            "Baúl demasiado adelantado o respaldo muy grueso",
+            "Retrasar parrilla 2-3 cm en las ranuras"
+          ],
+          [
+            "Casco del pasajero golpea el del piloto",
+            "Falta de espacio dorsal + postura forzada",
+            "Retrasar baúl y revisar inclinación del soporte"
+          ],
+          [
+            "Flaneo del manillar a 120 km/h",
+            "Baúl muy retrasado o sobrecargado (> 8 kg)",
+            "Adelantar 1-2 cm y bajar objetos pesados a maletas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inclinacion-del-soporte-y-respaldo",
+      "heading": "La importancia del ángulo de inclinación de la base",
+      "level": 3,
+      "paragraphs": [
+        "En algunas motos trail y sport-touring, los tirantes traseros quedan ligeramente inclinados hacia adelante para seguir la línea del colín. Si montas un baúl alto de 52 a 58 litros sobre una base inclinada hacia adelante, la parte superior del top case se cerrará sobre los omóplatos del pasajero aunque hayas retrasado la base.",
+        "En esos casos, intercalar dos arandelas de acero o casquillos de 3 a 4 mm únicamente en los tornillos delanteros de la parrilla corrige el ángulo, deja el baúl horizontal respecto al suelo y libera varios centímetros valiosos a la altura de los hombros."
+      ]
+    },
+    {
+      "id": "alternativas-cuando-no-hay-mas-recorrido",
+      "heading": "Qué hacer si la parrilla ya está en el tope trasero",
+      "level": 3,
+      "paragraphs": [
+        "Si has agotado las ranuras de la parrilla y el pasajero sigue sintiéndose encajonado con un baúl de dos cascos (50-58L), considera cambiar el top case por un modelo de perfil más compacto (37-42L) para rutas largas y trasladar el volumen de ropa a unas maletas laterales o bolsas blandas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio quita realmente poner un respaldo acolchado en el baúl?",
+      "answer": "Un respaldo estándar de poliuretano como el Shad D0RI80 o los Givi E158/E172 ocupa entre 2,5 y 3,5 centímetros de profundidad. Conviene descontarlo siempre al ajustar la parrilla."
+    },
+    {
+      "question": "¿Puedo taladrar nuevos agujeros en una parrilla plástica para retrasar más el baúl?",
+      "answer": "No es recomendable perforar fuera de las guías reforzadas de fábrica, ya que podrías debilitar los nervios estructurales del nailon y provocar una rotura en un bache."
+    },
+    {
+      "question": "¿Qué carga máxima es segura si llevo el baúl en la posición más retrasada?",
+      "answer": "Cuanto más atrás vaya el baúl, menor debe ser la carga. Respeta siempre el límite del fabricante del herraje (habitualmente entre 5 y 10 kg incluyendo el peso propio del baúl) y guarda allí casco, guantes y ropa ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baules-moto-dos-cascos-integrales",
+    "mejores-baules-traseros-moto-calidad-precio",
+    "shad-sh58x-expandable-analisis-opiniones",
+    "givi-trekker-outback-evo-58-analisis-opiniones",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

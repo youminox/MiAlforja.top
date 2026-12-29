@@ -1,0 +1,207 @@
+{
+  "id": 49,
+  "slug": "que-tamano-baul-moto-necesito-litros-cascos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baules-top-case-traseros",
+  "title": "Qué Tamaño de Baúl de Moto Necesito (32L, 42L, 48L o 58L) Según tu Casco",
+  "metaDescription": "Guía práctica sobre que tamano baul moto necesito litros: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en Amazon.",
+  "primaryKeyword": "que tamano baul moto necesito litros",
+  "secondaryKeywords": [
+    "que tamano baul moto necesito litros",
+    "shad sh58x expandable",
+    "givi b32n bold",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre que tamano baul moto necesito litros",
+  "amazonBrandsModels": [
+    "Shad SH58X Expandable",
+    "Givi B32N Bold"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "32L - 58L",
+    "material": "Polipropileno / Aluminio",
+    "mountSystem": "Monolock / Monokey / 3P-4P",
+    "waterproofRating": "Sellado de goma perimetral",
+    "maxLoadKg": "3 - 10 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de baúl ideal depende de cuántos cascos guardes al aparcar: entre 30 y 34 litros cabe un casco integral o jet junto con los guantes; con 40 a 45 litros entra un casco modular o trail con visera más una mochila; y a partir de 48 a 58 litros puedes guardar dos cascos integrales o dos modulares de talla grande sin forzar la tapa.",
+  "comparisonTable": {
+    "caption": "Equivalencia real entre capacidad en litros, cascos y tipo de moto",
+    "headers": [
+      "Capacidad",
+      "Cascos que caben dentro",
+      "Equipaje adicional",
+      "Moto recomendada"
+    ],
+    "rows": [
+      [
+        "30L - 34L",
+        "1 casco integral (talla S-L) o 1 jet",
+        "Guantes, antirrobo de disco y chubasquero fino",
+        "Scooters 125cc, urbanas y naked ligeras"
+      ],
+      [
+        "39L - 42L",
+        "1 casco modular XL o 1 trail con visera",
+        "Mochila de portátil de 14\" o traje de agua",
+        "Naked medias, sport-turismo y trail ligeras"
+      ],
+      [
+        "46L - 48L",
+        "2 integrales estándar o 1 modular XL + 1 jet",
+        "Chaqueta de verano plegada si va un solo casco",
+        "Trail medias, GT y maxiscooters"
+      ],
+      [
+        "55L - 58L",
+        "2 cascos modulares XL con intercomunicador",
+        "Equipaje de fin de semana para dos personas",
+        "Maxitrail, gran turismo y viajes a dúo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH58X Expandable",
+      "badge": "Máxima versatilidad 3 en 1",
+      "bestFor": "Motoristas que alternan ciudad diaria con viajes en pareja",
+      "category": "Baúl trasero extensible",
+      "capacitySpec": "46L / 52L / 58L ajustables",
+      "materialSpec": "Polipropileno de alta resistencia con tapa símil carbono",
+      "mountSpec": "Parrilla estándar Shad D1B48PA incluida",
+      "waterproofSpec": "Junta de estanqueidad en marco",
+      "priceRange": "230€ - 280€",
+      "keySpecs": [
+        "Volumen regulable en tres alturas mediante pestaña interior",
+        "Capacidad para dos cascos trail o modulares en posición 58L",
+        "Carga máxima homologada de 10 kg"
+      ],
+      "pros": [
+        "Evita circular con un cajón gigante cuando vas vacío entre semana",
+        "Parrilla de montaje incluida en la caja"
+      ],
+      "cons": [
+        "Requiere fijación específica Shad Top Master para cada modelo de moto",
+        "En posición de 58L aumenta el perfil frente al viento"
+      ],
+      "analysis": "El Shad SH58X Expandable resuelve la duda entre un baúl compacto urbano y uno grande para viajar acompañado. En 46 litros mantiene una altura discreta para un casco y mochila; al desplegarlo a 58 litros aloja dos cascos modulares o trail con visera.",
+      "queryES": "Shad SH58X Expandable baul moto",
+      "queryUS": "Shad SH58X Expandable top case"
+    },
+    {
+      "name": "Givi B32N Bold",
+      "badge": "Compacto urbano ligero",
+      "bestFor": "Desplazamientos diarios en scooter o moto ligera con un solo casco",
+      "category": "Baúl trasero compacto",
+      "capacitySpec": "32 litros",
+      "materialSpec": "Tecnopolímero resistente a impactos y rayos UV",
+      "mountSpec": "Monolock (parrilla universal incluida)",
+      "waterproofSpec": "Sellado básico frente a lluvia en marcha",
+      "priceRange": "85€ - 110€",
+      "keySpecs": [
+        "Geometría cuadrada que aprovecha mejor los 32 litros",
+        "Cierre automático por presión sin necesidad de llave para cerrar",
+        "Peso muy reducido para no sobrecargar colines estrechos"
+      ],
+      "pros": [
+        "No sobresale del ancho de la moto al filtrar entre coches",
+        "Precio contenido con parrilla universal incluida"
+      ],
+      "cons": [
+        "Carga máxima limitada a 3 kg por sistema Monolock",
+        "Cascos trail con visera muy larga pueden tocar la tapa"
+      ],
+      "analysis": "El Givi B32N Bold demuestra que los litros geométricos importan tanto como la cifra nominal. Al tener líneas rectas en lugar de formas muy redondeadas, permite guardar un casco modular o integral voluminoso y deja huecos en las esquinas para la pinza de freno y los guantes, manteniendo intacta la agilidad en ciudad.",
+      "queryES": "Givi B32N Bold baul",
+      "queryUS": "Givi B32N Bold top case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-litros-y-geometria",
+      "heading": "Por qué no todos los litros caben igual: geometría frente a volumen",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al elegir un baúl trasero es fijarse únicamente en el número de litros anunciado. Un baúl de 37 litros con diseño deportivo y tapa muy inclinada puede ser incapaz de cerrar sobre un casco modular de talla XL, mientras que una caja cuadrada de 32 litros lo aloja sin rozar el acolchado.",
+        "La clave está en la altura útil interior y en la forma de la base. Los cascos modernos con homologación ECE 22.06 han aumentado ligeramente el grosor de la calota respecto a modelos antiguos. Si además llevas un intercomunicador Bluetooth fijado en el lateral izquierdo, necesitas al menos 2 o 3 centímetros extra de holgura lateral para no golpear la carcasa al bajar la tapa."
+      ],
+      "bullets": [
+        "Mide la altura de tu casco desde la base hasta la coronilla (o hasta la visera si es trail) antes de comprar.",
+        "Los baúles de líneas cúbicas aprovechan mucho mejor el espacio útil que los redondeados.",
+        "Comprueba si el fondo del baúl incluye alfombrilla de goma, ya que protege la laca del casco frente a vibraciones."
+      ]
+    },
+    {
+      "id": "tamano-segun-uso-y-casco",
+      "heading": "Qué capacidad elegir según tu rutina: 32L, 42L, 48L o 58L",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas la moto principalmente para ir a trabajar o moverte por ciudad y viajas solo, el rango de 32 a 40 litros es el más equilibrado. Un baúl de 32 a 34 litros guarda un casco integral estándar y deja la estética del colín limpia, sin generar efecto vela en autovía ni dificultar los giros en parado.",
+        "Cuando necesitas meter un portátil de 15 pulgadas en su funda junto con el casco, o usas un casco trail con visera prominente, conviene subir al escalón de 42 a 45 litros. Por encima de esa cifra entramos en el territorio de los dos cascos: un 48 litros sirve para dos integrales compactos, pero si tú y tu acompañante usáis cascos modulares o tallas L/XL, la opción segura empieza en los 55 a 58 litros."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si dudas entre dos tamaños para viajar acompañado, elige siempre el superior o un modelo extensible. Forzar la tapa de un baúl de 47 litros sobre dos cascos acaba rompiendo las bisagras o rayando las pantallas."
+      }
+    },
+    {
+      "id": "impacto-aerodinamico-y-peso",
+      "heading": "Cómo afecta el tamaño del baúl a la conducción y al viento",
+      "level": 2,
+      "paragraphs": [
+        "Cada litro extra añade superficie frontal y peso por detrás del eje trasero. Un baúl grande de 58 litros vacío ya pesa entre 4,5 y 7 kilos según sea de polipropileno o de aluminio. Sumado al peso del soporte metálico, ese brazo de palanca tiende a aligerar el tren delantero a velocidades de autopista y hace más sensible la moto al viento lateral.",
+        "En motos de baja cilindrada (125cc o 250cc) o scooters ligeros de rueda pequeña, montar un baúl enorme de 58 litros suele traducirse en vibraciones en el manillar al soltar gas y en una pérdida notable de velocidad punta con viento en contra. En esos casos es preferible limitar el volumen a 32–40 litros y usar una bolsa sobredepósito si hace falta capacidad puntual."
+      ]
+    },
+    {
+      "id": "normativa-y-anchura-colin",
+      "heading": "Límites legales de anchura y visibilidad de luces en carretera",
+      "level": 3,
+      "paragraphs": [
+        "En España y el resto de la Unión Europea, cualquier baúl trasero debe respetar las dimensiones máximas homologadas del vehículo y no superar los 50 centímetros hacia cada lado desde el eje longitudinal de la moto (100 cm de anchura total). Aunque la mayoría de top cases miden entre 45 y 60 cm de ancho y quedan por dentro del manillar, los modelos de aluminio de 58 litros son muy anchos y en motos estrechas conviene comprobar que no tapan el ángulo de visión de los intermitentes traseros."
+      ]
+    },
+    {
+      "id": "errores-comunes-carga",
+      "heading": "Errores frecuentes al calcular la capacidad y cargar el baúl",
+      "level": 3,
+      "paragraphs": [
+        "Muchos motoristas compran un baúl gigante de 55 litros pensando en llenarlo de botellas de agua, herramientas pesadas o candados en U. El volumen en litros indica espacio, no resistencia estructural: superar los 3 kg en parrillas ligeras o los 10 kg en parrillas reforzadas multiplica el riesgo de fisurar el subchasis al pasar por un bache fuerte. El baúl trasero está pensado para objetos voluminosos pero ligeros, como cascos, ropa de agua y chaquetas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe un casco integral talla XL en un baúl de 32 litros?",
+      "answer": "En la mayoría de baúles de 32 litros con forma cuadrada sí cabe un integral XL de calota estándar, pero si tu casco tiene alerón trasero deportivo muy largo o intercomunicador grande, conviene probarlo o subir a 37–40 litros."
+    },
+    {
+      "question": "¿Qué tamaño de baúl necesito para meter una mochila con portátil de 15 pulgadas?",
+      "answer": "Necesitarás al menos 42 a 45 litros con base rectangular. En baúles de 32 a 37 litros las esquinas redondeadas suelen impedir que el portátil entre plano sin doblar la mochila."
+    },
+    {
+      "question": "¿Se nota mucho la diferencia de consumo de gasolina entre un baúl de 32L y uno de 58L?",
+      "answer": "En ciudad es inapreciable, pero en autovía a 120 km/h un baúl ancho de 58 litros añade resistencia aerodinámica y puede incrementar el consumo entre 0,3 y 0,6 litros cada 100 kilómetros respecto a circular sin baúl."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baules-moto-dos-cascos-integrales",
+    "mejores-baules-traseros-moto-calidad-precio",
+    "shad-sh58x-expandable-analisis-opiniones",
+    "givi-trekker-outback-evo-58-analisis-opiniones",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

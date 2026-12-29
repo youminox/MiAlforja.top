@@ -1,0 +1,247 @@
+{
+  "id": 146,
+  "slug": "cuanto-aumenta-consumo-gasolina-maletas-laterales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Cuánto Aumenta el Consumo de Gasolina y Cae la Aerodinámica con Maletas",
+  "metaDescription": "Guía práctica sobre cuanto consume moto con maletas laterales: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "cuanto consume moto con maletas laterales",
+  "secondaryKeywords": [
+    "cuanto consume moto con maletas laterales",
+    "shad sh23",
+    "shad sh36",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre cuanto consume moto con maletas laterales",
+  "amazonBrandsModels": [
+    "Shad SH23",
+    "Shad SH36"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "46 a 72 litros (pareja lateral)",
+    "material": "Polipropileno reforzado / ABS aerodinámico",
+    "mountSystem": "Shad 3P System integrado",
+    "waterproofRating": "Sellado impermeable perimetral",
+    "maxLoadKg": "5 a 10 kg por maleta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "5 min",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar maletas laterales aumenta el consumo de gasolina de una moto entre un 6% y un 15% en autovía a 120 km/h, lo que supone unos 0,3 a 0,8 litros extra cada 100 kilómetros. En carreteras secundarias a 80-90 km/h la penalización apenas supera el 3% o 4%. El impacto real depende más del área frontal expuesta y del perfil de las maletas que del peso que lleves dentro.",
+  "comparisonTable": {
+    "caption": "Impacto aerodinámico y consumo estimado según configuración de maletas a 120 km/h",
+    "headers": [
+      "Configuración",
+      "Anchura total aproximada",
+      "Incremento de consumo",
+      "Estabilidad con viento lateral",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Shad SH23 (23L x 2)",
+        "86 - 92 cm",
+        "+5% a +7% (+0,25 - 0,35 L/100)",
+        "Muy alta, perfil ceñido al colín",
+        "190€ - 230€"
+      ],
+      [
+        "Shad SH36 (36L x 2)",
+        "96 - 102 cm",
+        "+8% a +11% (+0,40 - 0,55 L/100)",
+        "Alta, diseño curvo envolvente",
+        "320€ - 375€"
+      ],
+      [
+        "Maletas aluminio cuadradas (45L x 2)",
+        "102 - 110 cm",
+        "+12% a +16% (+0,60 - 0,85 L/100)",
+        "Media, mayor resistencia frontal",
+        "650€ - 900€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH23",
+      "badge": "Mínimo impacto aerodinámico",
+      "bestFor": "Motos naked, sport-touring y trail ligeras que buscan viajar sin disparar el consumo ni la anchura",
+      "category": "Maletas laterales compactas",
+      "capacitySpec": "23 litros por maleta (46L totales)",
+      "materialSpec": "Polipropileno de alta resistencia con tapa en aluminio o negro",
+      "mountSpec": "Sistema 3P de Shad (fijación ligera sin marco rectangular)",
+      "waterproofSpec": "Junta perimetral estanca contra lluvia intensa",
+      "priceRange": "190€ - 230€",
+      "keySpecs": [
+        "Anchura muy contenida que queda casi a ras del manillar en la mayoría de motos",
+        "Apertura superior rápida ideal para sacar chubasquero o herramientas sin volcar carga",
+        "Peso en vacío muy bajo que no lastra la respuesta del motor en adelantamientos",
+        "Compatibilidad directa con el discreto herraje 3P System"
+      ],
+      "pros": [
+        "Apenas penaliza el consumo por debajo de 110 km/h",
+        "Permite filtrar tráfico urbano con mucha mayor soltura que las maletas grandes"
+      ],
+      "cons": [
+        "No cabe un casco integral en su interior",
+        "Capacidad justa para viajes de más de cinco días sin baúl trasero"
+      ],
+      "analysis": "Las Shad SH23 son la referencia cuando quieres mantener casi intacta la autonomía de tu depósito. Al tener un perfil estrecho y líneas redondeadas, rompen el aire con mucha menos turbulencia trasera que unas cajas cuadradas, reduciendo la fatiga del piloto en autovía.",
+      "queryES": "Shad SH23 maletas laterales",
+      "queryUS": "Shad SH23 side cases"
+    },
+    {
+      "name": "Shad SH36",
+      "badge": "Equilibrio entre capacidad y flujo de aire",
+      "bestFor": "Rutas largas con pasajero donde necesitas guardar dos cascos integrales sin montar cajas metálicas anchas",
+      "category": "Maletas laterales rígidas",
+      "capacitySpec": "36 litros por maleta (72L totales)",
+      "materialSpec": "Polipropileno reforzado ligero de diseño aerodinámico",
+      "mountSpec": "Fijación lateral Shad 3P System",
+      "waterproofSpec": "Cierre hermético con goma perimetral",
+      "priceRange": "320€ - 375€",
+      "keySpecs": [
+        "Forma curva integrada que aprovecha el hueco tras las estriberas del pasajero",
+        "Cabida real para un casco integral XXL en cada maleta",
+        "Peso contenido de 3,6 kg por unidad frente a los más de 5 kg del aluminio",
+        "Bandeja interna y correas elásticas para evitar desplazamientos de masa"
+      ],
+      "pros": [
+        "Menor resistencia al avance que cualquier maleta rectangular de aluminio de 37L",
+        "Buena estabilidad a velocidad de crucero sostenida en autopista"
+      ],
+      "cons": [
+        "Los herrajes 3P específicos del modelo de moto se venden por separado",
+        "El volumen extra sigue añadiendo entre 0,4 y 0,6 L/100 km a 120 km/h"
+      ],
+      "analysis": "Si necesitas capacidad para viajar varios días y te preocupa cuánto consume tu moto con maletas laterales, las Shad SH36 logran un compromiso muy afinado. Su trasera biselada suaviza el vacío aerodinámico que se forma detrás del colín.",
+      "queryES": "Shad SH36 maletas laterales",
+      "queryUS": "Shad SH36 side cases"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sube-el-consumo",
+      "heading": "Por qué las maletas laterales disparan el consumo más que el peso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos motoristas piensan que el aumento de gasto en gasolina se debe a los 15 o 20 kilos que suman maletas y equipaje. En llano y a velocidad constante, el peso extra apenas influye en unas décimas porcentuales; el verdadero culpable es la resistencia aerodinámica (Cx multiplicado por el área frontal).",
+        "Al añadir dos volúmenes a los lados del colín, ensanchas la silueta de la moto por fuera de la estela protectora de tus piernas y del carenado. Además, la parte trasera plana de muchas maletas genera una zona de baja presión que literalmente succiona la moto hacia atrás y obliga al motor a abrir más mariposa para mantener el mismo crucero."
+      ],
+      "bullets": [
+        "A 90 km/h la resistencia del aire es moderada y el gasto extra ronda el 3% al 5%.",
+        "A 120 km/h la fuerza aerodinámica casi se duplica respecto a 90 km/h, llevando el sobrecoste al 8% - 15%.",
+        "A 140 km/h con maletas anchas de aluminio el consumo puede subir por encima del 20%."
+      ]
+    },
+    {
+      "id": "comparativa-por-velocidad-y-cilindrada",
+      "heading": "Diferencia real según velocidad de crucero y cilindrada de la moto",
+      "level": 2,
+      "paragraphs": [
+        "No todas las motos encajan igual el golpe aerodinámico. Una maxi-trail de 1.200 cc con motor bicilíndrico de gran par apenas cambia de marcha y mantiene consumos de 5,4 a 6,1 L/100 km. En cambio, una moto de 300 a 500 cc o una naked de media cilindrada tiene que girar más alta de vueltas para vencer el muro de aire, disparando el porcentaje de incremento.",
+        "Si viajas en una moto con depósito pequeño de 12 a 14 litros, ese 12% adicional recorta tu autonomía útil entre 25 y 40 kilómetros por repostaje, un dato clave cuando cruzas zonas de montaña o tramos con gasolineras espaciadas."
+      ],
+      "table": {
+        "caption": "Gasto adicional estimado por tipo de moto con maletas laterales de 36L",
+        "headers": [
+          "Tipo de moto",
+          "Consumo sin maletas (120 km/h)",
+          "Consumo con maletas (120 km/h)",
+          "Pérdida de autonomía (depósito 16L)"
+        ],
+        "rows": [
+          [
+            "Trail media 650-800 cc",
+            "4,6 L/100 km",
+            "5,1 - 5,3 L/100 km",
+            "-35 km aprox."
+          ],
+          [
+            "Maxi-trail 1200-1300 cc",
+            "5,5 L/100 km",
+            "6,0 - 6,2 L/100 km",
+            "-28 km aprox."
+          ],
+          [
+            "Naked 500-700 cc",
+            "4,3 L/100 km",
+            "4,9 - 5,1 L/100 km",
+            "-42 km aprox."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "baul-vs-maletas-laterales",
+      "heading": "Baúl trasero frente a maletas laterales: qué frena más el aire",
+      "level": 3,
+      "paragraphs": [
+        "En pruebas reales en carretera, un baúl trasero (top case) colocado justo detrás de la espalda del piloto aprovecha el rebufo del torso y suele penalizar algo menos el consumo que dos maletas laterales anchas, aunque empeora más la estabilidad lateral cuando adelantas a un camión.",
+        "Si viajas solo y te basta con 40 a 50 litros, llevar únicamente un rulo estanco longitudinal sobre el asiento del pasajero o un baúl centrado es la opción más eficiente para el bolsillo. Las maletas laterales compensan cuando necesitas volumen extra, centro de gravedad bajo o viajas con acompañante."
+      ],
+      "callout": {
+        "label": "Dato técnico de conducción",
+        "text": "Cuando el viento de cara supera los 30 km/h, rodar a 120 km/h equivale aerodinámicamente a circular a 150 km/h. Bajar el crucero a 105-110 km/h devuelve casi toda la autonomía perdida sin alargar apenas el tiempo de etapa."
+      }
+    },
+    {
+      "id": "normativa-y-limites-velocidad",
+      "heading": "Límites de velocidad recomendados por los fabricantes y seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Shad como Givi o SW-Motech graban en el interior de sus maletas una velocidad máxima recomendada de 120 o 130 km/h. No significa que el soporte vaya a partirse a 135 km/h, sino que a partir de ese umbral las turbulencias de cola pueden inducir un ligero cabeceo o shimmy en el manillar si la suspensión trasera va blanda.",
+        "En España y en la mayoría de países de Latinoamérica, la normativa exige además que la carga no tape la matrícula ni los intermitentes y que no sobresalga lateralmente más de lo homologado por el conjunto de herrajes (generalmente 50 cm por cada lado desde el eje longitudinal, sin superar los 100-110 cm de anchura total)."
+      ],
+      "bullets": [
+        "Comprueba la presión del neumático trasero en frío antes de salir: un neumático bajo aumenta la resistencia a la rodadura y el consumo.",
+        "Sube la precarga del amortiguador trasero para que el morro no se levante y entre menos aire bajo el cárter."
+      ]
+    },
+    {
+      "id": "trucos-para-ahorrar-gasolina",
+      "heading": "Cómo reducir el sobrecoste de gasolina sin renunciar a equipaje",
+      "level": 2,
+      "paragraphs": [
+        "Pequeños ajustes en la forma de cargar la moto marcan una diferencia medible al final de un viaje de 3.000 kilómetros. El primer paso es desmontar las maletas laterales en cuanto llegas al hotel o si vas a hacer una ruta circular de día sin equipaje: muchos motoristas las dejan puestas vacías por comodidad y regalan medio litro cada cien kilómetros.",
+        "También ayuda evitar atar bolsas blandas por encima de las tapas de las maletas laterales a menos que sea imprescindible, ya que ensanchan todavía más la zona de turbulencia."
+      ],
+      "bullets": [
+        "Elige maletas con frontal biselado o redondeado (como Shad SH23 o SH36) si haces mucha autopista.",
+        "Reparte el peso por igual entre izquierda y derecha para no tener que corregir la trayectoria constantemente.",
+        "Mantén una velocidad constante sin acelerones bruscos al salir de peajes o rotondas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Aumentan más el consumo las maletas de aluminio que las de plástico ABS?",
+      "answer": "Sí. Aunque la diferencia de peso entre un juego de plástico y uno de aluminio sea de solo 3 a 5 kilos, las maletas de aluminio suelen tener formas prismáticas con aristas rectas que generan mayor resistencia frontal y más turbulencia trasera que las maletas de ABS curvas."
+    },
+    {
+      "question": "¿Se nota aumento de consumo si llevo las maletas puestas pero vacías?",
+      "answer": "Sí, prácticamente el mismo que si fueran llenas en carretera llana. Al ser un problema de aerodinámica y superficie frontal expuesta al viento, llevar las maletas vacías sigue penalizando entre un 6% y un 12% a velocidad de autovía."
+    },
+    {
+      "question": "¿Qué consume menos: dos maletas laterales o un baúl trasero grande?",
+      "answer": "A igual volumen aproximado, un baúl trasero o una bolsa de sillín colocada justo detrás de la espalda del piloto suele consumir ligeramente menos gasolina porque queda parcialmente resguardado por el rebufo del cuerpo, aunque eleva más el centro de gravedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

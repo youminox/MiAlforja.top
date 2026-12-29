@@ -1,0 +1,235 @@
+{
+  "id": 88,
+  "slug": "ajustar-precarga-amortiguador-presion-neumaticos-moto-cargada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equipaje-por-moto-rutas",
+  "title": "Cómo Ajustar Precarga del Amortiguador y Presión de Neumáticos con Equipaje",
+  "metaDescription": "Guía práctica sobre ajustar suspension presion ruedas moto cargada: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de.",
+  "primaryKeyword": "ajustar suspension presion ruedas moto cargada",
+  "secondaryKeywords": [
+    "ajustar suspension presion ruedas moto cargada",
+    "shad sh36",
+    "sw-motech trax adv",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre ajustar suspension presion ruedas moto cargada",
+  "amazonBrandsModels": [
+    "Shad SH36",
+    "SW-Motech TRAX ADV"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "72 a 120 litros (kit completo)",
+    "material": "ABS / Aluminio 1,5 mm",
+    "mountSystem": "3P System / EVO PRO lateral",
+    "waterproofRating": "Estanco IPX5 / IPX6",
+    "maxLoadKg": "10 kg por maleta lateral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min",
+  "wordCount": 1289,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando viajas con maletas laterales, baúl y pasajero, debes aumentar la precarga del amortiguador trasero para recuperar la altura original del colín (entre un 25% y un 30% de hundimiento o SAG) y ajustar la presión de los neumáticos en frío según la tabla de carga máxima del fabricante, habitualmente en torno a 2,5 bar delante y 2,9 bar detrás en motos de turismo y trail.",
+  "comparisonTable": {
+    "caption": "Peso añadido de los kits de equipaje y su impacto en la suspensión",
+    "headers": [
+      "Equipaje de referencia",
+      "Peso en vacío",
+      "Carga típica real",
+      "Ajuste recomendado",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Shad SH36 (pareja lateral)",
+        "7,2 kg (3,6 kg c/u)",
+        "10 - 16 kg totales",
+        "+3 a +5 clics precarga trasera",
+        "320€ - 375€"
+      ],
+      [
+        "SW-Motech TRAX ADV (pareja)",
+        "10,5 kg aprox. + herraje",
+        "15 - 22 kg totales",
+        "+6 a +10 clics o pomo al 60-80%",
+        "780€ - 890€"
+      ],
+      [
+        "Kit 3 maletas + pasajero",
+        "16 - 20 kg en herrajes/cajas",
+        "+95 a +120 kg totales",
+        "Precarga al 90-100% + presión máx.",
+        "900€ - 1.400€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shad SH36",
+      "badge": "Maletas ligeras para menos rebote",
+      "bestFor": "Naked, sport-touring y trail asfálticas que buscan gran capacidad sin castigar en exceso el amortiguador trasero",
+      "category": "Maletas laterales rígidas",
+      "capacitySpec": "36 litros por maleta (72L totales)",
+      "materialSpec": "Polipropileno reforzado ligero de alta resistencia",
+      "mountSpec": "Fijación lateral Shad 3P System integrada",
+      "waterproofSpec": "Sellado impermeable perimetral",
+      "priceRange": "320€ - 375€",
+      "keySpecs": [
+        "Peso muy contenido de unos 3,6 kg por maleta en vacío",
+        "Anclaje 3P discreto con menor peso de herrajes que los marcos tubulares clásicos",
+        "Cabida para un casco integral XXL en cada lateral",
+        "Bandeja interna con correas elásticas para inmovilizar la carga"
+      ],
+      "pros": [
+        "Restan menos recorrido útil de suspensión que unas maletas metálicas pesadas",
+        "Centro de gravedad bajo que mantiene la agilidad en puertos de montaña"
+      ],
+      "cons": [
+        "Los herrajes 3P específicos de cada moto se compran aparte",
+        "Menos resistentes a caídas en pistas de piedra que el aluminio"
+      ],
+      "analysis": "Al hablar de suspensiones cargadas, cada kilo suspendido detrás del eje trasero cuenta. Las Shad SH36 pesan bastante menos en vacío que un juego de aluminio con marco rectangular, lo que permite viajar con menos precarga extrema y conservar mejor el tacto del tren delantero.",
+      "queryES": "Shad SH36 maletas laterales",
+      "queryUS": "Shad SH36 side cases"
+    },
+    {
+      "name": "SW-Motech TRAX ADV",
+      "badge": "Aluminio robusto de gran carga",
+      "bestFor": "Motos trail y maxi-trail preparadas para viajes largos con pasajero y carga exigente",
+      "category": "Maletas laterales de aluminio",
+      "capacitySpec": "37L + 45L (82L totales)",
+      "materialSpec": "Aluminio de 1,5 mm estampado y soldado con esquinas de poliamida",
+      "mountSpec": "Soportes desmontables PRO con cierre rápido Quick-Lock",
+      "waterproofSpec": "Estanqueidad probada con junta reemplazable",
+      "priceRange": "780€ - 890€",
+      "keySpecs": [
+        "Construcción rígida para soportar carga elevada en carreteras rotas",
+        "Esquinas reforzadas contra impactos y deslizamientos",
+        "Puntos de amarre en la tapa para sujetar bolsas adicionales",
+        "Soportes PRO desmontables en segundos al llegar a destino"
+      ],
+      "pros": [
+        "Rigidez estructural total aunque lleves 10 kg en cada maleta",
+        "Permiten abrir la tapa hacia arriba sin que caiga el equipaje"
+      ],
+      "cons": [
+        "Mayor peso total del conjunto (maletas + herraje), exigiendo subir bien la precarga",
+        "Inversión elevada al sumar soportes y bombines"
+      ],
+      "analysis": "Si montas unas SW-Motech TRAX ADV cargadas para dos semanas de viaje, estás añadiendo fácilmente entre 25 y 30 kilos entre aluminio, soportes y equipaje. En ese escenario, ajustar la precarga del amortiguador y revisar la presión trasera en frío deja de ser opcional para mantener la seguridad en frenada y curva.",
+      "queryES": "SW-Motech TRAX ADV maletas",
+      "queryUS": "SW-Motech TRAX ADV panniers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-pasa-si-no-ajustas-suspension",
+      "heading": "Qué ocurre en la moto cuando cargas maletas sin tocar la precarga",
+      "level": 2,
+      "paragraphs": [
+        "Al añadir 20 o 30 kilos de equipaje sobre el colín, el amortiguador trasero se comprime más de lo normal. Eso hunde la parte trasera de la moto, abre el ángulo de lanzamiento de la horquilla delantera y deja la rueda frontal con menos peso apoyado sobre el asfalto.",
+        "El resultado en carretera es claro: la dirección se vuelve imprecisa y flotante en curvas rápidas, la moto tiende a abrir la trayectoria al acelerar y el haz de luz del faro apunta demasiado alto, deslumbrando a los coches que vienen de frente."
+      ],
+      "bullets": [
+        "El amortiguador trabaja en la parte final de su recorrido y hace topes secos en juntas de dilatación o badenes.",
+        "La distancia de frenado aumenta porque el neumático delantero pierde adherencia inicial."
+      ]
+    },
+    {
+      "id": "como-ajustar-precarga-paso-a-paso",
+      "heading": "Cómo ajustar la precarga trasera paso a paso antes de salir",
+      "level": 2,
+      "paragraphs": [
+        "La precarga no endurece el muelle; lo que hace es comprimirlo inicialmente para que, con el peso extra encima, la moto recupere su altura y geometría de serie. Si tu moto lleva pomo hidráulico remoto, gíralo en sentido horario (hacia H o Hard) contando los clics desde tu ajuste habitual en solitario.",
+        "Si el amortiguador lleva tuerca almenada mecánica, usa la llave de gancho de la bolsa de herramientas para girar dos o tres muescas. En motos con suspensión electrónica (ESA, Skyhook, etc.), selecciona el icono de piloto con maletas o dos cascos antes de iniciar la marcha."
+      ],
+      "callout": {
+        "label": "Regla práctica de altura y luces",
+        "text": "Una forma rápida de saber si te has quedado corto de precarga es comprobar el haz de luz contra una pared en el garaje: con las maletas cargadas y tú subido, la línea del faro debe quedar a la misma altura que cuando ibas vacío."
+      }
+    },
+    {
+      "id": "tabla-presiones-neumaticos-cargada",
+      "heading": "Presión de neumáticos con equipaje y medición correcta en frío",
+      "level": 3,
+      "paragraphs": [
+        "Con carga pesada, los flancos del neumático trasero sufren mayor flexión y calentamiento. Rodar con presiones bajas en autovía cargada desgasta la goma de forma prematura y vuelve inestable la moto en cambios de carril."
+      ],
+      "table": {
+        "caption": "Referencia orientativa de presiones en frío (verificar siempre adhesivo del basculante)",
+        "headers": [
+          "Tipo de moto",
+          "Solo sin carga",
+          "Con maletas y/o pasajero"
+        ],
+        "rows": [
+          [
+            "Naked / Sport-Touring media",
+            "2,3 - 2,5 bar del. / 2,5 - 2,7 tras.",
+            "2,5 bar del. / 2,9 bar tras."
+          ],
+          [
+            "Trail asfáltica / Maxi-Trail",
+            "2,4 - 2,5 bar del. / 2,7 - 2,9 tras.",
+            "2,5 bar del. / 2,9 bar tras."
+          ],
+          [
+            "Gran Turismo pesada",
+            "2,5 bar del. / 2,9 bar tras.",
+            "2,5 - 2,6 bar del. / 2,9 - 3,0 bar tras."
+          ],
+          [
+            "Trail ligera (uso mixto)",
+            "2,0 - 2,2 bar del. / 2,2 - 2,4 tras.",
+            "2,3 bar del. / 2,6 - 2,8 bar tras."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-hidraulico-extension",
+      "heading": "El ajuste olvidado: cerrar un poco el hidráulico de extensión",
+      "level": 2,
+      "paragraphs": [
+        "Si tu amortiguador permite regular el rebote o extensión (un pequeño tornillo en la base marcado con S y H), ciérralo un cuarto o media vuelta hacia H cuando subas mucho la precarga. Con más peso y el muelle más comprimido, el amortiguador tiende a rebotar hacia arriba tras cada bache si no frenas el retorno hidráulico."
+      ]
+    },
+    {
+      "id": "reparto-de-pesos-en-maletas",
+      "heading": "Cómo repartir el peso dentro de las maletas para ayudar al chasis",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la suspensión bien reglada, la distribución interna importa. Mete herramientas, agua, cadenas o calzado en la parte inferior y delantera de las maletas laterales, equilibrando ambos lados para que la moto no tire hacia una mano al soltar brevemente el gas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo subir también la presión del neumático delantero al llevar maletas?",
+      "answer": "En la mayoría de motos de carretera y trail, el fabricante ya fija 2,5 bar delante tanto solo como cargado, o pide subir apenas 0,1 bar. El gran cambio se produce detrás, pasando a 2,9 bar en casi todas las motos de más de 600 cc."
+    },
+    {
+      "question": "¿Qué pasa si vuelvo de viaje, quito las maletas y dejo la precarga al máximo?",
+      "answer": "La moto quedará demasiado alta de atrás, la dirección se volverá muy nerviosa y perderás tracción trasera en baches al ir vacío. Acuérdate de volver a tu marca original al descargar el equipaje."
+    },
+    {
+      "question": "¿Es mejor subir la presión con los neumáticos calientes después de rodar?",
+      "answer": "No. La presión debe medirse siempre en frío (antes de rodar o tras menos de 2 km a ritmo suave). En caliente la presión sube entre 0,2 y 0,4 bar por temperatura, por lo que deshinchar en caliente dejaría la rueda floja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-equipaje-viajar-en-moto",
+    "mejores-accesorios-imprescindibles-mototurismo",
+    "equipaje-accesorios-rockbros-moto-amazon",
+    "equipaje-moto-touratech-puig-alternativas",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

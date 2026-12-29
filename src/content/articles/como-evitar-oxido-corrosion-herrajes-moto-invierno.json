@@ -1,0 +1,235 @@
+{
+  "id": 134,
+  "slug": "como-evitar-oxido-corrosion-herrajes-moto-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Cómo Prevenir el Óxido en Soportes Metálicos Tras Rutas de Lluvia y Sal",
+  "metaDescription": "Guía práctica sobre evitar oxido soportes maletas moto sal: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "evitar oxido soportes maletas moto sal",
+  "secondaryKeywords": [
+    "evitar oxido soportes maletas moto sal",
+    "wd-40 especialista",
+    "shad 4p system",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre evitar oxido soportes maletas moto sal",
+  "amazonBrandsModels": [
+    "WD-40 Especialista",
+    "Shad 4P System"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Mantenimiento herrajes laterales y parrillas",
+    "material": "Acero pintado al polvo + Inox",
+    "mountSystem": "Tornillería M6 / M8 y cierres rápidos",
+    "waterproofRating": "Protección hidrofóbica y anticorrosiva",
+    "maxLoadKg": "Conserva integridad estructural 10-20 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar el óxido en los soportes metálicos de maletas tras rodar con lluvia y sal de carretera, lava la zaga con abundante agua fría a baja presión nada más terminar la ruta (nunca agua caliente, que acelera la reacción salina), seca las soldaduras y aplica un protector anticorrosivo de cera seca o silicona en roscas, bisagras y puntos donde la pintura al polvo haya saltado por vibraciones o roces.",
+  "comparisonTable": {
+    "caption": "Comparativa de protectores anticorrosivos para herrajes de moto",
+    "headers": [
+      "Producto",
+      "Tipo de película",
+      "Duración frente a lluvia",
+      "Zona recomendada"
+    ],
+    "rows": [
+      [
+        "WD-40 Especialista Protector de Silicona / Cera",
+        "Película seca hidrofóbica",
+        "Alta (semanas de ruta)",
+        "Tubos, soldaduras y partes pintadas"
+      ],
+      [
+        "Spray anticorrosivo tipo ACF-50 / XCP",
+        "Película fina dieléctrica",
+        "Muy alta (invierno completo)",
+        "Roscas, arandelas y uniones al chasis"
+      ],
+      [
+        "WD-40 Multi-Uso estándar",
+        "Aceite ligero desplazador de agua",
+        "Baja (se lava en 1-2 días de lluvia)",
+        "Solo secado rápido tras lavar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD-40 Especialista",
+      "badge": "Protección seca duradera",
+      "bestFor": "Proteger soldaduras, cierres y tornillería frente a humedad invernal sin atraer polvo",
+      "category": "Mantenimiento y protección anticorrosiva",
+      "capacitySpec": "Spray 400 ml con cánula doble acción",
+      "materialSpec": "Fórmula hidrofóbica con silicona / PTFE según variante",
+      "mountSpec": "Aplicación directa en aerosol sobre metal limpio",
+      "waterproofSpec": "Desplaza humedad y repele salpicaduras salinas",
+      "priceRange": "9€ - 14€",
+      "keySpecs": [
+        "No ataca gomas de silentblocks ni plásticos de parrillas",
+        "Deja una capa menos pegajosa que el aceite multiusos clásico",
+        "Cánula fina para llegar al interior de cerraduras y muelles de anclaje",
+        "Resiste rangos térmicos de -35°C a +200°C"
+      ],
+      "pros": [
+        "Fácil de encontrar y aplicar en cinco minutos tras el lavado",
+        "Evita que los bombines de las maletas se bloqueen por sulfatación"
+      ],
+      "cons": [
+        "Debe reaplicarse tras lavados con jabón desengrasante",
+        "Evitar pulverizar cerca de los discos o pastillas de freno trasero"
+      ],
+      "analysis": "La gama WD-40 Especialista (especialmente su lubricante de silicona o PTFE seco) supera al WD-40 azul clásico en mantenimiento de herrajes porque no se evapora tan rápido ni forma una pasta abrasiva con la arena de la carretera. Aplicado en las cabezas de los tornillos y en los tetones de enganche, mantiene el cierre suave todo el invierno.",
+      "queryES": "WD-40 Especialista silicona protector",
+      "queryUS": "WD-40 Specialist silicone lubricant"
+    },
+    {
+      "name": "Shad 4P System",
+      "badge": "Herraje acero con pintura alta resistencia",
+      "bestFor": "Motoristas que ruedan todo el año y necesitan bastidores robustos fáciles de mantener",
+      "category": "Soporte lateral para maletas",
+      "capacitySpec": "Tubular de 20 mm de diámetro",
+      "materialSpec": "Acero estructural con recubrimiento de pintura en polvo",
+      "mountSpec": "Fijación en 4 puntos al subchasis + barra transversal",
+      "waterproofSpec": "Acabado electrostático resistente a la intemperie",
+      "priceRange": "175€ - 230€",
+      "keySpecs": [
+        "Tubo de acero de 20 mm de espesor, el más grueso del segmento touring",
+        "Tratamiento superficial en pintura polvo negro mate de alta adherencia",
+        "Compatible con maletas laterales Terra de aluminio y SH35/SH36",
+        "Tornillería de montaje incluida con casquillos distanciadores"
+      ],
+      "pros": [
+        "Menor tendencia a microfisuras en soldaduras bajo carga elevada",
+        "Tapones plásticos en extremos de tubo para evitar entrada de agua interna"
+      ],
+      "cons": [
+        "Si un golpe de piedra salta la pintura, el acero base requiere retoque inmediato",
+        "Peso superior frente a sistemas mínimos sin barra trasera"
+      ],
+      "analysis": "El Shad 4P System demuestra por qué el grosor del tubo y la calidad del recubrimiento en polvo marcan la diferencia en invierno. Aun así, ningún herraje de acero es inmune a la sal si la maleta roza continuamente los puntos de apoyo o si falta un tapón plástico en los extremos del tubo.",
+      "queryES": "Shad 4P System soporte maletas",
+      "queryUS": "Shad 4P System side case fitting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sal-destruye-herrajes",
+      "heading": "Por qué la sal de carretera ataca primero soldaduras y roscas",
+      "level": 2,
+      "paragraphs": [
+        "En invierno, el cloruro sódico y el cloruro cálcico que esparcen los quitanieves se mezclan con el agua pulverizada por la rueda trasera y forman una niebla salina conductora. Esa película penetra justo donde la maleta apoya sobre el herraje, en las soldaduras de las pletinas y en las roscas de fijación al subchasis.",
+        "Cada vez que colocas o quitas una maleta con algo de arena pegada, se producen micro-arañazos en la pintura al polvo del soporte. En cuanto el acero queda al aire en presencia de sal, la corrosión avanza por debajo de la pintura levantándola en forma de burbujas."
+      ],
+      "bullets": [
+        "Las cabezas de tornillos Allen acumulan agua salada en su hueco hexagonal.",
+        "La unión entre tornillos de acero inoxidable y herrajes de acero al carbono acelera el deterioro si no hay grasa aislante.",
+        "Los tubos huecos sin tapones en las puntas se oxidan desde el interior sin que lo veas."
+      ]
+    },
+    {
+      "id": "protocolo-lavado-agua-fria",
+      "heading": "Protocolo de lavado invernal: por qué debes usar agua fría",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llegas helado de una ruta invernal, la tentación es ir directo a un lavadero con agua caliente a presión. Sin embargo, el agua caliente disuelve la sal convirtiéndola en una solución química mucho más reactiva y abre los poros de juntas y recubrimientos.",
+        "Utiliza siempre agua fría abundante y sin excesiva presión para enjuagar primero la parte trasera, el paso de rueda y todo el bastidor de las maletas. Desmonta las maletas para limpiar los tetones de anclaje y las cerraduras, donde se esconde el salitre acumulado."
+      ],
+      "callout": {
+        "label": "Secado obligatorio antes de guardar la moto",
+        "text": "Nunca dejes la moto húmeda tapada con una funda impermeable en el garaje tras rodar sobre sal. El efecto invernadero bajo la lona mantiene la humedad atrapada contra el metal durante días y dispara la oxidación."
+      }
+    },
+    {
+      "id": "proteccion-roscas-pintura-saltada",
+      "heading": "Sellado de roscas, retoque de pintura y protección preventiva",
+      "level": 2,
+      "paragraphs": [
+        "Una vez por temporada —idealmente en noviembre antes de las primeras heladas— desmonta los tornillos principales que sujetan el herraje al subchasis. Limpia las roscas y aplica una fina capa de grasa marina resistente al agua o pasta antigripante antes de volver a dar su par de apriete.",
+        "Revisa los puntos de contacto donde los ganchos de la maleta apoyan sobre el tubo del herraje. Si ves acero brillante a la vista, lija suavemente el borde, limpia con alcohol y aplica esmalte antioxidante negro mate o cinta de poliuretano transparente para frenar el avance del óxido."
+      ],
+      "table": {
+        "caption": "Calendario de mantenimiento preventivo para soportes metálicos",
+        "headers": [
+          "Frecuencia",
+          "Acción recomendada",
+          "Tiempo estimado"
+        ],
+        "rows": [
+          [
+            "Tras cada ruta con sal o lluvia",
+            "Enjuague con agua fría + secado de cierres",
+            "10 minutos"
+          ],
+          [
+            "Cada mes en invierno",
+            "Aplicar protector seco/silicona en bombines y soldaduras",
+            "5 minutos"
+          ],
+          [
+            "Inicio de temporada fría",
+            "Grasa marina en roscas M6/M8 y revisión de tapones",
+            "20 minutos"
+          ],
+          [
+            "Al detectar golpe o roce",
+            "Retoque puntual con pintura antioxidante",
+            "5 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-bombines-cierres-rapidos",
+      "heading": "Cómo evitar que la sal bloquee las cerraduras de las maletas",
+      "level": 2,
+      "paragraphs": [
+        "No hay nada más frustrante que llegar al hotel bajo cero y descubrir que la llave no gira en la maleta porque la sal ha sulfatado las placas internas de latón del bombín. Las cerraduras nunca deben lubricarse con grasa espesa, ya que el polvo se pega y forma un bloque sólido.",
+        "Usa lubricante seco de PTFE o polvo de grafito dentro del bombín y mantén limpias las tapas antipolvo de goma. En los muelles exteriores del mecanismo de liberación rápida (como Monokey o PRO), un toque de protector de silicona mantiene el retorno suave sin manchas."
+      ]
+    },
+    {
+      "id": "recuperar-herraje-con-oxido-superficial",
+      "heading": "Cómo recuperar un soporte que ya tiene puntos de óxido superficial",
+      "level": 2,
+      "paragraphs": [
+        "Si ya han aparecido manchas anaranjadas en las soldaduras de tu soporte, actúa antes de que perforen el espesor del tubo. Frota la zona afectada con un estropajo abrasivo fino o lana de acero 000 empapada en aceite penetrante para eliminar el óxido suelto sin rayar la pintura sana de alrededor.",
+        "Desengrasa el metal limpio con alcohol o limpiador de frenos, aplica una capa de convertidor de óxido si el poro es profundo y remata con pintura en spray negro satinado para metales. Con quince minutos de trabajo alargarás varios años la vida útil del bastidor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El WD-40 normal sirve para proteger los herrajes todo el invierno?",
+      "answer": "El WD-40 Multi-Uso desplaza el agua muy bien justo después de lavar la moto, pero su película es muy fina y se lava con la lluvia en pocos días. Para protección duradera frente a sal es mejor usar un protector específico de silicona, cera anticorrosiva o ACF-50."
+    },
+    {
+      "question": "¿Es malo lavar los soportes con agua a presión en la gasolinera?",
+      "answer": "No es malo si mantienes la lanza a más de 40 cm de distancia y evitas apuntar directamente al interior de los bombines o a los rodamientos de la rueda. Usa siempre el programa de agua fría osmotizada al final."
+    },
+    {
+      "question": "¿Los herrajes de acero inoxidable se oxidan con la sal?",
+      "answer": "El acero inoxidable resiste mucho mejor que el acero pintado, pero no es inmune al salitre acumulado sin oxígeno (corrosión por picadura). También conviene enjuagarlo con agua fría tras rodar por carreteras nevadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

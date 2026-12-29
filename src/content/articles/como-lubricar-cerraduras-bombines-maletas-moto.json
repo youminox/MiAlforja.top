@@ -1,0 +1,253 @@
+{
+  "id": 290,
+  "slug": "como-lubricar-cerraduras-bombines-maletas-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletas-laterales-rigidas",
+  "title": "Cómo Lubricar Cerraduras y Bombines de Maletas (Grafito vs Aceite)",
+  "metaDescription": "Guía práctica sobre como lubricar cerraduras maletas moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "como lubricar cerraduras maletas moto",
+  "secondaryKeywords": [
+    "como lubricar cerraduras maletas moto",
+    "givi sl103",
+    "shad terra tr47",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre como lubricar cerraduras maletas moto",
+  "amazonBrandsModels": [
+    "Givi SL103",
+    "Shad Terra TR47"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Aplicable a baúles y maletas de 25 L a 58 L",
+    "material": "Bombines de latón/aleación con pines de acero",
+    "mountSystem": "Cerraduras Monokey, Security Lock, Terra Lock y TRAX",
+    "waterproofRating": "Protección contra humedad, polvo y salitre",
+    "maxLoadKg": "Mantenimiento preventivo cada 6 meses o 5.000 km"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "5 min",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lubricar cerraduras y bombines de maletas de moto sin atascar los pines internos, debes utilizar lubricante seco de PTFE (teflón) o grafito en polvo, nunca aceite multiusos ni grasa espesa. Los aceites húmedos atrapan el polvo fino de la carretera y el barro, formando una pasta abrasiva que bloquea la llave. Aplica primero un limpiador de contactos sin residuos, deja evaporar y pulveriza lubricante seco cada seis meses.",
+  "comparisonTable": {
+    "caption": "Comparativa de lubricantes para bombines y cerraduras de maletas de moto",
+    "headers": [
+      "Producto",
+      "Tipo de lubricación",
+      "Atracción de polvo",
+      "Resistencia al agua",
+      "Recomendación en moto"
+    ],
+    "rows": [
+      [
+        "Spray seco de PTFE (Teflón)",
+        "Película seca antifricción",
+        "Nula (evapora el disolvente)",
+        "Alta",
+        "Óptimo para todo uso y lluvia"
+      ],
+      [
+        "Grafito en polvo",
+        "Lubricante sólido mineral",
+        "Nula",
+        "Media (puede apelmazarse con humedad extrema)",
+        "Muy bueno en climas secos; no mezclar con aceite"
+      ],
+      [
+        "Aceite multiusos (WD-40 estándar)",
+        "Disolvente + aceite ligero",
+        "Alta tras secarse",
+        "Media-Baja (desplaza agua pero lava la grasa)",
+        "Solo como limpiador de emergencia, nunca como lubricante fijo"
+      ],
+      [
+        "Grasa de litio o vaselina",
+        "Grasa densa",
+        "Muy alta (forma pasta)",
+        "Alta",
+        "Prohibido en el interior del bombín; solo en bisagras externas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Givi SL103",
+      "badge": "Kit de bombines de referencia",
+      "bestFor": "Motoristas que necesitan unificar llave en tres maletas Givi o sustituir bombines atascados por óxido y desgaste",
+      "category": "Kit de 3 bombines Security Lock",
+      "capacitySpec": "Juego completo para 3 maletas (baúl + 2 laterales)",
+      "materialSpec": "Cilindro metálico con pines de precisión y casquillo guía",
+      "mountSpec": "Compatible con maletas Givi Monokey, Trekker Outback y Dolomiti",
+      "waterproofSpec": "Tapa antipolvo integrada en el frontal del bombín",
+      "priceRange": "45€ - 60€",
+      "keySpecs": [
+        "Incluye 3 bombines codificados iguales y 6 llaves (3 principales + 3 de repuesto)",
+        "Sistema Security Lock de alta tolerancia frente a vibraciones",
+        "Sustitución sencilla en 15 minutos con destornillador plano y llave de tubo"
+      ],
+      "pros": [
+        "Permite abrir todo el equipaje con una sola llave",
+        "Mecanismo suave si se mantiene con PTFE seco"
+      ],
+      "cons": [
+        "Las tapas antipolvo de goma pueden endurecerse con el sol tras varios años",
+        "Si se usa aceite espeso, los pines pequeños se quedan pegados en invierno"
+      ],
+      "analysis": "El kit Givi SL103 es la solución más habitual cuando un bombín antiguo se parte o quieres unificar cerraduras. Sus pines internos trabajan con tolerancias ajustadas para evitar que la llave salga en marcha, por lo que mantener el canal limpio de residuos aceitosos alarga su vida útil durante años sin riesgo de partir la llave dentro del cilindro.",
+      "queryES": "Givi SL103 kit bombines cerradura",
+      "queryUS": "Givi SL103 security lock set"
+    },
+    {
+      "name": "Shad Terra TR47",
+      "badge": "Mecanismo Terra Lock integrado",
+      "bestFor": "Viajeros trail que ruedan por pistas de tierra y buscan cerraduras selladas con asa retráctil y cubierta antipolvo",
+      "category": "Maleta lateral de aluminio",
+      "capacitySpec": "47 litros",
+      "materialSpec": "Aleación de aluminio forjado de 1,2 mm + cierre de acero inoxidable AISI 304",
+      "mountSpec": "Sistema 4P System de Shad",
+      "waterproofSpec": "Marco doble con junta de goma estanca y tapa en cerradura",
+      "priceRange": "340€ - 410€",
+      "keySpecs": [
+        "Sistema patentado Terra Lock que integra cerradura y asa de transporte retráctil",
+        "Cubierta protectora superior para evitar entrada directa de barro y polvo",
+        "Cierre de acero inoxidable con apertura y desmontaje desde un único punto"
+      ],
+      "pros": [
+        "Excelente protección física frente a proyecciones de grava y agua",
+        "Mecanismo muy robusto para uso intensivo off-road"
+      ],
+      "cons": [
+        "El conjunto de bisagras articuladas del Terra Lock requiere limpieza periódica tras pistas de barro",
+        "Mayor peso respecto a maletas plásticas equivalentes"
+      ],
+      "analysis": "La Shad Terra TR47 incorpora uno de los mecanismos de cierre más protegidos del mercado gracias a su pestaña antipolvo y a su estructura de acero inoxidable. Aun así, tras rutas con polvo fino o lluvia intensa, conviene soplar el alojamiento de la cerradura y aplicar spray seco de PTFE tanto en el bombín como en el eje retráctil del asa.",
+      "queryES": "Shad Terra TR47 maleta aluminio",
+      "queryUS": "Shad Terra TR47 aluminum side case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atascan-bombines-moto",
+      "heading": "Por qué se atascan los bombines de las maletas de moto",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la cerradura de una puerta doméstica, los bombines de un baúl trasero o de unas maletas laterales viven expuestos a turbulencias aerodinámicas constantes. En la parte trasera de la moto se crea una zona de baja presión que succiona agua pulverizada de la calzada, polvo mineral, restos de goma y salitre invernal directamente hacia la ranura de la llave.",
+        "Cuando el motorista aplica un aceite tradicional como el multiusos clásico para suavizar un giro duro, ese aceite atrapa las partículas en suspensión. En pocas semanas, los pequeños muelles y latones del cilindro quedan recubiertos de una pasta negra que impide que los pines bajen a su altura exacta, provocando que la llave no gire o se doble al hacer fuerza."
+      ],
+      "bullets": [
+        "El lavado a presión con lanza dirige agua y jabón alcalino al interior del cilindro.",
+        "Las vibraciones del motor y del subchasis compactan la suciedad dentro de los muelles.",
+        "Las tapas antipolvo olvidadas o rotas dejan el canal de la llave totalmente expuesto."
+      ]
+    },
+    {
+      "id": "grafito-vs-ptfe-vs-aceite",
+      "heading": "Grafito en polvo frente a spray seco de PTFE y aceite multiusos",
+      "level": 2,
+      "paragraphs": [
+        "La elección del lubricante determina si el bombín durará diez años o quedará inutilizado en una temporada. El spray seco de PTFE (teflón) es hoy la opción más equilibrada para motociclismo: penetra mediante un disolvente volátil que limpia ligeramente el canal, se evapora en segundos y deja una capa seca microscópica que repele el agua sin retener polvo.",
+        "El grafito en polvo funciona muy bien en cerraduras completamente secas y limpias, pero tiene dos inconvenientes importantes en moto: ensucia las manos y los bolsillos a través de la llave, y si entra agua de lluvia o se mezcla con restos de aceite anterior, forma grumos sólidos muy difíciles de extraer sin desmontar el bombín."
+      ],
+      "callout": {
+        "label": "Regla de oro de mantenimiento",
+        "text": "Nunca mezcles grafito en polvo con aceite líquido ni spray lubricante húmedo dentro de la misma cerradura. La combinación de ambos crea un lodo denso que bloquea los pines de latón de forma irreversible."
+      }
+    },
+    {
+      "id": "paso-a-paso-limpieza-lubricacion",
+      "heading": "Proceso paso a paso para limpiar y lubricar sin desmontar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de lubricar cualquier cerradura que ya notes áspera, es imprescindible expulsar la suciedad acumulada. No añadas lubricante encima de grasa vieja o barro seco, porque solo empujarás las partículas hacia el fondo del cilindro donde trabajan los muelles más pequeños.",
+        "Coloca un trapo debajo de la cerradura para no manchar el plástico o el aluminio anodizado de la maleta y sigue esta secuencia de taller:"
+      ],
+      "table": {
+        "caption": "Secuencia de limpieza y lubricación preventiva en 4 pasos",
+        "headers": [
+          "Paso",
+          "Acción",
+          "Producto / Herramienta",
+          "Tiempo de espera"
+        ],
+        "rows": [
+          [
+            "1. Soplado",
+            "Expulsar polvo seco y arena superficial",
+            "Aire comprimido o pera de aire",
+            "Inmediato"
+          ],
+          [
+            "2. Lavado interno",
+            "Disolver aceite viejo y residuos negros",
+            "Limpiador de contactos residuo cero",
+            "2 - 3 minutos (evaporación total)"
+          ],
+          [
+            "3. Lubricación",
+            "Aplicar película antifricción dentro de la ranura",
+            "Spray seco de PTFE (1-2 pulsaciones)",
+            "1 minuto"
+          ],
+          [
+            "4. Asentamiento",
+            "Introducir, girar y limpiar el exceso de la llave",
+            "Llave original + papel absorbente",
+            "Repetir 4 o 5 veces"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bisagras-ganchos-y-juntas-goma",
+      "heading": "Qué partes de la maleta SÍ admiten grasa o silicona",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el bombín exige lubricación seca, el resto del sistema de cierre agradece otros productos específicos. Los pestillos exteriores que enganchan a la parrilla Monokey o a los herrajes laterales trabajan bajo fricción metal-metal o metal-polímero y soportan cargas de hasta 10 kg en baches.",
+        "En esos puntos externos (bisagras de la tapa, varillas de acero inoxidable y ganchos de anclaje inferiores) sí conviene aplicar una gota mínima de grasa blanca de PTFE o lubricante de silicona. Para las juntas perimetrales de goma que garantizan la estanqueidad frente a la lluvia, utiliza spray de silicona aplicado con un paño para evitar que el caucho se reseque y se agriete."
+      ],
+      "bullets": [
+        "Pestillos de anclaje al herraje: una película ligera de grasa de PTFE evita chirridos y desgaste.",
+        "Juntas de goma de la tapa: acondicionador de silicona dos veces al año.",
+        "Tornillería de fijación del bombín (tuerca interna): revisa su apriete y añade fijador de roscas medio si tiende a aflojarse."
+      ]
+    },
+    {
+      "id": "emergencia-cerradura-congelada-o-atascada",
+      "heading": "Cómo actuar si la cerradura se atasca o se congela en ruta",
+      "level": 3,
+      "paragraphs": [
+        "Si durante un viaje invernal o bajo lluvia intensa la llave no entra hasta el fondo o se niega a girar, nunca fuerces el cabezal con unos alicates: las llaves de maletas suelen ser de latón niquelado relativamente blando y se parten con facilidad. Si sospechas hielo tras dormir la moto a la intemperie, calienta la hoja de la llave con la mano o utiliza un descongelante de cerraduras con base alcohólica, seguido de lubricante seco PTFE al llegar a destino para desplazar la humedad residual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 normal para lubricar la cerradura de mi baúl?",
+      "answer": "No como lubricante habitual. El WD-40 clásico es principalmente un disolvente desplazador de humedad; limpia en el momento, pero deja una película fina que atrae polvo de carretera y termina resecando el mecanismo. Si lo usas en una emergencia para desbloquear, limpia después con limpiador residuo cero y aplica PTFE seco."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que lubricar los bombines de las maletas?",
+      "answer": "En uso mixto de carretera basta con hacerlo cada 6 meses o antes de un viaje largo. Si circulas con frecuencia por pistas de tierra, zonas costeras con salitre o lavas la moto a menudo, conviene repetir el proceso cada 2 o 3 meses."
+    },
+    {
+      "question": "¿Qué hago si ya eché grafito y ahora la cerradura va dura por la humedad?",
+      "answer": "Tendrás que limpiar el cilindro a fondo con un limpiador de contactos electrónico o limpiador de frenos suave (protegiendo los plásticos pintados de la maleta), esperar a que escurra toda la pasta oscura por la ranura y, una vez seco, lubricar únicamente con spray de PTFE seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletas-laterales-rigidas-moto",
+    "mejores-maletas-aluminio-moto-adventure",
+    "shad-sh36-maletas-laterales-3p-analisis",
+    "sw-motech-trax-adv-maletas-aluminio-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

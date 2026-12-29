@@ -1,0 +1,242 @@
+{
+  "id": 294,
+  "slug": "anclajes-rapidos-antirrobo-para-herrajes-pro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "soportes-herrajes-fijacion",
+  "title": "Kits Antirrobo para Herrajes Desmontables: Cómo Evitar el Robo del Soporte",
+  "metaDescription": "Guía práctica sobre tornillos antirrobo soportes maletas moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "tornillos antirrobo soportes maletas moto",
+  "secondaryKeywords": [
+    "tornillos antirrobo soportes maletas moto",
+    "sw-motech pro side carrier",
+    "abus combiflex",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre tornillos antirrobo soportes maletas moto",
+  "amazonBrandsModels": [
+    "SW-Motech PRO Side Carrier",
+    "Abus Combiflex"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "Válido para herrajes de maletas laterales de 30 L a 48 L",
+    "material": "Acero endurecido / cerraduras de bayoneta con llave",
+    "mountSystem": "Sistemas de liberación rápida (SW-Motech PRO/EVO, Givi PLR/PLO, Shad 3P/4P)",
+    "waterproofRating": "Protección anticorrosión en acero inoxidable o zincado",
+    "maxLoadKg": "Mantiene la carga nominal del herraje (10 kg - 12,5 kg por lado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "5 min",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los herrajes laterales desmontables se fijan mediante tornillos de cuarto de vuelta (bayoneta) que cualquiera puede soltar con una moneda o un destornillador plano si no están protegidos. Para evitar el robo del soporte —y que se lleven las maletas puestas con herraje incluido—, debes sustituir uno de los cierres rápidos por cada lado por un kit de bloqueo con llave (como el QLS de SW-Motech) o combinarlo con cableado retráctil antirrobo.",
+  "comparisonTable": {
+    "caption": "Sistemas antirrobo para herrajes laterales desmontables",
+    "headers": [
+      "Sistema de protección",
+      "Cómo funciona",
+      "Nivel de disuasión",
+      "Facilidad de uso diario"
+    ],
+    "rows": [
+      [
+        "Cerradura de cuarto de vuelta con llave (ej. SW-Motech QLS)",
+        "Sustituye 1 tornillo rápido por lado con bombín bloqueable",
+        "Alto frente a robo rápido",
+        "Muy cómoda (2 segundos con llave)"
+      ],
+      [
+        "Tornillería fija de seguridad (Torx con pin central)",
+        "Reemplaza los cierres rápidos por tornillos fijos",
+        "Alto frente a robo sin herramientas especiales",
+        "Baja (pierdes la ventaja de desmontar rápido)"
+      ],
+      [
+        "Cable retráctil ligero (ej. Abus Combiflex)",
+        "Ata el marco del herraje al subchasis o chasis",
+        "Medio (disuasión visual y física)",
+        "Media (requiere pasarlo en paradas)"
+      ],
+      [
+        "Candado en U / pitón al subchasis",
+        "Bloquea físicamente la unión soporte-estribera",
+        "Muy alto",
+        "Baja (añade peso y ruido si no va fijo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO Side Carrier",
+      "badge": "Referencia en herrajes desmontables",
+      "bestFor": "Motoristas que quieren desmontar los portamaletas en segundos para uso diario sin dejar hierros fijos en la moto",
+      "category": "Soporte lateral desmontable de acero",
+      "capacitySpec": "Compatible con maletas TRAX, DUSC, SysBag WP y otras marcas con adaptador",
+      "materialSpec": "Acero de 2,5 mm de espesor con recubrimiento en polvo negro",
+      "mountSpec": "Cierres rápidos QUICK-LOCK de cuarto de vuelta en 3-4 puntos por lado",
+      "waterproofSpec": "Tratamiento anticorrosión epoxi",
+      "priceRange": "240€ - 290€",
+      "keySpecs": [
+        "Se instala y retira en menos de 30 segundos girando los tornillos QUICK-LOCK",
+        "Perfil muy ceñido al colín de la moto para reducir la anchura total",
+        "Admite el kit antirrobo específico QLS.00.095.10000/B en uno de los anclajes"
+      ],
+      "pros": [
+        "Robustez sobresaliente para uso trail con maletas pesadas",
+        "La moto recupera su línea limpia al desmontar los herrajes entre viajes"
+      ],
+      "cons": [
+        "El kit de cerradura antirrobo para los cierres rápidos se vende por separado",
+        "Conviene lubricar ligeramente las bayonetas si ruedas con barro"
+      ],
+      "analysis": "El SW-Motech PRO Side Carrier es uno de los herrajes más copiados del mercado por su rigidez. Precisamente porque sus tornillos QUICK-LOCK están diseñados para soltarse con un cuarto de vuelta usando un destornillador plano o una moneda, instalar al menos un cierre con llave por lado es casi obligatorio si aparcas en la calle con los soportes puestos.",
+      "queryES": "SW-Motech PRO Side Carrier antirrobo",
+      "queryUS": "SW-Motech PRO Side Carrier lock"
+    },
+    {
+      "name": "Abus Combiflex",
+      "badge": "Refuerzo ligero multifunción",
+      "bestFor": "Viajeros que buscan asegurar bolsas blandas, cascos o añadir una segunda traba visual al herraje y al equipaje en paradas",
+      "category": "Candado de cable retráctil con combinación",
+      "capacitySpec": "Cable de acero de 85 cm a 125 cm según versión",
+      "materialSpec": "Cable de acero trenzado recubierto + carcasa compacta ABS",
+      "mountSpec": "Portátil (cabe en el bolsillo o bajo el asiento)",
+      "waterproofSpec": "Resistente a la intemperie",
+      "priceRange": "20€ - 35€",
+      "keySpecs": [
+        "Tamaño similar al de un teléfono móvil antiguo y peso inferior a 100 gramos",
+        "Cable retráctil que permite abrazar el herraje, las asas de las alforjas y el subchasis",
+        "Combinación numérica reprogramable sin llaves adicionales"
+      ],
+      "pros": [
+        "Polivalente para asegurar casco, chaqueta, alforjas blandas o soportes",
+        "No raya la pintura ni los plásticos del colín"
+      ],
+      "cons": [
+        "Cable fino pensado contra hurtos oportunistas, no frente a cizallas grandes",
+        "No sustituye a un tornillo antirrobo integrado en el herraje"
+      ],
+      "analysis": "El Abus Combiflex es un complemento muy práctico cuando viajas con herrajes desmontables y alforjas blandas o bolsas impermeables tipo SysBag. En paradas rápidas te permite pasar el cable por el marco tubular del soporte y abrazarlo a una estribera o al asidero del pasajero, bloqueando también las asas de las bolsas.",
+      "queryES": "Abus Combiflex candado moto",
+      "queryUS": "Abus Combiflex cable lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punto-debil-herrajes-desmontables",
+      "heading": "El punto débil de los herrajes rápidos: el robo con maleta incluida",
+      "level": 2,
+      "paragraphs": [
+        "Los soportes desmontables (como los PRO y EVO de SW-Motech o los PLR/PLO Rapid de Givi) son una maravilla estética: te permiten viajar con maletas rígidas el fin de semana y dejar la moto limpia el lunes en treinta segundos. Pero esa rapidez tiene una cara B evidente.",
+        "Aunque tu maleta tenga la mejor cerradura Security Lock del mundo y esté bloqueada al marco, si los tornillos de cuarto de vuelta que unen el marco al subchasis de la moto están al descubierto, alguien puede girar los tres tornillos en diez segundos y llevarse el herraje completo con la maleta enganchada."
+      ],
+      "bullets": [
+        "Un solo giro de 90 grados con una moneda libera cada punto QUICK-LOCK.",
+        "En herrajes Givi PLR/PLO la llave especial es muy común y fácil de conseguir.",
+        "El robo del conjunto completo deja además expuesta la tornillería de las placas base."
+      ]
+    },
+    {
+      "id": "como-funcionan-kits-antirrobo-qls",
+      "heading": "Cómo funcionan los tornillos antirrobo con llave para herrajes PRO",
+      "level": 2,
+      "paragraphs": [
+        "Los kits antirrobo específicos (como el QLS de SW-Motech para herrajes PRO o EVO) sustituyen uno de los pasadores rápidos de cada lateral —normalmente el superior trasero o el más accesible— por un pasador idéntico que integra un pequeño bombín cilíndrico.",
+        "Una vez bloqueado con su llave, el cabezal del tornillo gira loco o queda trabado mecánicamente, impidiendo que la bayoneta trasera retroceda. Como el marco tubular es rígido, con un solo punto bloqueado por lado es imposible desencajar los otros dos o tres anclajes rápidos."
+      ],
+      "callout": {
+        "label": "Unificación de llaves",
+        "text": "Si compras maletas SW-Motech TRAX o DUSC junto con el kit antirrobo QLS, puedes pedir juegos de bombines unificados (matching lock set) para abrir las maletas, desanclarlas del marco y desbloquear el herraje con una sola llave."
+      }
+    },
+    {
+      "id": "alternativas-universales-y-tornilleria-fija",
+      "heading": "Alternativas económicas y tornillería de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un soporte de otra marca que no ofrece cierre con llave específico, o si ya has decidido dejar los herrajes montados durante toda la temporada de viajes, puedes recurrir a soluciones mecánicas muy económicas y efectivas.",
+        "La más limpia consiste en medir la rosca de las pletinas base o sustituir uno de los anclajes por un tornillo de seguridad con cabeza Torx inviolable (lleva un tetón central que impide meter una llave Torx normal) o cabeza Allen con pin."
+      ],
+      "table": {
+        "caption": "Comparativa de costes y tiempos de instalación",
+        "headers": [
+          "Solución",
+          "Coste aproximado",
+          "Tiempo de montaje",
+          "Mantiene desmontaje rápido"
+        ],
+        "rows": [
+          [
+            "Kit antirrobo específico con llave (ej. SW-Motech QLS)",
+            "35€ - 50€",
+            "5 minutos",
+            "Sí (con su llave)"
+          ],
+          [
+            "Tornillo Torx inviolable + tuerca autoblocante",
+            "6€ - 12€",
+            "10 minutos",
+            "No (requiere llave de seguridad)"
+          ],
+          [
+            "Cable retráctil tipo Abus Combiflex",
+            "20€ - 35€",
+            "Sin montaje",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-cierres-rapidos-bayoneta",
+      "heading": "Mantenimiento de las bayonetas y cerraduras del herraje",
+      "level": 2,
+      "paragraphs": [
+        "Al estar situados justo detrás de la rueda trasera o junto al paso de rueda, los anclajes rápidos reciben agua, arena y grasa proyectada de la cadena. Si dejas los bombines antirrobo puestos durante meses sin abrirlos, el mecanismo interno puede griparse.",
+        "Cada vez que desmontes o revises el soporte, limpia las arandelas de plástico y las bayonetas de acero, y aplica una gota de lubricante seco de PTFE en el bombín del tornillo antirrobo. Revisa también que los tornillos que fijan las placas base al subchasis llevan fijador de roscas medio (azul) para que no se aflojen por vibración."
+      ],
+      "bullets": [
+        "No aprietes en exceso el pasador rápido al cerrar: debe hacer clic firme en los 90 grados.",
+        "Comprueba tras los primeros 200 km que no hay holgura entre la placa base y el herraje.",
+        "Guarda la llave del herraje en un llavero separado o en la cartera para no perderla en ruta."
+      ]
+    },
+    {
+      "id": "consejo-si-viajas-con-alforjas-sobre-herrajes",
+      "heading": "Qué hacer si montas alforjas blandas sobre herrajes desmontables",
+      "level": 3,
+      "paragraphs": [
+        "Si utilizas soportes PRO o similares para llevar alforjas blandas o bolsas estancas sin cerradura propia, el bloqueo del herraje evita que se lleven el soporte, pero las cinchas de la bolsa siguen expuestas. En ese caso, pasa un cable fino tipo Abus Combiflex por las anillas de las bolsas y átalo al marco del soporte ya bloqueado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con un solo tornillo antirrobo por lado es suficiente para asegurar el herraje?",
+      "answer": "Sí. Al ser el marco lateral una estructura tubular rígida, basta con bloquear uno de los puntos de anclaje por cada lado para impedir que el soporte pueda desplazarse o separarse del subchasis de la moto."
+    },
+    {
+      "question": "¿El kit antirrobo QLS de SW-Motech sirve tanto para herrajes EVO como PRO?",
+      "answer": "Existen versiones específicas según la generación del herraje. Comprueba la referencia exacta de tu soporte (EVO o PRO) antes de pedir el kit, ya que la longitud y el paso de la bayoneta varían entre ambos."
+    },
+    {
+      "question": "¿Puedo quitar los herrajes rápidos todos los días si pongo el tornillo con llave?",
+      "answer": "Sí, ese es precisamente su objetivo: desbloqueas el bombín con la llave en dos segundos, giras ese tornillo y los otros dos normales un cuarto de vuelta y retiras el soporte lateral completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-correas-redes-sujecion-equipaje-moto",
+    "mejores-parrillas-soportes-baul-maletas-moto",
+    "rok-straps-heavy-duty-correas-moto-analisis",
+    "givi-e251-parrilla-universal-monokey-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

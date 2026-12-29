@@ -1,0 +1,238 @@
+{
+  "id": 348,
+  "slug": "ajuste-guia-deslizante-sw-motech-pro-tank-ring",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Cómo Regular el Riel Deslizante de una Bolsa SW-Motech PRO en tu Depósito",
+  "metaDescription": "Guía práctica sobre ajustar riel bolsa deposito sw motech pro: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "ajustar riel bolsa deposito sw motech pro",
+  "secondaryKeywords": [
+    "ajustar riel bolsa deposito sw motech pro",
+    "sw-motech pro daypack",
+    "sw-motech pro gs",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre ajustar riel bolsa deposito sw motech pro",
+  "amazonBrandsModels": [
+    "SW-Motech PRO Daypack",
+    "SW-Motech PRO GS"
+  ],
+  "luggageSpecBadge": {
+    "capacityLiters": "5L - 20L (gama PRO)",
+    "material": "Nylon balístico 1680D + guía de aluminio",
+    "mountSystem": "Anillo magnético PRO Tank Ring",
+    "waterproofRating": "Funda de lluvia incluida",
+    "maxLoadKg": "5 kg sobre depósito"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular el riel deslizante de una bolsa sobredepósito SW-Motech PRO, coloca el anillo superior en la base rígida, sitúa la bolsa sobre el depósito montado en la moto y gira el manillar a ambos topes antes de marcar la posición final. Después, aprieta los cuatro tornillos Torx del riel con una fuerza controlada (aprox. 2,5 Nm) usando fijador de roscas suave para evitar que las vibraciones aflojen el carro.",
+  "comparisonTable": {
+    "caption": "Parámetros de ajuste del riel guía SW-Motech PRO según el tipo de moto",
+    "headers": [
+      "Tipo de motocicleta",
+      "Posición recomendada del riel",
+      "Punto crítico al girar manillar",
+      "Modelos habituales"
+    ],
+    "rows": [
+      [
+        "Naked / Sport-Touring",
+        "Centrada o ligeramente atrasada",
+        "Piña de claxon y palanca de freno",
+        "PRO Micro, PRO Daypack"
+      ],
+      [
+        "Maxitrail con depósito inclinado",
+        "Desplazada hacia atrás (hacia el sillín)",
+        "Torretas altas y soporte GPS",
+        "PRO GS, PRO Trial"
+      ],
+      [
+        "Deportiva con semimanillares",
+        "Lo más atrás posible sin tocar pecho",
+        "Depósito de líquido de frenos y dirección",
+        "PRO Micro, PRO Engage"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SW-Motech PRO Daypack",
+      "badge": "Más versátil en riel PRO",
+      "bestFor": "Motoristas de naked y sport-touring que buscan una bolsa diaria con ajuste milimétrico",
+      "category": "Bolsa sobredepósito PRO",
+      "capacitySpec": "5 a 8 litros expandibles",
+      "materialSpec": "Nylon balístico 1680D con tapa y base termoformadas en EVA",
+      "mountSpec": "Anillo magnético PRO Tank Ring + riel superior perforado",
+      "waterproofSpec": "Funda impermeable con ventana transparente incluida",
+      "priceRange": "145€ - 170€",
+      "keySpecs": [
+        "Riel guía preinstalado en la base para desplazar la bolsa hasta 8 cm adelante o atrás",
+        "Guiado magnético Fidlock que centra el enganche mecánico sin esfuerzo",
+        "Pasacables frontal y trasero estanco para cargar el móvil en marcha"
+      ],
+      "pros": [
+        "Tamaño contenido que rara vez toca el manillar incluso en motos compactas",
+        "La base rígida de EVA permite apretar el carro deslizante sin deformarse"
+      ],
+      "cons": [
+        "El anillo específico para el tapón de tu moto se vende por separado",
+        "No cabe un casco ni un ordenador de 15 pulgadas"
+      ],
+      "analysis": "La SW-Motech PRO Daypack es la mejor demostración de por qué el riel deslizante marca la diferencia frente a las bolsas con taladros fijos. Al poder correr el anillo superior a lo largo de la guía inferior antes de atornillar, adaptas la bolsa a la inclinación exacta de tu depósito y evitas que el botón de arranque o las ráfagas se activen al maniobrar en parado.",
+      "queryES": "SW-Motech PRO Daypack bolsa deposito",
+      "queryUS": "SW-Motech PRO Daypack tank bag"
+    },
+    {
+      "name": "SW-Motech PRO GS",
+      "badge": "Especial para depósitos inclinados",
+      "bestFor": "Motos trail grandes con caída pronunciada entre el tapón de gasolina y el asiento",
+      "category": "Bolsa sobredepósito trail",
+      "capacitySpec": "16 a 20 litros expandibles",
+      "materialSpec": "Nylon balístico 1680D + EVA de alta densidad",
+      "mountSpec": "Anillo magnético PRO Tank Ring con riel largo",
+      "waterproofSpec": "Funda de lluvia incluida",
+      "priceRange": "220€ - 255€",
+      "keySpecs": [
+        "Base curvada diseñada específicamente para depósitos trail inclinados",
+        "Amplio margen de regulación longitudinal en el riel superior",
+        "Bolsillos laterales con cremallera aptos para botellas o herramientas"
+      ],
+      "pros": [
+        "Gran capacidad para rutas largas manteniendo libre el acceso al cuadro de instrumentos",
+        "No apoya sobre la pintura del depósito gracias a la altura del anillo PRO"
+      ],
+      "cons": [
+        "Si la adelantas demasiado en el riel, puede estorbar al ponerte de pie en pistas off-road",
+        "Exige revisar el par de apriete de los tornillos tras los primeros kilómetros con peso"
+      ],
+      "analysis": "En una trail grande, el tapón de combustible suele estar muy adelantado y el depósito cae en pendiente hacia el piloto. La SW-Motech PRO GS aprovecha al máximo el riel deslizante para retrasar la bolsa hacia el asiento, dejando espacio libre para girar el manillar ancho sin chocar con las piñas ni tapar la pantalla TFT.",
+      "queryES": "SW-Motech PRO GS bolsa deposito",
+      "queryUS": "SW-Motech PRO GS tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-riel-pro",
+      "heading": "Cómo funciona el riel guía deslizante del sistema PRO Tank Ring",
+      "level": 2,
+      "paragraphs": [
+        "Toda la gama SW-Motech PRO incluye un riel guía embutido en la base rígida de EVA donde corre la placa roscada del anillo superior, evitando tener que taladrar la bolsa como en la serie EVO.",
+        "Esto permite ajustar la distancia longitudinal al manillar y reutilizar la misma bolsa si cambias de motocicleta."
+      ],
+      "bullets": [
+        "El anillo superior PRO no viene atornillado de fábrica: debes ajustarlo tú en la primera instalación.",
+        "El carro interno se mueve libremente por la ranura hasta que aprietas los cuatro tornillos de fijación.",
+        "La guía magnética Fidlock solo sirve para alinear el encaje; la sujeción real en marcha es 100% mecánica."
+      ],
+      "callout": {
+        "label": "Precaución importante",
+        "text": "Nunca salgas a rodar con los tornillos del riel sin apretar o sin haber verificado el giro completo del manillar a ambos topes. Una bolsa mal adelantada puede accionar el botón de corte de encendido o impedir el bloqueo de dirección al aparcar."
+      }
+    },
+    {
+      "id": "paso-a-paso-ajuste-riel",
+      "heading": "Paso a paso para ajustar el riel sin errores ni roces",
+      "level": 2,
+      "paragraphs": [
+        "Monta primero el anillo metálico en el tapón de gasolina. Después deja flojos los cuatro tornillos del anillo superior en la base de la bolsa, encájala en el depósito y deslízala sentado en posición de conducción hasta encontrar el punto libre."
+      ],
+      "bullets": [
+        "Paso 1: Verifica con el manillar girado a tope a izquierda y derecha que quedan al menos 2 cm libres hasta las piñas.",
+        "Paso 2: Comprueba que puedes extraer la llave de contacto cómodamente sin chocar con el frontal de la bolsa.",
+        "Paso 3: Suelta la bolsa tirando de la cuerda roja delantera sin mover la posición del carro y aprieta los tornillos en cruz."
+      ]
+    },
+    {
+      "id": "par-apriete-fijador-roscas",
+      "heading": "Par de apriete, fijador de roscas y holgura con la pintura",
+      "level": 2,
+      "paragraphs": [
+        "Aplica una gota de fijador de roscas suave (azul) en los cuatro tornillos Torx T20 y aprieta en diagonal de forma progresiva hasta unos 2,5 Nm sin forzar el inserto de EVA."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de problemas tras ajustar el riel PRO",
+        "headers": [
+          "Síntoma en marcha",
+          "Causa probable",
+          "Corrección rápida"
+        ],
+        "rows": [
+          [
+            "La bolsa toca la piña al girar",
+            "Riel ajustado demasiado adelante",
+            "Aflojar y retrasar 1,5 - 2 cm el carro"
+          ],
+          [
+            "Toca la pintura del depósito atrás",
+            "Depósito muy curvado o bolsa muy retrasada",
+            "Añadir elevador de anillo o centrar peso"
+          ],
+          [
+            "Cuesta enganchar a la primera",
+            "Cuerda de liberación tensa o suciedad en imán",
+            "Limpiar imanes y comprobar retorno del muelle"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conduccion-offroad-vs-carretera",
+      "heading": "Ajuste para carretera vs conducción de pie en off-road",
+      "level": 2,
+      "paragraphs": [
+        "En carretera conviene retrasar la bolsa para liberar el manillar, pero en off-road de pie una bolsa muy atrás golpea la cadera. Marca dos posiciones en el riel con rotulador blanco para cambiar en dos minutos."
+      ],
+      "bullets": [
+        "En motos con elevadores de manillar (alzas), ganas espacio frontal para adelantar ligeramente la bolsa.",
+        "No superes los 5 kg de carga en la bolsa sobredepósito para no sobrecargar los tornillos del tapón de gasolina.",
+        "Si usas un modelo expandible como la PRO GS, comprueba el giro del manillar con la cremallera de expansión abierta."
+      ]
+    },
+    {
+      "id": "mantenimiento-anillo-magnetico",
+      "heading": "Mantenimiento del anillo magnético y prevención de arañazos",
+      "level": 2,
+      "paragraphs": [
+        "Los imanes Fidlock atraen arena ferrosa si apoyas la bolsa en el suelo. Limpia ambos anillos con un paño húmedo tras cada lavado y lubrica el pestillo plástico con spray seco de silicona."
+      ],
+      "bullets": [
+        "Revisa visualmente que la cuerda roja de liberación no quede pillada bajo la base al enganchar.",
+        "Si la base roza levemente con el depósito al cargar peso, coloca un vinilo transparente protector en esa zona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el anillo superior PRO en una bolsa SW-Motech EVO antigua?",
+      "answer": "No. El sistema PRO utiliza un enganche magnético-mecánico distinto y un riel guía específico en la base, por lo que los anillos superiores e inferiores de la serie EVO no son compatibles con los de la serie PRO."
+    },
+    {
+      "question": "¿Se puede poner un candado en el riel o en la bolsa SW-Motech PRO?",
+      "answer": "Las bolsas PRO permiten bloquear la cremallera principal con un candado pequeño y algunas versiones incluyen un pasador interno de seguridad (anti-theft pin) que impide tirar de la cuerda roja desde fuera mientras la bolsa está cerrada."
+    },
+    {
+      "question": "¿Qué hago si la bolsa sigue tocando el manillar incluso en la posición más retrasada del riel?",
+      "answer": "Si ya has agotado el recorrido del riel hacia atrás y el manillar sigue rozando, la bolsa es demasiado larga para la geometría de tu depósito. En ese caso necesitarás pasar a un modelo más corto como la PRO Micro o la PRO Engage."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}

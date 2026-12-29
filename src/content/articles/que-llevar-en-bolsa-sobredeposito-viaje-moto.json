@@ -1,0 +1,220 @@
+{
+  "id": 56,
+  "slug": "que-llevar-en-bolsa-sobredeposito-viaje-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bolsas-sobredeposito-tank-bag",
+  "title": "Qué Llevar en la Bolsa Sobredepósito: Peajes, Documentación y Electrónica",
+  "metaDescription": "Guía práctica sobre que llevar bolsa sobredeposito viaje moto: datos reales, tabla técnica, normativa, consejos de ruta y recomendaciones de equipaje en.",
+  "primaryKeyword": "que llevar bolsa sobredeposito viaje moto",
+  "secondaryKeywords": [
+    "que llevar bolsa sobredeposito viaje moto",
+    "givi xs308 tanklock",
+    "shad tr15cl click system",
+    "viajar en moto",
+    "mototurismo"
+  ],
+  "searchIntentSummary": "Intención informativa basada en tendencias de búsqueda sobre que llevar bolsa sobredeposito viaje moto",
+  "amazonBrandsModels": [
+    "Givi XS308 Tanklock",
+    "Shad TR15CL Click System"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la bolsa sobredepósito debes llevar únicamente lo que necesitas a mano sin bajar de la moto: documentación, tarjeta o efectivo para peajes, powerbank con cable corto, gafas de sol, guantes de repuesto, tapones y un kit básico para limpiar la visera. Evita meter objetos pesados como candados o herramientas densas, y respeta el límite habitual de 2 a 3 kg para no comprometer el anclaje ni el centro de gravedad.",
+  "products": [
+    {
+      "name": "Givi XS308 Tanklock",
+      "badge": "Gran capacidad touring 20L",
+      "bestFor": "Viajes largos en trail o sport-touring que requieren máxima organización frontal",
+      "category": "Bolsa sobredepósito expandible",
+      "capacitySpec": "20 litros",
+      "materialSpec": "Poliéster 1200D Guzy con inserciones en PU",
+      "mountSpec": "Sistema Tanklock (anillo BF específico)",
+      "waterproofSpec": "Funda impermeable fluorescente incluida + cremalleras estancas",
+      "priceRange": "135€ - 165€",
+      "keySpecs": [
+        "Tres bolsillos exteriores para peajes, llaves y tarjetas",
+        "Portamapas transparente y bolsa porta-tablet desmontable",
+        "Puerto frontal de goma para cable USB",
+        "Base desmontable convertible en riñonera"
+      ],
+      "pros": [
+        "Compartimentación excelente para electrónica, papeles y ropa ligera",
+        "Bolsillos laterales accesibles con guantes puestos"
+      ],
+      "cons": [
+        "Sus 20L requieren depósitos largos de trail o GT",
+        "Fácil tentación de superar los 3 kg recomendados"
+      ],
+      "analysis": "La Givi XS308 resuelve el desorden habitual en rutas largas. Sus bolsillos laterales permiten sacar la tarjeta de autopista sin abrir el cuerpo principal, mientras el pasacables frontal mantiene el powerbank protegido dentro.",
+      "queryES": "Givi XS308 Tanklock",
+      "queryUS": "Givi XS308 Tanklock tank bag"
+    },
+    {
+      "name": "Shad TR15CL Click System",
+      "badge": "Expandible 13L con bloqueo",
+      "bestFor": "Rutas mixtas de asfalto y pista con paradas frecuentes",
+      "category": "Bolsa sobredepósito con cierre rápido",
+      "capacitySpec": "13 litros (expandible de 10L a 13L)",
+      "materialSpec": "Poliéster 900D resistente a rayos UV (1.500 horas)",
+      "mountSpec": "Click System (fijación rápida con pulsador y cerradura opcional)",
+      "waterproofSpec": "Funda impermeable con costuras selladas incluida",
+      "priceRange": "115€ - 140€",
+      "keySpecs": [
+        "Bolsillos laterales rápidos y separadores internos",
+        "Click System con bloqueo con llave en la base",
+        "Tiradores grandes aptos para guantes",
+        "Correa acolchada para transporte a pie"
+      ],
+      "pros": [
+        "Buen equilibrio entre tamaño manejable y capacidad de viaje",
+        "Bloqueo con llave útil en paradas rápidas"
+      ],
+      "cons": [
+        "Sin ventana transparente superior para móvil",
+        "La cremallera principal requiere candado aparte"
+      ],
+      "analysis": "La Shad TR15CL Click System destaca por su practicidad diaria. Con 13 litros cabe un chubasquero fino, electrónica y documentación sin levantar un muro delante del pecho, y el bloqueo al tapón aporta tranquilidad en gasolineras.",
+      "queryES": "Shad TR15CL Click System",
+      "queryUS": "Shad TR15CL Click System tank bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-peso-centro-gravedad",
+      "heading": "La regla de oro: ligereza y objetos de acceso inmediato",
+      "level": 2,
+      "paragraphs": [
+        "La bolsa sobredepósito está justo entre tus brazos, ideal para coger cosas sin bajar de la moto, pero es el peor sitio para llevar peso muerto. Los fabricantes fijan un límite de 2 a 3 kg; superarlo eleva el centro de gravedad y fatiga la brida del tapón en baches.",
+        "Herramientas pesadas, candados en U, compresores o botellas grandes deben ir siempre en el fondo de las maletas o en el sillín trasero."
+      ],
+      "bullets": [
+        "Lleva en el depósito solo artículos ligeros que uses varias veces al día.",
+        "Reparte el volumen de forma plana para no tapar los testigos del tablero.",
+        "Desmonta la bolsa o llévatela contigo en paradas largas: recuerda que contiene documentación y electrónica."
+      ]
+    },
+    {
+      "id": "peajes-y-documentacion",
+      "heading": "Peajes, documentación y dinero: orden para no perder tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Nada rompe más el ritmo de una etapa que llegar a una cabina de peaje con una cola detrás y tener que quitarte los guantes para buscar la tarjeta en el bolsillo interior de la chaqueta.",
+        "Dedica el bolsillo lateral izquierdo o un compartimento superior exclusivo para peajes: guarda ahí la tarjeta contactless o el dispositivo de telepeaje (Vía-T) y un par de billetes pequeños doblados en una funda impermeable. Así podrás pagar con la mano izquierda sin soltar el embrague demasiado tiempo o usando el punto muerto.",
+        "La documentación obligatoria (permiso de circulación, ficha técnica, póliza o recibo y carta verde si cruzas fronteras) debe ir dentro de una bolsa zip estanca en el fondo del compartimento principal."
+      ]
+    },
+    {
+      "id": "electronica-y-carga",
+      "heading": "Electrónica, cables y gestión térmica dentro de la bolsa",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las bolsas modernas incorporan un pasacables frontal para alimentar dispositivos desde la toma de 12V o USB de la moto, o bien desde una batería externa (powerbank) alojada en el interior.",
+        "Ten mucho cuidado con el calor en verano. Si metes el smartphone en la ventana transparente superior bajo el sol directo mientras se está cargando, la temperatura interior supera fácilmente los 50 °C y el teléfono bloqueará la carga o se apagará por protección térmica.",
+        "Es mucho más seguro llevar el móvil en un soporte ventilado en el manillar y usar la bolsa sobredepósito como centro de carga para el powerbank, las baterías de la cámara de acción, el intercomunicador de repuesto y cables cortos enroscados."
+      ],
+      "callout": {
+        "label": "Evita los cables largos sueltos",
+        "text": "Usa cables USB de 30 a 50 cm en ángulo de 90 grados dentro de la bolsa. Un cable sobrante enrollado cerca de la tija puede engancharse al girar el manillar y arrancar el conector en plena marcha."
+      }
+    },
+    {
+      "id": "tabla-checklist-organizacion",
+      "heading": "Checklist de organización por compartimentos para viajes en moto",
+      "level": 2,
+      "paragraphs": [
+        "Distribuir cada objeto en su zona fija te permite encontrarlo al tacto incluso con lluvia o poca luz. Esta tabla resume la configuración más eficiente para rutas de varios días."
+      ],
+      "table": {
+        "caption": "Distribución recomendada dentro de la bolsa sobredepósito",
+        "headers": [
+          "Zona de la bolsa",
+          "Qué guardar exactamente",
+          "Peso aprox.",
+          "Por qué en ese lugar"
+        ],
+        "rows": [
+          [
+            "Bolsillo lateral / superior rápido",
+            "Tarjeta de peaje, ticket, 20€-30€ en efectivo, llaves de maletas",
+            "100 g",
+            "Acceso con guantes en 3 segundos sin abrir la bolsa entera"
+          ],
+          [
+            "Bolsillo interno de malla / tapa",
+            "Gafas de sol, tapones de oídos, bálsamo labial, paño microfibra",
+            "200 g",
+            "Protegidos de golpes y listos para cada parada técnica"
+          ],
+          [
+            "Fondo en funda estanca (zip)",
+            "Documentación de la moto, copia de DNI/pasaporte, seguro",
+            "150 g",
+            "A salvo de lluvia aunque olvides poner la funda impermeable"
+          ],
+          [
+            "Compartimento principal",
+            "Powerbank 10.000 mAh, cables cortos, guantes de verano/lluvia, spray visera",
+            "900 g",
+            "Carga centrada y baja; fácil de coger al repostar"
+          ],
+          [
+            "Zona superior / elásticos",
+            "Botiquín mini blando o chaleco reflectante plegado",
+            "300 g",
+            "Actúa como capa superior blanda sin objetos duros hacia el pecho"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-no-meter-nunca",
+      "heading": "Qué no debes meter nunca en la bolsa sobredepósito",
+      "level": 2,
+      "paragraphs": [
+        "Además del exceso de peso, evita llevar botellas de cristal, herramientas puntiagudas o candados rígidos delante del pecho: en una frenada brusca tu cuerpo avanza sobre la bolsa.",
+        "Tampoco guardes sprays antipinchazos presurizados sobre un depósito oscuro al sol en verano, ya que la temperatura interior sube rápido."
+      ],
+      "bullets": [
+        "Nada de candados antirrobo de disco o cadenas dentro de la bolsa sobredepósito.",
+        "Evita líquidos sin doble cierre junto a la documentación o el powerbank.",
+        "No llenes la bolsa expandida al máximo si eso obliga a levantar la barbilla para ver los testigos de reserva o intermitentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la capacidad ideal de una bolsa sobredepósito para viajar?",
+      "answer": "Entre 9 y 15 litros es el punto más equilibrado para viajar en moto. Te permite llevar documentación, electrónica, guantes de repuesto y limpieza de visera sin tapar el cuadro de instrumentos ni estorbar al girar el manillar."
+    },
+    {
+      "question": "¿Puedo dejar la documentación de la moto dentro de la bolsa al aparcar?",
+      "answer": "No es recomendable. Una bolsa sobredepósito se suelta en dos segundos, incluso las que llevan cerradura básica. Como contiene tus papeles, cartera y electrónica, llévala contigo con la correa bandolera cada vez que pierdas la moto de vista."
+    },
+    {
+      "question": "¿Por qué se recalienta el móvil en la ventana transparente de la bolsa?",
+      "answer": "Porque el plástico transparente crea un efecto invernadero bajo el sol directo y no hay flujo de aire que disipe el calor de la pantalla ni de la batería mientras carga. Si necesitas GPS continuo, es mejor un soporte ventilado en el manillar y guardar el móvil a la sombra."
+    },
+    {
+      "question": "¿Es mejor llevar el chubasquero en la bolsa sobredepósito o atrás?",
+      "answer": "Si prevés lluvia intermitente durante la jornada, un chubasquero fino de una pieza o chaqueta impermeable compacta cabe en una bolsa de 15 litros para ponértelo rápido en el arcén. Si el traje de agua es grueso de dos piezas, ocupa demasiado y es mejor llevarlo arriba del todo en la bolsa de sillín o el baúl."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-sobredeposito-moto",
+    "givi-xs308-tanklock-bolsa-sobredeposito-analisis",
+    "mejores-bolsas-deposito-anillo-rapido",
+    "givi-st611-st612b-tanklock-analisis",
+    "mejores-kits-equipaje-viajar-en-moto"
+  ]
+}
