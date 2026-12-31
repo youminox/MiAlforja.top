@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelMotoScrollFilm from "@/components/home/RavelMotoScrollFilm";
 import RavelMotoShowcaseSection from "@/components/home/RavelMotoShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import MotoCompatibilityFinder from "@/components/MotoCompatibilityFinder";
 import LuggageCapacityCalculator from "@/components/LuggageCapacityCalculator";
 
@@ -103,6 +104,9 @@ export default function HomePage() {
 
       {/* 4. Interactive Tool 2: Storage Capacity (Liters) & Dynamic Weight Distribution Calculator */}
       <LuggageCapacityCalculator compactTitle />
+
+      {/* 4B. Live Amazon Creators API Flagship Moto Luggage Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 5. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
