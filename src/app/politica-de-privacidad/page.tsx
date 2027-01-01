@@ -10,7 +10,8 @@ export const metadata: Metadata = {
 export default function PoliticaDePrivacidadPage() {
   return (
     <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-6 rounded-[2rem] border border-[#100d0c]/15 bg-white p-8 sm:p-12">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/15 bg-white p-5 sm:p-12 break-words">
         <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
           Protección de Datos
         </p>
@@ -50,6 +51,7 @@ export default function PoliticaDePrivacidadPage() {
           </a>
           .
         </p>
+      </div>
       </div>
     </section>
   );
